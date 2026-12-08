@@ -1,43 +1,1183 @@
 {
-  "updated_at_kst": "2026-12-08T00:14:18+09:00",
+  "updated_at_kst": "2026-12-08T13:23:43+09:00",
   "items": [
+    {
+      "stable_id": "2026-12-08-3b8e49534627",
+      "original_title": "FinancialJuice: At least three security staff killed after Pakistan airstrikes on Afghanistan's Nimroz: Nimroz official",
+      "published_at": "2026-12-08T04:18:28Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: At least three security staff killed after Pakistan airstrikes on Afghanistan's Nimroz: Nimroz official",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9884208/At-least-three-security-staff-killed-after-Pakistan-airstrikes-on-Afghanistans-Nimroz-Nimroz-official.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9884208/At-least-three-security-staff-killed-after-Pakistan-airstrikes-on-Afghanistans-Nimroz-Nimroz-official.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-08-ea75c1946fd7",
+      "original_title": "FinancialJuice: Australia treasurer: mid-year budget update on Friday to include multiple savings exceeding a billion Australian dollars each",
+      "published_at": "2026-12-08T03:33:32Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: Australia treasurer: mid-year budget update on Friday to include multiple savings exceeding a billion Australian dollars each",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9884167/Australia-treasurer-mid-year-budget-update-on-Friday-to-include-multiple-savings-exceeding-a-billion-Australian-dollars-each.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9884167/Australia-treasurer-mid-year-budget-update-on-Friday-to-include-multiple-savings-exceeding-a-billion-Australian-dollars-each.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-08-b16c85a9fdb7",
+      "original_title": "FinancialJuice: Australia treasurer: new treasury forecasts this week will show full impact of RBA rate increases will unfold over next year or two",
+      "published_at": "2026-12-08T03:32:42Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: Australia treasurer: new treasury forecasts this week will show full impact of RBA rate increases will unfold over next year or two",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9884166/Australia-treasurer-new-treasury-forecasts-this-week-will-show-full-impact-of-RBA-rate-increases-will-unfold-over-next-year-or-two.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9884166/Australia-treasurer-new-treasury-forecasts-this-week-will-show-full-impact-of-RBA-rate-increases-will-unfold-over-next-year-or-two.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-08-1a4e0d380751",
+      "original_title": "FinancialJuice: RBA: given inflation outlook, board decided financial conditions should stay tight to support inflation return to target",
+      "published_at": "2026-12-08T03:31:53Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: RBA: given inflation outlook, board decided financial conditions should stay tight to support inflation return to target",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9884155/RBA-given-inflation-outlook-board-decided-financial-conditions-should-stay-tight-to-support-inflation-return-to-target.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9884155/RBA-given-inflation-outlook-board-decided-financial-conditions-should-stay-tight-to-support-inflation-return-to-target.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-08-9309d0df4b8b",
+      "original_title": "FinancialJuice: RBA: uncertainties remain elevated over outlook for domestic economic activity and inflation",
+      "published_at": "2026-12-08T03:31:17Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: RBA: uncertainties remain elevated over outlook for domestic economic activity and inflation",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9884154/RBA-uncertainties-remain-elevated-over-outlook-for-domestic-economic-activity-and-inflation.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9884154/RBA-uncertainties-remain-elevated-over-outlook-for-domestic-economic-activity-and-inflation.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-08-68bb577d37d4",
+      "original_title": "FinancialJuice: RBA: Since previous meeting, data confirm inflation remains elevated and widespread",
+      "published_at": "2026-12-08T03:31:13Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: RBA: Since previous meeting, data confirm inflation remains elevated and widespread",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9884153/RBA-Since-previous-meeting-data-confirm-inflation-remains-elevated-and-widespread.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9884153/RBA-Since-previous-meeting-data-confirm-inflation-remains-elevated-and-widespread.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-08-ef6fb9677bf5",
+      "original_title": "FinancialJuice: RBA: unemployment rate climbs slightly more than forecast and likely to increase further",
+      "published_at": "2026-12-08T03:31:07Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: RBA: unemployment rate climbs slightly more than forecast and likely to increase further",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9884152/RBA-unemployment-rate-climbs-slightly-more-than-forecast-and-likely-to-increase-further.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9884152/RBA-unemployment-rate-climbs-slightly-more-than-forecast-and-likely-to-increase-further.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-08-8e237941088f",
+      "original_title": "FinancialJuice: RBA: inflation expected to return to target band late next year but stay above 3% for most of 2027",
+      "published_at": "2026-12-08T03:30:59Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: RBA: inflation expected to return to target band late next year but stay above 3% for most of 2027",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9884151/RBA-inflation-expected-to-return-to-target-band-late-next-year-but-stay-above-3-for-most-of-2027.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9884151/RBA-inflation-expected-to-return-to-target-band-late-next-year-but-stay-above-3-for-most-of-2027.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-08-ff268bfa0aae",
+      "original_title": "FinancialJuice: RBA: board aware inflation has been too high, decides financial conditions should stay restrictive",
+      "published_at": "2026-12-08T03:30:53Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: RBA: board aware inflation has been too high, decides financial conditions should stay restrictive",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9884149/RBA-board-aware-inflation-has-been-too-high-decides-financial-conditions-should-stay-restrictive.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9884149/RBA-board-aware-inflation-has-been-too-high-decides-financial-conditions-should-stay-restrictive.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-08-ae2874c0b8d1",
+      "original_title": "FinancialJuice: RBA: Prolonged high inflation poses upside risks to inflation expectations",
+      "published_at": "2026-12-08T03:30:50Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: RBA: Prolonged high inflation poses upside risks to inflation expectations",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9884148/RBA-Prolonged-high-inflation-poses-upside-risks-to-inflation-expectations.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9884148/RBA-Prolonged-high-inflation-poses-upside-risks-to-inflation-expectations.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-08-76cdd55de767",
+      "original_title": "FinancialJuice: RBA: board will keep taking steps needed to bring inflation sustainably back to target",
+      "published_at": "2026-12-08T03:30:37Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: RBA: board will keep taking steps needed to bring inflation sustainably back to target",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9884145/RBA-board-will-keep-taking-steps-needed-to-bring-inflation-sustainably-back-to-target.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9884145/RBA-board-will-keep-taking-steps-needed-to-bring-inflation-sustainably-back-to-target.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-08-b260b91fe422",
+      "original_title": "FinancialJuice: RBA: growth in labor costs stays above levels consistent with inflation target",
+      "published_at": "2026-12-08T03:30:35Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: RBA: growth in labor costs stays above levels consistent with inflation target",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9884144/RBA-growth-in-labor-costs-stays-above-levels-consistent-with-inflation-target.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9884144/RBA-growth-in-labor-costs-stays-above-levels-consistent-with-inflation-target.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-08-2cf106bbb2f7",
+      "original_title": "FinancialJuice: RBA: monetary policy well placed to respond to developments, board focused on price stability and full employment",
+      "published_at": "2026-12-08T03:30:28Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: RBA: monetary policy well placed to respond to developments, board focused on price stability and full employment",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9884143/RBA-monetary-policy-well-placed-to-respond-to-developments-board-focused-on-price-stability-and-full-employment.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9884143/RBA-monetary-policy-well-placed-to-respond-to-developments-board-focused-on-price-stability-and-full-employment.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-08-7834e4bf071b",
+      "original_title": "FinancialJuice: RBA: inflation stays high, recent data confirms broad-based increase",
+      "published_at": "2026-12-08T03:30:22Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: RBA: inflation stays high, recent data confirms broad-based increase",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9884139/RBA-inflation-stays-high-recent-data-confirms-broad-based-increase.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9884139/RBA-inflation-stays-high-recent-data-confirms-broad-based-increase.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-08-0fbf86771429",
+      "original_title": "트럼프 대통령, 케네디 아너스 레드카펫 질의응답 \"셧다운되면 우크라이나에 줄 돈 없다... 일본·한국에도 영향\" [공부의여신 네트워크] 트럼프 대통령이 12월 7일(현지시간) 저녁 워싱턴 DC 캐피털 원 아레나에서 열린 제49회 케네디 센터 아너스 시상식에 멜라니아 여사와 함께 참석해, 레드카펫에서 약 15분간 기자들의 질문에 답했습니다. 올해 시상식은 케네디 센터 건물이 보수 공사로 문을 ",
+      "published_at": "2026-12-08T02:48:26Z",
+      "discovery_source": "telegram",
+      "evidence": [
+        {
+          "headline": "트럼프 대통령, 케네디 아너스 레드카펫 질의응답 \"셧다운되면 우크라이나에 줄 돈 없다... 일본·한국에도 영향\" [공부의여신 네트워크] 트럼프 대통령이 12월 7일(현지시간) 저녁 워싱턴 DC 캐피털 원 아레나에서 열린 제49회 케네디 센터 아너스 시상식에 멜라니아 여사와 함께 참석해, 레드카펫에서 약 15분간 기자들의 질문에 답했습니다. 올해 시상식은 케네디 센터 건물이 보수 공사로 문을 ",
+          "source": "Telegram @goddessTTF",
+          "snippet": "트럼프 대통령, 케네디 아너스 레드카펫 질의응답 \"셧다운되면 우크라이나에 줄 돈 없다... 일본·한국에도 영향\" [공부의여신 네트워크] 트럼프 대통령이 12월 7일(현지시간) 저녁 워싱턴 DC 캐피털 원 아레나에서 열린 제49회 케네디 센터 아너스 시상식에 멜라니아 여사와 함께 참석해, 레드카펫에서 약 15분간 기자들의 질문에 답했습니다. 올해 시상식은 케네디 센터 건물이 보수 공사로 문을 닫으면서 처음으로 외부 장소인 캐피털 원 아레나에서 열렸습니다. 백악관 풀 기자단에 따르면 트럼프 대통령은 오후 7시 31분 레드카펫에 섰고, 오후 7시 46분경 질의응답을 마쳤습니다. 이날 트럼프 대통령은 정부 셧다운과 우크라이나 지원, 이란, 푸틴 대통령과 젤렌스키 대통령, 케네디 센터 보수, 뉴욕 지하철 살인 사건, 쿠바, 연준 금리, 신임 대변인 마이크 왈츠 등 여러 현안에 대해 입장을 밝혔습니다. 【셧다운되면 우크라이나 지원 불가... \"일본·한국에도 영향\"】 정부 셧다운 시 우크라이나 지원을 끊겠다고 위협하는 이유를 묻자 트럼프 대통령은 \"정부가 셧다운되면 우크라이나든 누구든 줄 돈이 없게 됩니다. 사실 그건 일본에도 영향을 미치고, 한국에도 영향을 미치고, 우리가 있는 모든 곳에 영향을 미칩니다\"라고 말했습니다. 이어 \"이란은 이미 자금이 꽤 마련돼 있어서 영향을 덜 받을 것입니다\"라고 덧붙였습니다. 기자가 우크라이나에 대해 물은 것이라고 다시 확인하자 트럼프 대통령은 \"제가 말하는 게 우크라이나입니다. 이란은 정리됐습니다. 그들이 우리에게 돈을 주지 않으면 우크라이나는 지원을 받을 수 없을 것입니다\"라고 말했습니다. 【이란 \"막다른 길... 더 이상 상대할 필요 없다\"】 같은 답변에서 트럼프 대통령은 \"이란은 거의 막다른 길에 와 있습니다. 나라 상황이 아주 나빠지고 있기 때문입니다. 그들은 돈이 없습니다. 해군도 사라졌고, 육군도 사라졌고, 군대도 사라졌습니다. 아무도 급여를 받지 못하고 있습니다. 인플레이션이 301%입니다\"라고 말했습니다. 이어 \"그래서 저는 이란에 대해서는 별로 생각하지 않습니다. 우리는 더 이상 이란을 상대할 필요가 없습니다. 그들은 석유가 없습니다\"라고 말했습니다. 【푸틴·젤렌스키 \"서로 증오... 그래도 협상은 성사될 것\"】 루비오 국무장관과 랫클리프 CIA 국장이 모두 푸틴 대통령은 전쟁을 끝낼 생각이 없다고 말하는데 동의하지 않느냐는 질문에 트럼프 대통령은 \"아니요, 저는 그가 원한다고 생각합니다. 하지만 두 사람 모두 협상을 하는 데 그리 적극적이지 않다고 말하겠습니다. 문제는 그들이 서로를 증오한다는 것입니다. 푸틴 대통령과 젤렌스키 대통령은 정말로 서로를 증오합니다\"라고 답했습니다. 이어 기자에게 \"누군가를 증오해 본 적 있습니까?\"라고 되물은 뒤 \"그들은 최고 수준으로 증오하고, 그게 가장 큰 장애물입니다\"라고 말했습니다. 트럼프 대통령은 \"저는 8개의 평화 협정을 이뤘습니다. 다 합치면 16개국이 넘습니다\"라며 \"저는 그 전쟁이 지금보다 더 쉬울 거라고 생각했습니다. 매달 2만 5천 명의 젊은이들, 대부분 군인들이 죽고 있습니다\"라고 말했습니다. 그러면서 \"협상은 성사될 것이라고 말씀드리겠습니다. 하지만 그들(루비오 장관과 랫클리프 국장)이 그렇게 말하는 것이 틀린 것은 아닙니다. 그(푸틴 대통령)는 서두르지 않고, 젤렌스키도 서두르지 않습니다\"라고 말했습니다. 젤렌스키 대통령을 G20에 초대하지 않은 이유를 묻자 트럼프 대통령은 \"생각조차 해보지 않았습니다. 그런데 있잖아요, 그가 그 전쟁을 끝낸다면 가장 먼저 초대받을 것입니다\"라고 답했습니다. 젤렌스키 대통령이 푸틴 대통령을 증오하는 것이 푸틴 대통령이 자국을 침공했기",
+          "url": "https://t.me/goddessTTF/87933"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Telegram @goddessTTF",
+          "url": "https://t.me/goddessTTF/87933"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-08-96f417b36659",
+      "original_title": "최고 수준의 군인이었습니다\"라며 \"그는 언론을 아주 잘 다룹니다. 여러분처럼 거친 사람들을 상대하는 데 아주 능합니다. 여러분은 거친 사람들이죠. 그는 환상적일 것입니다\"라고 말했습니다. 이어 \"모두가 그 자리를 원했습니다. 그 자리를 맡았던 사람들을 보세요. 한 명은 주지사이고, 한 명은 막 폭스와 계약했고, 또 한 명도 막 폭스와 계약했습니다. 모두 돈을 많이 벌고 아주 잘 지내고 있습니",
+      "published_at": "2026-12-08T02:48:26Z",
+      "discovery_source": "telegram",
+      "evidence": [
+        {
+          "headline": "최고 수준의 군인이었습니다\"라며 \"그는 언론을 아주 잘 다룹니다. 여러분처럼 거친 사람들을 상대하는 데 아주 능합니다. 여러분은 거친 사람들이죠. 그는 환상적일 것입니다\"라고 말했습니다. 이어 \"모두가 그 자리를 원했습니다. 그 자리를 맡았던 사람들을 보세요. 한 명은 주지사이고, 한 명은 막 폭스와 계약했고, 또 한 명도 막 폭스와 계약했습니다. 모두 돈을 많이 벌고 아주 잘 지내고 있습니",
+          "source": "Telegram @goddessTTF",
+          "snippet": "최고 수준의 군인이었습니다\"라며 \"그는 언론을 아주 잘 다룹니다. 여러분처럼 거친 사람들을 상대하는 데 아주 능합니다. 여러분은 거친 사람들이죠. 그는 환상적일 것입니다\"라고 말했습니다. 이어 \"모두가 그 자리를 원했습니다. 그 자리를 맡았던 사람들을 보세요. 한 명은 주지사이고, 한 명은 막 폭스와 계약했고, 또 한 명도 막 폭스와 계약했습니다. 모두 돈을 많이 벌고 아주 잘 지내고 있습니다. 좋은 자리입니다\"라고 덧붙였습니다. 【할리우드 되찾기 \"다른 나라 인센티브에 맞추고 그 이상 줄 것\"】 영화·TV 제작 인센티브 법안에 대해 트럼프 대통령은 \"다른 나라들이 인센티브를 주기 때문에 여기서는 경제적으로 영화를 만드는 것이 불가능합니다. 그래서 우리는 그들의 인센티브에 맞추고 그 이상을 줄 것이며, 텔레비전과 영화, 엔터테인먼트 사업을 완전히 되찾을 것입니다\"라고 말했습니다. 이어 \"초당적 법안입니다. 민주당도 원하고 공화당도 원합니다\"라며 \"슈머 상원의원과 이야기했고, 하킴(제프리스 하원 민주당 대표)과도 이야기했습니다. 그들은 제가 거부권을 쓰는 것을 원하지 않습니다\"라고 말했습니다. 그러면서 \"1달러를 투자할 때마다 5달러나 6달러를 돌려받을 것입니다\"라고 강조했습니다. 【헤일리 스티븐스 회동 \"만나는 줄 몰랐다... 배짱 있는 사람\"】 이번 주 민주당 헤일리 스티븐스 하원의원과 만난다는 보도에 대해 트럼프 대통령은 \"그녀는 아주 좋은 사람이라고 생각합니다. 잘 알지는 못합니다. 그런데 제가 그녀를 만나는 줄 몰랐습니다. 제가 만나나요?\"라고 되물었습니다. 보도됐다는 답을 듣고는 \"좋네요. 만나는 건 상관없습니다. 그녀는 확실히 아주 잘했습니다. 좋은 관점을 가지고 있었습니다. 민주당원이죠. 배짱이 대단하다고 생각합니다\"라고 말했습니다. 【엘사예드 400만 달러 출판 계약 \"나쁘지 않다\"】 미시간주 상원의원 당선인인 압둘 엘사예드의 400만 달러 출판 계약에 대해서는 \"그에게 많은 점수를 줍니다. 대단하다고 생각합니다. 400만 달러를 받았다면 나쁘지 않네요\"라고 말했습니다.",
+          "url": "https://t.me/goddessTTF/87934"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Telegram @goddessTTF",
+          "url": "https://t.me/goddessTTF/87934"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-08-a492eb2a3e17",
+      "original_title": "FinancialJuice: China's November crude oil imports reach highest daily rate since February, source records show",
+      "published_at": "2026-12-08T02:38:16Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: China's November crude oil imports reach highest daily rate since February, source records show",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9884106/Chinas-November-crude-oil-imports-reach-highest-daily-rate-since-February-source-records-show.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9884106/Chinas-November-crude-oil-imports-reach-highest-daily-rate-since-February-source-records-show.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-08-9e92e2666171",
+      "original_title": "FinancialJuice: China jan-nov oil product exports 52.35 million tonnes vs 52.65 million tonnes year earlier: customs",
+      "published_at": "2026-12-08T02:33:10Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: China jan-nov oil product exports 52.35 million tonnes vs 52.65 million tonnes year earlier: customs",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9884103/China-jan-nov-oil-product-exports-5235-million-tonnes-vs-5265-million-tonnes-year-earlier-customs.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9884103/China-jan-nov-oil-product-exports-5235-million-tonnes-vs-5265-million-tonnes-year-earlier-customs.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-08-300c2c78a285",
+      "original_title": "FinancialJuice: China November oil product shipments 5.76 mln tonnes vs 5.18 mln tonnes in October: customs",
+      "published_at": "2026-12-08T02:33:10Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: China November oil product shipments 5.76 mln tonnes vs 5.18 mln tonnes in October: customs",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9884097/China-November-oil-product-shipments-576-mln-tonnes-vs-518-mln-tonnes-in-October-customs.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9884097/China-November-oil-product-shipments-576-mln-tonnes-vs-518-mln-tonnes-in-October-customs.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-08-9e41f6e19f3c",
+      "original_title": "FinancialJuice: China November dollar-denominated imports rise 41.8% y/y, exceed poll of 40% y/y",
+      "published_at": "2026-12-08T02:31:13Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: China November dollar-denominated imports rise 41.8% y/y, exceed poll of 40% y/y",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9884069/China-November-dollar-denominated-imports-rise-418-yy-exceed-poll-of-40-yy.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9884069/China-November-dollar-denominated-imports-rise-418-yy-exceed-poll-of-40-yy.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-08-acdea2db09fa",
+      "original_title": "Rupee draws support from lower oil, softer dollar; traders track inflows",
+      "published_at": "2026-12-08T02:29:38Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Rupee draws support from lower oil, softer dollar; traders track inflows",
+          "source": "Reuters",
+          "snippet": "Rupee draws support from lower oil, softer dollar; traders track inflows &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOUg2Y1NySVJZVThURUdENlpDNWxjakFsaWZRWTlsRmhEOGlOMGpmWlAtWnFmdFhzWmRXSnBoNkJLc3RRWlVuNXA1dGp3UFk0bzdnMGpsVnVHdkR1bnhFVklqVllWbG5uS0Q5SkNaTzhVaHU4Y2V4dTFoRno3NlRnSVVyZTNZVUh4Tk1oYUk1U1FDNy1IZmg4c0tRU0xQVHpwRkVDRjF5WExsX1dCanQ0bGtZRQ?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOUg2Y1NySVJZVThURUdENlpDNWxjakFsaWZRWTlsRmhEOGlOMGpmWlAtWnFmdFhzWmRXSnBoNkJLc3RRWlVuNXA1dGp3UFk0bzdnMGpsVnVHdkR1bnhFVklqVllWbG5uS0Q5SkNaTzhVaHU4Y2V4dTFoRno3NlRnSVVyZTNZVUh4Tk1oYUk1U1FDNy1IZmg4c0tRU0xQVHpwRkVDRjF5WExsX1dCanQ0bGtZRQ?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-08-111d024a8d01",
+      "original_title": "Iran says four oil tankers hit mines, caught fire in Strait of Hormuz, Asia News",
+      "published_at": "2026-12-08T02:13:30Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Iran says four oil tankers hit mines, caught fire in Strait of Hormuz, Asia News",
+          "source": "AsiaOne.com",
+          "snippet": "Iran says four oil tankers hit mines, caught fire in Strait of Hormuz, Asia News &nbsp;&nbsp; AsiaOne.com",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQkJTc2RNRUJBOHNNa0RYQ2t4MW0zb2x5SEFiMVFlcG1sNzk2WFdfTkxNbjlhN1hJb0lvY2ZUdTVIY3h5cGlJMkxPaUs4cG1kYjdxVm5nSHdaWkdCbFlYZmxHMUVoZldCMWJXbEg0Z1JGaFl2TXYtd19xWnlBZ3M2cG9wMmN3OEpuYllqMzktb2ZhZXZQVHc?oc=5"
+        },
+        {
+          "headline": "Iran says 3 oil tankers struck mines in the Strait of Hormuz, and other Mideast news",
+          "source": "seMissourian",
+          "snippet": "Iran says 3 oil tankers struck mines in the Strait of Hormuz, and other Mideast news &nbsp;&nbsp; seMissourian",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNHFmQVR3VHNVMzBGOHhwVHlnN1dUVUl0RExGcXdibHVpeFF6QUxTckQyZndRQTlIRnUzY3VZWXg2UU9Ya3Z5QUJTcTV0OVlMZmdURzlSTlVjdHN4Uk5VTUpFUGcyUG1QNndqNDhjWC01Vk0tWUJab0wyUHp0Q0RkU2pyd3Q4bUVZUDJhVFRFZ2hNSmo4dlM2OTJUcmZNVzVJNkgyWnFNclJUZWY3N2lSNUhyenNUSVR6N2MwZzM3Q2I4blFjVGRfcm5iS1lGUzRNcUE?oc=5"
+        },
+        {
+          "headline": "Iran says 3 oil tankers struck mines in Strait of Hormuz, and other Mideast news",
+          "source": "thesamaja.com",
+          "snippet": "Iran says 3 oil tankers struck mines in Strait of Hormuz, and other Mideast news &nbsp;&nbsp; thesamaja.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQekEzRGdsWXVmcXBFY0VHTjh5bmtZazNrbHM5RDBuaTFxUDRVZkhES1lVZjN4QlVkWUFMZl92a2loQmhlWWoza3gxWE1mZzRSUjRDdkczLVdHVHlvcUVuVG1vc19pZTRkSm45TmltNDhqdU5qbDlrU2N2djlPSENGdUxqREZpSWdSZTlOUnZTNG5oNml6UmI3OFoyVDNCUElGemRUOEdVYzBFa3AxRkE?oc=5"
+        },
+        {
+          "headline": "Iran says 3 oil tankers struck mines in the Strait of Hormuz, and other Mideast news",
+          "source": "Henry Herald",
+          "snippet": "Iran says 3 oil tankers struck mines in the Strait of Hormuz, and other Mideast news &nbsp;&nbsp; Henry Herald",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxObFk4S2RhcmhKMGZPWVFFMWxyQTRCMjVfYU1ObU10STRyX2RkODZZNmJfaHN3M3lKNk9sdzdpbEt2VDhzZWJpUHdERC0xcU5RVHNCYzBaYXVKcjk0bGQ2MW1jQWdXWk5TTWsxRndRTU9iSVZ6cS13cHlnQktiaTBtY2JVcFVuUHVTeGw2elhTNHN6Z0x0QS16eUJQdUYyWVFRX3I4aVQ2dVpEUjJLeEZ2aFBjZTZ3aHREekxuMjRObXFKcnVnRlpWdkVfWGRfdFJUQzZVR2dzQ1oxUnBnUXlDVVNjZjhkd3J3Mk50T1p2bHRGaVU0ZV91Mk55VzNwWUF1c2V1WA?oc=5"
+        },
+        {
+          "headline": "Iran says 3 oil tankers struck mines in the Strait of Hormuz, and other Mideast news",
+          "source": "The Batesville Daily Guard",
+          "snippet": "Iran says 3 oil tankers struck mines in the Strait of Hormuz, and other Mideast news &nbsp;&nbsp; The Batesville Daily Guard",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWHdyZ3VEdDliZjZlbGwzV2pEZ0N5b2NlTkZjWk9IV0JmYTZIaFN3UmQ3bHBpSUJvUzNjZjRqQlhST1p6aHc3VlJfTnBoSXRSNkZTTzhaQlVweGxWN2VCbDZMVmRmTG1TeVJPQktYQzZiYnJsWHpqNTNSSDhoZFJ4YlR5UkFSWVZ4NlBkVzFGNjhTd0w2dFBfSC1mdTVzVmUtbTRDWk5NWGxSWnZMY1kyWURsWG5NSnBJWUo2YVZ1aHlaNUtyZU1rVnNyU3lLMktwUTZMblZVanhKNDRGTG85WTlCdHY0LVgzYldpNXE0NjlDZUZEcGZIdlFQUHBUVUU?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AsiaOne.com",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQkJTc2RNRUJBOHNNa0RYQ2t4MW0zb2x5SEFiMVFlcG1sNzk2WFdfTkxNbjlhN1hJb0lvY2ZUdTVIY3h5cGlJMkxPaUs4cG1kYjdxVm5nSHdaWkdCbFlYZmxHMUVoZldCMWJXbEg0Z1JGaFl2TXYtd19xWnlBZ3M2cG9wMmN3OEpuYllqMzktb2ZhZXZQVHc?oc=5"
+        },
+        {
+          "name": "seMissourian",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNHFmQVR3VHNVMzBGOHhwVHlnN1dUVUl0RExGcXdibHVpeFF6QUxTckQyZndRQTlIRnUzY3VZWXg2UU9Ya3Z5QUJTcTV0OVlMZmdURzlSTlVjdHN4Uk5VTUpFUGcyUG1QNndqNDhjWC01Vk0tWUJab0wyUHp0Q0RkU2pyd3Q4bUVZUDJhVFRFZ2hNSmo4dlM2OTJUcmZNVzVJNkgyWnFNclJUZWY3N2lSNUhyenNUSVR6N2MwZzM3Q2I4blFjVGRfcm5iS1lGUzRNcUE?oc=5"
+        },
+        {
+          "name": "thesamaja.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQekEzRGdsWXVmcXBFY0VHTjh5bmtZazNrbHM5RDBuaTFxUDRVZkhES1lVZjN4QlVkWUFMZl92a2loQmhlWWoza3gxWE1mZzRSUjRDdkczLVdHVHlvcUVuVG1vc19pZTRkSm45TmltNDhqdU5qbDlrU2N2djlPSENGdUxqREZpSWdSZTlOUnZTNG5oNml6UmI3OFoyVDNCUElGemRUOEdVYzBFa3AxRkE?oc=5"
+        },
+        {
+          "name": "Henry Herald",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxObFk4S2RhcmhKMGZPWVFFMWxyQTRCMjVfYU1ObU10STRyX2RkODZZNmJfaHN3M3lKNk9sdzdpbEt2VDhzZWJpUHdERC0xcU5RVHNCYzBaYXVKcjk0bGQ2MW1jQWdXWk5TTWsxRndRTU9iSVZ6cS13cHlnQktiaTBtY2JVcFVuUHVTeGw2elhTNHN6Z0x0QS16eUJQdUYyWVFRX3I4aVQ2dVpEUjJLeEZ2aFBjZTZ3aHREekxuMjRObXFKcnVnRlpWdkVfWGRfdFJUQzZVR2dzQ1oxUnBnUXlDVVNjZjhkd3J3Mk50T1p2bHRGaVU0ZV91Mk55VzNwWUF1c2V1WA?oc=5"
+        },
+        {
+          "name": "The Batesville Daily Guard",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWHdyZ3VEdDliZjZlbGwzV2pEZ0N5b2NlTkZjWk9IV0JmYTZIaFN3UmQ3bHBpSUJvUzNjZjRqQlhST1p6aHc3VlJfTnBoSXRSNkZTTzhaQlVweGxWN2VCbDZMVmRmTG1TeVJPQktYQzZiYnJsWHpqNTNSSDhoZFJ4YlR5UkFSWVZ4NlBkVzFGNjhTd0w2dFBfSC1mdTVzVmUtbTRDWk5NWGxSWnZMY1kyWURsWG5NSnBJWUo2YVZ1aHlaNUtyZU1rVnNyU3lLMktwUTZMblZVanhKNDRGTG85WTlCdHY0LVgzYldpNXE0NjlDZUZEcGZIdlFQUHBUVUU?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-08-cc9588f51a09",
+      "original_title": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
+      "published_at": "2026-12-08T02:01:09Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
+          "source": "Reuters",
+          "snippet": "Oil extends decline as surplus concern outweighs Hormuz shipping risk &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5"
+        },
+        {
+          "headline": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
+          "source": "The Business Times",
+          "snippet": "Oil extends decline as surplus concern outweighs Hormuz shipping risk &nbsp;&nbsp; The Business Times",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdmJDczVoczVzTUpTX1lPV19ESEZ2OVdSOWZuU0NxdXZ4LU40NkdsZlJNMWNQcGJ3ZWd6cWVjY2k4Wks2N04tNzByTnlENUVBOUxyRklyZlJOVGRNdnM5Ynp3cmlRNFJJdkxZZGxwOURhUXM3cV9RcVVkNXV1UEd4cU8xYTB6QXpGVGx3ckYzejJOYkxkeEZUN1VzWnhNSi1ka1B3X3AxMGVwQTJJelVBTVQ5ODVKREtaNGlaeFFIejlsZXRsejdEYkUtM29MM0VVNHc?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5"
+        },
+        {
+          "name": "The Business Times",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdmJDczVoczVzTUpTX1lPV19ESEZ2OVdSOWZuU0NxdXZ4LU40NkdsZlJNMWNQcGJ3ZWd6cWVjY2k4Wks2N04tNzByTnlENUVBOUxyRklyZlJOVGRNdnM5Ynp3cmlRNFJJdkxZZGxwOURhUXM3cV9RcVVkNXV1UEd4cU8xYTB6QXpGVGx3ckYzejJOYkxkeEZUN1VzWnhNSi1ka1B3X3AxMGVwQTJJelVBTVQ5ODVKREtaNGlaeFFIejlsZXRsejdEYkUtM29MM0VVNHc?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-08-557d0b0616b0",
+      "original_title": "Asian shares extend slump as AI jitters weigh; oil, Aussie dollar fall",
+      "published_at": "2026-12-08T01:46:24Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Asian shares extend slump as AI jitters weigh; oil, Aussie dollar fall",
+          "source": "Reuters",
+          "snippet": "Asian shares extend slump as AI jitters weigh; oil, Aussie dollar fall &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2hRWHhYbU0zWTZPeGxSVjZjR1hUeER5UGhjV1FzNjAxYkxCTWMydk1HVFhkRnctUzJJbUpMZVFjUEp0N2tEMjFFb1NjVHdtdmFfLVFNbjFsR1ZBWV90X1RuOWJvVld0OTJCWUtMUEpYdHVyNnJuYU9ScUFpeWRVOWkzQQ?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2hRWHhYbU0zWTZPeGxSVjZjR1hUeER5UGhjV1FzNjAxYkxCTWMydk1HVFhkRnctUzJJbUpMZVFjUEp0N2tEMjFFb1NjVHdtdmFfLVFNbjFsR1ZBWV90X1RuOWJvVld0OTJCWUtMUEpYdHVyNnJuYU9ScUFpeWRVOWkzQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-08-f6be856b8920",
+      "original_title": "FinancialJuice: Meta ends secrecy agreements for data center projects",
+      "published_at": "2026-12-08T01:16:34Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: Meta ends secrecy agreements for data center projects",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9883930/Meta-ends-secrecy-agreements-for-data-center-projects---NYT.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9883930/Meta-ends-secrecy-agreements-for-data-center-projects---NYT.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-08-c276b08d3c07",
+      "original_title": "Aussie dollar slips ahead of RBA decision, Fed meeting looms",
+      "published_at": "2026-12-08T01:04:39Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Aussie dollar slips ahead of RBA decision, Fed meeting looms",
+          "source": "Reuters",
+          "snippet": "Aussie dollar slips ahead of RBA decision, Fed meeting looms &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONjdNV25jVGVlRlBVeWwxVnNwN2dsdGU0WENZRHBYTmpPMl9ueUtKUC1Ob0xKaTNDemlzYW9RRnJ6cEI0YlFJMUp4TGZWS3ZBTHoxMVktaEVmcDhKWXE4TzFrY3lZZExqenJac09mYmtsUjcxeDhWeF96Umtaekppdl9adnl3S0dXT1M4eHJzNHJiay1iT3E5VjJhUk1obV9Ja2NVajZGNDc?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONjdNV25jVGVlRlBVeWwxVnNwN2dsdGU0WENZRHBYTmpPMl9ueUtKUC1Ob0xKaTNDemlzYW9RRnJ6cEI0YlFJMUp4TGZWS3ZBTHoxMVktaEVmcDhKWXE4TzFrY3lZZExqenJac09mYmtsUjcxeDhWeF96Umtaekppdl9adnl3S0dXT1M4eHJzNHJiay1iT3E5VjJhUk1obV9Ja2NVajZGNDc?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-08-a134291688b3",
+      "original_title": "FinancialJuice: China PBOC forecast to fix yuan midpoint at 6.6635 per dollar: estimate",
+      "published_at": "2026-12-08T00:25:16Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: China PBOC forecast to fix yuan midpoint at 6.6635 per dollar: estimate",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9883886/China-PBOC-forecast-to-fix-yuan-midpoint-at-66635-per-dollar-estimate.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9883886/China-PBOC-forecast-to-fix-yuan-midpoint-at-66635-per-dollar-estimate.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-08-25870e1cfe79",
+      "original_title": "Iran: 3 oil tankers struck mines in Strait of Hormuz",
+      "published_at": "2026-12-08T00:15:00Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Iran: 3 oil tankers struck mines in Strait of Hormuz",
+          "source": "TelegraphHerald.com",
+          "snippet": "Iran: 3 oil tankers struck mines in Strait of Hormuz &nbsp;&nbsp; TelegraphHerald.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYzVFZUNvZGtheGRVU0hPRGgzOHJpbHplSmpxbjdFRXFGbTZJOHJiWWpKNllrUTFZeEJDUGVNVU56Z0xoRjctcWdJeWhxRU1iTEJyN3pCTVhVU1NXYVN0N1JrX2FJZ296TnR3MTlPWmVRelBYLTgxYnBaTkhLdEo5dEl5MVFWLXlKdHZ0Slp1MFNaLXhaZ190Rg?oc=5"
+        },
+        {
+          "headline": "Iran says 3 oil tankers struck mines in the Strait of Hormuz, and other Mideast news - Traverse City Record-Eagle",
+          "source": "Traverse City Record-Eagle",
+          "snippet": "Iran says 3 oil tankers struck mines in the Strait of Hormuz, and other Mideast news &nbsp;&nbsp; Traverse City Record-Eagle",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOLWZ1WFk4QWJNQ3BvOFFYNm9BYjM2TmRidnh6WE5kVEVlX0ZpcEgyWnRCN3JySzNEdW9pcmRKZC1mQ1ZZMnctY3poem9aa1JDT2htVk56SUwyaGZ4NlBXaEp3a0NsWkZTTmh4Zzc2VkdzaWJXemx6ZFJiaXpWTGMxOWJXYXB3VU82WTI1dWNKU2J1UVg5U3A4eFBudFNRZFozSC1xRzhmeEU0R1RJYlpuR1JBdlJHQ05DNlRSYUp3SmtPd3RLdDhiUXBWMFlHeFVPeGJha3NLaVdLdXVRVVVNdllxenc0bVp4ZzNnb2wwQ2w5UmZKRkY1UFFaWVRzUQ?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "TelegraphHerald.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYzVFZUNvZGtheGRVU0hPRGgzOHJpbHplSmpxbjdFRXFGbTZJOHJiWWpKNllrUTFZeEJDUGVNVU56Z0xoRjctcWdJeWhxRU1iTEJyN3pCTVhVU1NXYVN0N1JrX2FJZ296TnR3MTlPWmVRelBYLTgxYnBaTkhLdEo5dEl5MVFWLXlKdHZ0Slp1MFNaLXhaZ190Rg?oc=5"
+        },
+        {
+          "name": "Traverse City Record-Eagle",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOLWZ1WFk4QWJNQ3BvOFFYNm9BYjM2TmRidnh6WE5kVEVlX0ZpcEgyWnRCN3JySzNEdW9pcmRKZC1mQ1ZZMnctY3poem9aa1JDT2htVk56SUwyaGZ4NlBXaEp3a0NsWkZTTmh4Zzc2VkdzaWJXemx6ZFJiaXpWTGMxOWJXYXB3VU82WTI1dWNKU2J1UVg5U3A4eFBudFNRZFozSC1xRzhmeEU0R1RJYlpuR1JBdlJHQ05DNlRSYUp3SmtPd3RLdDhiUXBWMFlHeFVPeGJha3NLaVdLdXVRVVVNdllxenc0bVp4ZzNnb2wwQ2w5UmZKRkY1UFFaWVRzUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-07-0d688aa63da6",
+      "original_title": "FinancialJuice: Japan Oct unadjusted current account surplus 1.9 trillion yen: MOF (poll +2.77 trillion yen)",
+      "published_at": "2026-12-07T23:50:05Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: Japan Oct unadjusted current account surplus 1.9 trillion yen: MOF (poll +2.77 trillion yen)",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9883849/Japan-Oct-unadjusted-current-account-surplus-19-trillion-yen-MOF-poll-277-trillion-yen.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9883849/Japan-Oct-unadjusted-current-account-surplus-19-trillion-yen-MOF-poll-277-trillion-yen.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-07-1475b63e9b39",
+      "original_title": "FinancialJuice: Japanese Current Account NSA Yen Actual 1903.4B (Forecast 2762.7B, Previous 2,372.3B)",
+      "published_at": "2026-12-07T23:50:01Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: Japanese Current Account NSA Yen Actual 1903.4B (Forecast 2762.7B, Previous 2,372.3B)",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9883847/Japanese-Current-Account-NSA-Yen-Actual-19034B-Forecast-27627B-Previous-23723B.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9883847/Japanese-Current-Account-NSA-Yen-Actual-19034B-Forecast-27627B-Previous-23723B.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-07-763905ba5d43",
+      "original_title": "양자 위협 이후... 뒤집힌 비트코인과 이더리움에 대한 글로벌 금융기관의 평가",
+      "published_at": "2026-12-07T23:43:16Z",
+      "discovery_source": "youtube",
+      "evidence": [
+        {
+          "headline": "양자 위협 이후... 뒤집힌 비트코인과 이더리움에 대한 글로벌 금융기관의 평가",
+          "source": "YouTube @새벽에온주호",
+          "snippet": "양자 사태 이후 비트코인과 이더리움에 대한 금융기관들의 평가가 달라지고 있습니다. 스탠다드차타드, 씨티그룹, 블랙록의 분석을 통해 그 배경을 살펴봅니다. 이더리움의 빨라진 보안 전환 계획과 새로운 기회, 그리고 남겨진 위험을 추적합니다. #비트코인 #이더리움 #양자컴퓨터 #이더리움전망 🔔 구독과 좋아요는 영상 제작에 큰 힘이 됩니다. ⚠️ [면책 조항 / Disclaimer] 본 채널의 모든 콘텐츠는 정보 제공 및 교육을 목적으로 제작되었으며, 투자를 유도하거나 특정 자산의 매수/매도를 권유하지 않습니다. 모든 투자의 판단과 책임은 투자자 본인에게 있음을 명시합니다.",
+          "url": "https://www.youtube.com/watch?v=-IhWv3YzGWg"
+        }
+      ],
+      "sources": [
+        {
+          "name": "YouTube @새벽에온주호",
+          "url": "https://www.youtube.com/watch?v=-IhWv3YzGWg"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-07-eafe9823e93a",
+      "original_title": "Bloomberg: Bitcoin’s Recent Plunge Is a Side Effect of Wall Street’s New Casino Economy",
+      "published_at": "2026-12-07T23:26:48Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Bloomberg: Bitcoin’s Recent Plunge Is a Side Effect of Wall Street’s New Casino Economy",
+          "source": "bloomingbit",
+          "snippet": "Bloomberg: Bitcoin’s Recent Plunge Is a Side Effect of Wall Street’s New Casino Economy &nbsp;&nbsp; bloomingbit",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vUENpMEZZdU1ySjNxMFFDR09LT21IVWttaHROeWlFZFpsb3BsenZSQ3N6RXh6ZnI2N0FsZlhmTnhxeEdyRlZ0OEdrdk9fZnpxYTEwRg?oc=5"
+        },
+        {
+          "headline": "Bitcoin Bust Is a Sideshow to Wall Street’s New Casino Economy",
+          "source": "Bloomberg.com",
+          "snippet": "Bitcoin Bust Is a Sideshow to Wall Street’s New Casino Economy &nbsp;&nbsp; Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ0ZTV0RjSGpaRzh1SlRNYkdNM1VOMnNfNEhwXzROZVBJMlBvMVlyU2h4cE9RcGMyUEpBa1BXQ3R6ajZmeE05dXFYSHhlRmpBWUNZZUtvMDhGVndNbXp4ZnMydGx3bURETmFkS1BVX29zOG5kQ0lYTy1JZ2lCa2hQal9TZWpPaWZ3cXVDeXNnN0RnX3FZUzI0RGloc2tRc0lvVXktUWc1NTFNQXc1UUozNW5DWQ?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "bloomingbit",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vUENpMEZZdU1ySjNxMFFDR09LT21IVWttaHROeWlFZFpsb3BsenZSQ3N6RXh6ZnI2N0FsZlhmTnhxeEdyRlZ0OEdrdk9fZnpxYTEwRg?oc=5"
+        },
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ0ZTV0RjSGpaRzh1SlRNYkdNM1VOMnNfNEhwXzROZVBJMlBvMVlyU2h4cE9RcGMyUEpBa1BXQ3R6ajZmeE05dXFYSHhlRmpBWUNZZUtvMDhGVndNbXp4ZnMydGx3bURETmFkS1BVX29zOG5kQ0lYTy1JZ2lCa2hQal9TZWpPaWZ3cXVDeXNnN0RnX3FZUzI0RGloc2tRc0lvVXktUWc1NTFNQXc1UUozNW5DWQ?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-07-74d0dec5f1ee",
+      "original_title": "Shiba Inu (SHIB) and Dogecoin (DOGE) Need to Hit Zero for Bitcoin to Bottom, Bloomberg Strategist Says",
+      "published_at": "2026-12-07T23:15:21Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Shiba Inu (SHIB) and Dogecoin (DOGE) Need to Hit Zero for Bitcoin to Bottom, Bloomberg Strategist Says",
+          "source": "Cryptonews.net",
+          "snippet": "Shiba Inu (SHIB) and Dogecoin (DOGE) Need to Hit Zero for Bitcoin to Bottom, Bloomberg Strategist Says &nbsp;&nbsp; Cryptonews.net",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NQnRpNmp4eFhCN01nb0N4c2ZKRWpOZ3RPQUhlNjZiTGpadFZGLVZRMW5pTnNWQURvWDRYVkdHNUNoZ0FfR0o5QXZrYzlQWmRwdjE1T0ZaV1NmQXc?oc=5"
+        },
+        {
+          "headline": "Bloomberg's Mike McGlone says Dogecoin and Shiba Inu may need to hit zero before Bitcoin bottoms",
+          "source": "Crypto Briefing",
+          "snippet": "Bloomberg's Mike McGlone says Dogecoin and Shiba Inu may need to hit zero before Bitcoin bottoms &nbsp;&nbsp; Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxRkhxd1NtaW1ibEIxcGNNV042T2FFXzliSW9STktMYUpZNU1ieGlrRUFScnlMWFpQOHdPTHlJaHdGQ0ZmbmJMb2lnQzRSaklCWXJRUnRrTVVXVlJPUlhkX251bi1zM2U2U3JOajh3cWxUVlk5TXJWSHZaaw?oc=5"
+        },
+        {
+          "headline": "Bloomberg strategist Mike McGlone says SHIB and DOGE may need to fall to zero before Bitcoin finds a bottom.",
+          "source": "Pluang",
+          "snippet": "Bloomberg strategist Mike McGlone says SHIB and DOGE may need to fall to zero before Bitcoin finds a bottom. &nbsp;&nbsp; Pluang",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdXM4NnFVM2dpeV9KMFdneG1hUnlEampJM0lyY3E2c21hZGNoU3RpcUV1Y2U2aFpnV0xMeDJ2OEpYRWdJc2lYT3JvZWVBbU1HRzF0b0VVRE1vUjNETjhPUk1pTE83eVB3NF9TQW93Q3g4bXBtNXdZZUVCVHVCdHFXbUh1bjdkVFIwZHNwbmxvQTkwcmdFeE9HTk1rakZWQWhLUURrdw?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Cryptonews.net",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NQnRpNmp4eFhCN01nb0N4c2ZKRWpOZ3RPQUhlNjZiTGpadFZGLVZRMW5pTnNWQURvWDRYVkdHNUNoZ0FfR0o5QXZrYzlQWmRwdjE1T0ZaV1NmQXc?oc=5"
+        },
+        {
+          "name": "Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxRkhxd1NtaW1ibEIxcGNNV042T2FFXzliSW9STktMYUpZNU1ieGlrRUFScnlMWFpQOHdPTHlJaHdGQ0ZmbmJMb2lnQzRSaklCWXJRUnRrTVVXVlJPUlhkX251bi1zM2U2U3JOajh3cWxUVlk5TXJWSHZaaw?oc=5"
+        },
+        {
+          "name": "Pluang",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdXM4NnFVM2dpeV9KMFdneG1hUnlEampJM0lyY3E2c21hZGNoU3RpcUV1Y2U2aFpnV0xMeDJ2OEpYRWdJc2lYT3JvZWVBbU1HRzF0b0VVRE1vUjNETjhPUk1pTE83eVB3NF9TQW93Q3g4bXBtNXdZZUVCVHVCdHFXbUh1bjdkVFIwZHNwbmxvQTkwcmdFeE9HTk1rakZWQWhLUURrdw?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-07-6258656980f9",
+      "original_title": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
+      "published_at": "2026-12-07T22:39:54Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
+          "source": "Reuters",
+          "snippet": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-07-a2af35973cd6",
+      "original_title": "US jobs report may reshape Fed debate but not stop rate hike",
+      "published_at": "2026-12-07T22:02:36Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "US jobs report may reshape Fed debate but not stop rate hike",
+          "source": "ColoradoBiz",
+          "snippet": "US jobs report may reshape Fed debate but not stop rate hike &nbsp;&nbsp; ColoradoBiz",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RZFlodjEtcUJ6NjNQQWl4VVJsbHpHUzhnLVBoOV9mc1FNQjF3OVpWME9vVEVyNlJ3RUhVdmktemcySy1UYVhPcFVqTERlSFVBN1NuMk13OXQ3Q21adEFaWDE5d3VISk5xSFFwNQ?oc=5"
+        },
+        {
+          "headline": "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike",
+          "source": "Reuters",
+          "snippet": "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc21jcWhvVTFPWW1Gc0NZbzd0UGQ2c0RLNndJc2VIZ0F5UDI0THIweVVkLXhnTzZaWHktRUEtcjlCdFRpZ0I1ZGV4YU9TWmZOM3BfX185S1R0S1VkVnhRUTBvVFpWeDdzb3FJWUlQVFNnd0liYVBGQ05SaUF4d3RkTDVkSm15cHY2MXZydVdwSlNzT3VIWkwza3NkM1NqWG1PSXpDZEJwT1NiT0RiaEJWR005MDJPQUJsWWIwVmpQa2VSUQ?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ColoradoBiz",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RZFlodjEtcUJ6NjNQQWl4VVJsbHpHUzhnLVBoOV9mc1FNQjF3OVpWME9vVEVyNlJ3RUhVdmktemcySy1UYVhPcFVqTERlSFVBN1NuMk13OXQ3Q21adEFaWDE5d3VISk5xSFFwNQ?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc21jcWhvVTFPWW1Gc0NZbzd0UGQ2c0RLNndJc2VIZ0F5UDI0THIweVVkLXhnTzZaWHktRUEtcjlCdFRpZ0I1ZGV4YU9TWmZOM3BfX185S1R0S1VkVnhRUTBvVFpWeDdzb3FJWUlQVFNnd0liYVBGQ05SaUF4d3RkTDVkSm15cHY2MXZydVdwSlNzT3VIWkwza3NkM1NqWG1PSXpDZEJwT1NiT0RiaEJWR005MDJPQUJsWWIwVmpQa2VSUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-07-fda63b943e55",
+      "original_title": "베센트 재무장관은 이란이 47년 만에 처음으로 이달 말까지 석유 수입을 모두 잃게 될 것이라고 밝혔다. 베센트 장관은 47년간 이어진 이란 정권의 석유 수입이 제47대 트럼프 대통령의 강력한 리더십으로 끊기게 됐다고 말했다.",
+      "published_at": "2026-12-07T22:00:35Z",
+      "discovery_source": "telegram",
+      "evidence": [
+        {
+          "headline": "베센트 재무장관은 이란이 47년 만에 처음으로 이달 말까지 석유 수입을 모두 잃게 될 것이라고 밝혔다. 베센트 장관은 47년간 이어진 이란 정권의 석유 수입이 제47대 트럼프 대통령의 강력한 리더십으로 끊기게 됐다고 말했다.",
+          "source": "Telegram @goddessTTF",
+          "snippet": "베센트 재무장관은 이란이 47년 만에 처음으로 이달 말까지 석유 수입을 모두 잃게 될 것이라고 밝혔다. 베센트 장관은 47년간 이어진 이란 정권의 석유 수입이 제47대 트럼프 대통령의 강력한 리더십으로 끊기게 됐다고 말했다.",
+          "url": "https://t.me/goddessTTF/87923"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Telegram @goddessTTF",
+          "url": "https://t.me/goddessTTF/87923"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-07-13fb725a6eb9",
+      "original_title": "CFTC Staff Extends Temporary No-Action Letter on Capital and Financial Reporting for Certain U.K. Nonbank Swap Dealers",
+      "published_at": "2026-12-07T21:28:15Z",
+      "discovery_source": "cftc",
+      "evidence": [
+        {
+          "headline": "CFTC Staff Extends Temporary No-Action Letter on Capital and Financial Reporting for Certain U.K. Nonbank Swap Dealers",
+          "source": "CFTC",
+          "snippet": "",
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9335-26"
+        }
+      ],
+      "sources": [
+        {
+          "name": "CFTC",
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9335-26"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-07-269cf94b3424",
+      "original_title": "Michael Saylor’s $24 Billion Crypto Hangover Fuels Backlash",
+      "published_at": "2026-12-07T21:07:03Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Michael Saylor’s $24 Billion Crypto Hangover Fuels Backlash",
+          "source": "Bloomberg.com",
+          "snippet": "Michael Saylor’s $24 Billion Crypto Hangover Fuels Backlash &nbsp;&nbsp; Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMVhoeHpEeDVfY0ZYMmN2YWlyMXBKbVFFUGljZ3hnQXBfLXhvUnYtUC1iUlNjLVg4Q0ZnYjJObUJjSEE2Y3lFWVh3aUtudUpBQkJJbGtFaWtJeURPbkJjcEphdExweDZEWG9BNEVjcFNxYWFOVVhCQWJHTmFwNDVSemJuSTIwbDNjenlSeFlsTDBxazZNMXJvYUlERzl4b1FnTEdGeUZhTk13WDN3akE?oc=5"
+        },
+        {
+          "headline": "Michael Saylor Faces Growing Backlash Amid $24 Billion Crypto Hangover",
+          "source": "TradingView",
+          "snippet": "Michael Saylor Faces Growing Backlash Amid $24 Billion Crypto Hangover &nbsp;&nbsp; TradingView",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSFc5UzY0YV9vNTZNUzhjMml3SHFXNEg2aW9najdPbHhHTXJwREF5NFdidlFsOTQ0RFcwU2NueDJ0ZUFHWTlpYlpMUVYyZlF3N2ZFd21YSG5iSXJsa1VrSnFieWkxMWpUdkRsTFJUZ3NwN3F5NWpoRXVILU4xWHo2R09udDI2MTZndU9YcFY3SkJpVS1DSVBDM3dlSl82NkRVRWtvRWR6NHc5RG5rWC1fMlp4aTBMMXdlX3lpZ09RNGE3dG5BcGpIeGVkLUw?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMVhoeHpEeDVfY0ZYMmN2YWlyMXBKbVFFUGljZ3hnQXBfLXhvUnYtUC1iUlNjLVg4Q0ZnYjJObUJjSEE2Y3lFWVh3aUtudUpBQkJJbGtFaWtJeURPbkJjcEphdExweDZEWG9BNEVjcFNxYWFOVVhCQWJHTmFwNDVSemJuSTIwbDNjenlSeFlsTDBxazZNMXJvYUlERzl4b1FnTEdGeUZhTk13WDN3akE?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSFc5UzY0YV9vNTZNUzhjMml3SHFXNEg2aW9najdPbHhHTXJwREF5NFdidlFsOTQ0RFcwU2NueDJ0ZUFHWTlpYlpMUVYyZlF3N2ZFd21YSG5iSXJsa1VrSnFieWkxMWpUdkRsTFJUZ3NwN3F5NWpoRXVILU4xWHo2R09udDI2MTZndU9YcFY3SkJpVS1DSVBDM3dlSl82NkRVRWtvRWR6NHc5RG5rWC1fMlp4aTBMMXdlX3lpZ09RNGE3dG5BcGpIeGVkLUw?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-07-ddd2259cf905",
+      "original_title": "이스라엘 채널12는 트럼프 대통령이 지난주 네타냐후 총리의 전화를 받지 않았고 이란과의 전쟁을 당장 재개할 계획도 없다고 보도했다. 익명의 트럼프 대통령 고위 참모는 네타냐후 총리가 전쟁을 꾸며내려는 것처럼 보인다고 말했다고 채널12는 전했다.",
+      "published_at": "2026-12-07T21:06:03Z",
+      "discovery_source": "telegram",
+      "evidence": [
+        {
+          "headline": "이스라엘 채널12는 트럼프 대통령이 지난주 네타냐후 총리의 전화를 받지 않았고 이란과의 전쟁을 당장 재개할 계획도 없다고 보도했다. 익명의 트럼프 대통령 고위 참모는 네타냐후 총리가 전쟁을 꾸며내려는 것처럼 보인다고 말했다고 채널12는 전했다.",
+          "source": "Telegram @goddessTTF",
+          "snippet": "이스라엘 채널12는 트럼프 대통령이 지난주 네타냐후 총리의 전화를 받지 않았고 이란과의 전쟁을 당장 재개할 계획도 없다고 보도했다. 익명의 트럼프 대통령 고위 참모는 네타냐후 총리가 전쟁을 꾸며내려는 것처럼 보인다고 말했다고 채널12는 전했다.",
+          "url": "https://t.me/goddessTTF/87922"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Telegram @goddessTTF",
+          "url": "https://t.me/goddessTTF/87922"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-07-fb6186bc4329",
+      "original_title": "Oil settles down almost 2% on mixed supply outlook",
+      "published_at": "2026-12-07T20:19:31Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Oil settles down almost 2% on mixed supply outlook",
+          "source": "Reuters",
+          "snippet": "Oil settles down almost 2% on mixed supply outlook &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-07-080d50585ac3",
+      "original_title": "Bitcoin Price Prediction: Can BTC Reclaim $50K After Its Weekend Crash?",
+      "published_at": "2026-12-07T20:18:19Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Bitcoin Price Prediction: Can BTC Reclaim $50K After Its Weekend Crash?",
+          "source": "CryptoRank",
+          "snippet": "Bitcoin Price Prediction: Can BTC Reclaim $50K After Its Weekend Crash? &nbsp;&nbsp; CryptoRank",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVTdjSFFVX0V5Wl9IdnZoQmZVWFRwbWstX1NyZFcwcDZmV3VKa3U1TngyLUl5WUo4eHlKRmIxcU1ZYlFwV29uRVNJVHp2VTZmR0NUWDVsTUE5Y2ZjcE1NeWtSR2R6ajZ1UXhQa0pFZW1WTzB5YUxuMS1FejUwaEhUVmZaMDVxa0FxNDZ1VEhHblJSVXdYUng2OWFNd0VpQ3pzdkRycFVtZFpLT3c?oc=5"
+        },
+        {
+          "headline": "Bitcoin Price Prediction: Can BTC Reclaim $50K After Its Weekend Crash?",
+          "source": "Coinpaper",
+          "snippet": "Bitcoin Price Prediction: Can BTC Reclaim $50K After Its Weekend Crash? &nbsp;&nbsp; Coinpaper",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMGgyQmdiNVZWSndKb2xReTRFVWk2VU9WYmFSRkZUeEoyWnpTNk9rbjlBYTRpMk9va1ZlelpxX2o1VHN5UkVEUXZRTjNyenZsZlpSRUdNZUdFUTlGb0ZnZDhiaF9LSXlRdXc0OTZpSDVWRWxvZ0JFNmNGRlJoTTZWT2I5Qk5CTGJ6ZlBsRUFjNHV4MVp2QzVJYVE5WjBjUQ?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "CryptoRank",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVTdjSFFVX0V5Wl9IdnZoQmZVWFRwbWstX1NyZFcwcDZmV3VKa3U1TngyLUl5WUo4eHlKRmIxcU1ZYlFwV29uRVNJVHp2VTZmR0NUWDVsTUE5Y2ZjcE1NeWtSR2R6ajZ1UXhQa0pFZW1WTzB5YUxuMS1FejUwaEhUVmZaMDVxa0FxNDZ1VEhHblJSVXdYUng2OWFNd0VpQ3pzdkRycFVtZFpLT3c?oc=5"
+        },
+        {
+          "name": "Coinpaper",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMGgyQmdiNVZWSndKb2xReTRFVWk2VU9WYmFSRkZUeEoyWnpTNk9rbjlBYTRpMk9va1ZlelpxX2o1VHN5UkVEUXZRTjNyenZsZlpSRUdNZUdFUTlGb0ZnZDhiaF9LSXlRdXc0OTZpSDVWRWxvZ0JFNmNGRlJoTTZWT2I5Qk5CTGJ6ZlBsRUFjNHV4MVp2QzVJYVE5WjBjUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-07-d4a6e2a204f2",
+      "original_title": "Dollar eases before likely Fed rate hike this week",
+      "published_at": "2026-12-07T19:59:23Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Dollar eases before likely Fed rate hike this week",
+          "source": "Reuters",
+          "snippet": "Dollar eases before likely Fed rate hike this week &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkpndG1uZERWa0Z2RGFEV2c4WGdEQzZXY0dMclppbm54dlJxZ0JmM0FTelgtQmN5OWlEVXViVkpIQVo1c1NVcjdkOTNqUmVOcC1ROUQzaEJ3a3V0Mk9XcU81TFlSQTFtcUhULXdqeTQ1aDVLcWpac0kySEE3S2lVQW1CaWNKWDdDZTNvVg?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkpndG1uZERWa0Z2RGFEV2c4WGdEQzZXY0dMclppbm54dlJxZ0JmM0FTelgtQmN5OWlEVXViVkpIQVo1c1NVcjdkOTNqUmVOcC1ROUQzaEJ3a3V0Mk9XcU81TFlSQTFtcUhULXdqeTQ1aDVLcWpac0kySEE3S2lVQW1CaWNKWDdDZTNvVg?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-07-52c63fdbad00",
+      "original_title": "Bitcoin falls to three-year low as AI encryption concerns grow",
+      "published_at": "2026-12-07T19:25:59Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Bitcoin falls to three-year low as AI encryption concerns grow",
+          "source": "Ticker News",
+          "snippet": "Bitcoin falls to three-year low as AI encryption concerns grow &nbsp;&nbsp; Ticker News",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPODJQLTM1TFJJUG9PTTIzajZHMWxOSkt2R2ZjanJGOUV3QXBpektxTHlVSDJOOVhzNWwxX1c0TmZNUW5LMV9GNDZVbGxxU0xQOXpxT2p6ektiVjMxUUxDNVNQUFU5MUY0LVBucTNlLVV1RlFva2s0RWsxblJuX0ZLeUZIRlYzOWZlTVdRQkNn?oc=5"
+        },
+        {
+          "headline": "Bitcoin Falls to Three‑Year Low Amid AI‑Encryption Fears and NSA Restrictions",
+          "source": "Forth.News",
+          "snippet": "Bitcoin Falls to Three‑Year Low Amid AI‑Encryption Fears and NSA Restrictions &nbsp;&nbsp; Forth.News",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrUm5MUm5rNHVBVzB0QzlKZXJrcGZSYUgyZTllSGFuaUhOUlF3V1VMb3BwVHNDSDctQWhkbXI4R21XZm9VV2N4djZ3V0Nyc0NzQTJ1ZDQtR3pzYTN2MUxQem93?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Ticker News",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPODJQLTM1TFJJUG9PTTIzajZHMWxOSkt2R2ZjanJGOUV3QXBpektxTHlVSDJOOVhzNWwxX1c0TmZNUW5LMV9GNDZVbGxxU0xQOXpxT2p6ektiVjMxUUxDNVNQUFU5MUY0LVBucTNlLVV1RlFva2s0RWsxblJuX0ZLeUZIRlYzOWZlTVdRQkNn?oc=5"
+        },
+        {
+          "name": "Forth.News",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrUm5MUm5rNHVBVzB0QzlKZXJrcGZSYUgyZTllSGFuaUhOUlF3V1VMb3BwVHNDSDctQWhkbXI4R21XZm9VV2N4djZ3V0Nyc0NzQTJ1ZDQtR3pzYTN2MUxQem93?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-07-810af6bd136c",
+      "original_title": "Dogecoin, Shiba Inu Must Get 'Wiped Out' for a Bitcoin Bottom, Bloomberg Analyst Says",
+      "published_at": "2026-12-07T19:11:32Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Dogecoin, Shiba Inu Must Get 'Wiped Out' for a Bitcoin Bottom, Bloomberg Analyst Says",
+          "source": "Benzinga",
+          "snippet": "Dogecoin, Shiba Inu Must Get 'Wiped Out' for a Bitcoin Bottom, Bloomberg Analyst Says &nbsp;&nbsp; Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZDN0WVd6ZEtUTEF4VFNrTmp1N2thdGlEZFNPa01HUlkxSDRxak5yUXpWU1dLVkhvYXRWc3V4cVRoTGt4QWwwbWkwR0djbTFSTFVPTVU0ZHZDakZLdlVadDU3Rk5HUGlockprVmp0ZEc4V2x1SmtMbHFuOHhkTVNmWXhnNHZOQWRoN0UyN3BBRkd3U21FUVdQMHo1Ui02TmptYWNvQnBYRW0zNEhITDl2TWs3em1CNHFLcDlxaFFYSVdUWnRmTEhYMDAzTllsZThkcHBlU01uWEliNjg?oc=5"
+        },
+        {
+          "headline": "Dogecoin, Shiba Inu Must Get 'Wiped Out' for a Bitcoin Bottom, Bloomberg Analyst Says",
+          "source": "TradingView",
+          "snippet": "Dogecoin, Shiba Inu Must Get 'Wiped Out' for a Bitcoin Bottom, Bloomberg Analyst Says &nbsp;&nbsp; TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWkMxVFBXbm1YSEliZHdUbmNaeWZIaUk1Y0lSQjRweExSblAzZUVoQmVPYXoyc1hxNEU2NUNmN1ZlRHBucUo5TTZndVNYVlhnZ3NDckxHUFdicGJCYjQzNmZWcThnWHhMSXFtaFRHWmphNWYtN2lTVUZxU25YT0R3dWVzRGZ0QlhGUmxWZ3dDV2M0UlZsODZjS0hCX1Q1MEhBbzd3OHhPNnpmUXMzYVpnNE5ZUlBiRVhLdExDODlPSi1KWVV1YUlVSlowRFlqaDk2LXE2aTFBSQ?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZDN0WVd6ZEtUTEF4VFNrTmp1N2thdGlEZFNPa01HUlkxSDRxak5yUXpWU1dLVkhvYXRWc3V4cVRoTGt4QWwwbWkwR0djbTFSTFVPTVU0ZHZDakZLdlVadDU3Rk5HUGlockprVmp0ZEc4V2x1SmtMbHFuOHhkTVNmWXhnNHZOQWRoN0UyN3BBRkd3U21FUVdQMHo1Ui02TmptYWNvQnBYRW0zNEhITDl2TWs3em1CNHFLcDlxaFFYSVdUWnRmTEhYMDAzTllsZThkcHBlU01uWEliNjg?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWkMxVFBXbm1YSEliZHdUbmNaeWZIaUk1Y0lSQjRweExSblAzZUVoQmVPYXoyc1hxNEU2NUNmN1ZlRHBucUo5TTZndVNYVlhnZ3NDckxHUFdicGJCYjQzNmZWcThnWHhMSXFtaFRHWmphNWYtN2lTVUZxU25YT0R3dWVzRGZ0QlhGUmxWZ3dDV2M0UlZsODZjS0hCX1Q1MEhBbzd3OHhPNnpmUXMzYVpnNE5ZUlBiRVhLdExDODlPSi1KWVV1YUlVSlowRFlqaDk2LXE2aTFBSQ?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-07-d8e67ba153f4",
+      "original_title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+      "published_at": "2026-12-07T17:58:00Z",
+      "discovery_source": "sec",
+      "evidence": [
+        {
+          "headline": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+          "source": "SEC",
+          "snippet": "The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme"
+        }
+      ],
+      "sources": [
+        {
+          "name": "SEC",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-07-018e05a8ca32",
+      "original_title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
+      "published_at": "2026-12-07T17:09:00Z",
+      "discovery_source": "sec",
+      "evidence": [
+        {
+          "headline": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
+          "source": "SEC",
+          "snippet": "The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently"
+        }
+      ],
+      "sources": [
+        {
+          "name": "SEC",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-07-36e594b2280a",
+      "original_title": "Market turmoil hits tech again as Nasdaq slides 1.5% and Tesla tumbles 10%",
+      "published_at": "2026-12-07T16:34:54Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Market turmoil hits tech again as Nasdaq slides 1.5% and Tesla tumbles 10%",
+          "source": "Idaho State Journal",
+          "snippet": "Market turmoil hits tech again as Nasdaq slides 1.5% and Tesla tumbles 10% &nbsp;&nbsp; Idaho State Journal",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQbVUtRkdhdEpzc1F0Q09ueERNSjV6bHBOY3VGWnJENjRmRWdZNm1SRFVVdFBrRkNwZ01BdklIeFFsREtLT3lyNHNzYXNZZ0RGbXR0M1QwVWxNYjhMQlV0NmZVUktqNVdiS2l6QnY0UmpIVHNyeGxCWmtyWktMaU1IMEVmcVgwMXJ2SjJZaEtPREtQTXQ0QWc3M2hUOXFQLUhZOTlVQVNUWWxualdYYnJyTndwV0pEZ3NoWXVIMzZHTFZhOVExRVhfbjFWdjQzWmkzV2pXeGo5SV9ack5GVWd5N1pZQ1ltZ3VYOUpxREYtQ19xZw?oc=5"
+        },
+        {
+          "headline": "Market turmoil hits tech again as Nasdaq slides 1.7% and Tesla tumbles 10%",
+          "source": "KFOR",
+          "snippet": "Market turmoil hits tech again as Nasdaq slides 1.7% and Tesla tumbles 10% &nbsp;&nbsp; KFOR",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYWNSRm0xTzgtX0taMkJQek92dms0a0NneTIyQU5CbHdOT2o3Zy1RUDgycEpWdHhXV2J0OVVOTER5Q2FodHdtQkZUWHhYeEYyNFNMNncxMjRvdlRwM05GZF9vUll6MWtFRTJOMkxhb2NoZVlvOHZfLUliTEt0dlBnUGJ4UTAzbnlmUzhfYkkwckxCanMxdlNVY0xqZFZvMFAtbWVFRUVkQUxsVXZvM1dQbW1n0gGyAUFVX3lxTE5hY1JGbTFPOC1fS1oyQlB6T3Z2azRrQ2d5MjJBTkJsd05PajdnLVFQODJwSlZ0eFdXYnQ5VU5MRHlDYWh0d21CRlRYeFh4RjI0U0w2dzEyNG92VHAzTkZkX29SWXoxa0VFMk4yTGFvY2hlWW84dl8tSWJMS3R2UGdQYnhRMDNueWZTOF9iSTByTEJqczF2U1VjTGpkVm8wUC1tZUVFRWRBTGxVdm8zV1BtbWc?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Idaho State Journal",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQbVUtRkdhdEpzc1F0Q09ueERNSjV6bHBOY3VGWnJENjRmRWdZNm1SRFVVdFBrRkNwZ01BdklIeFFsREtLT3lyNHNzYXNZZ0RGbXR0M1QwVWxNYjhMQlV0NmZVUktqNVdiS2l6QnY0UmpIVHNyeGxCWmtyWktMaU1IMEVmcVgwMXJ2SjJZaEtPREtQTXQ0QWc3M2hUOXFQLUhZOTlVQVNUWWxualdYYnJyTndwV0pEZ3NoWXVIMzZHTFZhOVExRVhfbjFWdjQzWmkzV2pXeGo5SV9ack5GVWd5N1pZQ1ltZ3VYOUpxREYtQ19xZw?oc=5"
+        },
+        {
+          "name": "KFOR",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYWNSRm0xTzgtX0taMkJQek92dms0a0NneTIyQU5CbHdOT2o3Zy1RUDgycEpWdHhXV2J0OVVOTER5Q2FodHdtQkZUWHhYeEYyNFNMNncxMjRvdlRwM05GZF9vUll6MWtFRTJOMkxhb2NoZVlvOHZfLUliTEt0dlBnUGJ4UTAzbnlmUzhfYkkwckxCanMxdlNVY0xqZFZvMFAtbWVFRUVkQUxsVXZvM1dQbW1n0gGyAUFVX3lxTE5hY1JGbTFPOC1fS1oyQlB6T3Z2azRrQ2d5MjJBTkJsd05PajdnLVFQODJwSlZ0eFdXYnQ5VU5MRHlDYWh0d21CRlRYeFh4RjI0U0w2dzEyNG92VHAzTkZkX29SWXoxa0VFMk4yTGFvY2hlWW84dl8tSWJMS3R2UGdQYnhRMDNueWZTOF9iSTByTEJqczF2U1VjTGpkVm8wUC1tZUVFRWRBTGxVdm8zV1BtbWc?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-07-a79ec1d901e8",
+      "original_title": "NY Fed finds moderating expected inflation and anxiety over finances",
+      "published_at": "2026-12-07T16:08:40Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "NY Fed finds moderating expected inflation and anxiety over finances",
+          "source": "Reuters",
+          "snippet": "NY Fed finds moderating expected inflation and anxiety over finances &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ2U1V1BSQjRiN2hNZVZKQUFOMXlNRUh1WWhCWlZMOTRwQ0Z5enMxUkQzdkFoMFFIbXRzUnVpSnJ5dU40VnZ1UW9IMlZNNUpsS1RpZ0NCNE5RU0xqTTVxTlE4ZV9nMVFTNWxuX281TURCN1B3SWlGeEVOY0IzNkIwc3R3QzE4eDlWY0c4cXZuczYyUHpfVGxFNDBaZGJpb2RJM0tWME54TE1lUUJ1RlE?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ2U1V1BSQjRiN2hNZVZKQUFOMXlNRUh1WWhCWlZMOTRwQ0Z5enMxUkQzdkFoMFFIbXRzUnVpSnJ5dU40VnZ1UW9IMlZNNUpsS1RpZ0NCNE5RU0xqTTVxTlE4ZV9nMVFTNWxuX281TURCN1B3SWlGeEVOY0IzNkIwc3R3QzE4eDlWY0c4cXZuczYyUHpfVGxFNDBaZGJpb2RJM0tWME54TE1lUUJ1RlE?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-07-5ae59c3aed3a",
+      "original_title": "Bloomberg ETF Research Head: Bitcoin Survived Seven Drawdowns of Over 50%",
+      "published_at": "2026-12-07T15:44:48Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Bloomberg ETF Research Head: Bitcoin Survived Seven Drawdowns of Over 50%",
+          "source": "KuCoin",
+          "snippet": "Bloomberg ETF Research Head: Bitcoin Survived Seven Drawdowns of Over 50% &nbsp;&nbsp; KuCoin",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWkNIZE1xWWdhQXFRQWt3TXlidzdwVG1oUmJqV3ZXRTZWcGwwVTNlQzd3SFdtY0FjS2haS203dkpPZE91NXV1UHZmNWJYQXpFTjFVcExvSGVjSXYxaEJkMDkxa19EZ2NEMzBGWV9FbEVyRXdmYmJoQ0RpOEwtY0U2N09OOTZCazhKOXFYcnBqc2Y4NmFPRVk0bWZVcjJtbHM?oc=5"
+        },
+        {
+          "headline": "Bloomberg ETF Research Head Eric Balchunas Calls Bitcoin the 'King of Comebacks' After Seven 50%+ Drawdowns",
+          "source": "TradingView",
+          "snippet": "Bloomberg ETF Research Head Eric Balchunas Calls Bitcoin the 'King of Comebacks' After Seven 50%+ Drawdowns &nbsp;&nbsp; TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUV9KWlVYOVhfc3E5MHVXZml5eFY3M0x6WXpIV2V6WndJeGR0UjZzZkFaLUliYi1DajB3VV91all1NVg1R2t0T3pLOHp0OGFfQWpNclFXcjktNV9EOVhDcW9nLTJYak5sZnBadDFfRHN0aG9TUEFVcDQxczNPeFhhbF9IZlQxb0oyT0stcFRwdkNsR2IzbzRyWExMU3pyWUNUR1g4bkxzV0lRZTNjZGZKX2RRRFZ6dEd5aElBenZYaU5JUGxiQ0hJcFh3RDBEbGoxbUF2U2kyeDdMN3g2WTJpeUZrMGZZUF83NlZuVnFUU282Y3FNX2tUSnJn?oc=5"
+        },
+        {
+          "headline": "Bloomberg Global ETF Research Head: Bitcoin i...",
+          "source": "链捕手ChainCatcher",
+          "snippet": "Bloomberg Global ETF Research Head: Bitcoin i... &nbsp;&nbsp; 链捕手ChainCatcher",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FOXVONno3ckQ2QkZOOUxCazMzTjN1cVFtX3dCSmoyZmpqRWZzbnpSRWxFYi1vMXZVdGxqSUJlb2stSmE4Mi05WGc3UWR3XzZBS0E1a3lBMzhReWM?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "KuCoin",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWkNIZE1xWWdhQXFRQWt3TXlidzdwVG1oUmJqV3ZXRTZWcGwwVTNlQzd3SFdtY0FjS2haS203dkpPZE91NXV1UHZmNWJYQXpFTjFVcExvSGVjSXYxaEJkMDkxa19EZ2NEMzBGWV9FbEVyRXdmYmJoQ0RpOEwtY0U2N09OOTZCazhKOXFYcnBqc2Y4NmFPRVk0bWZVcjJtbHM?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUV9KWlVYOVhfc3E5MHVXZml5eFY3M0x6WXpIV2V6WndJeGR0UjZzZkFaLUliYi1DajB3VV91all1NVg1R2t0T3pLOHp0OGFfQWpNclFXcjktNV9EOVhDcW9nLTJYak5sZnBadDFfRHN0aG9TUEFVcDQxczNPeFhhbF9IZlQxb0oyT0stcFRwdkNsR2IzbzRyWExMU3pyWUNUR1g4bkxzV0lRZTNjZGZKX2RRRFZ6dEd5aElBenZYaU5JUGxiQ0hJcFh3RDBEbGoxbUF2U2kyeDdMN3g2WTJpeUZrMGZZUF83NlZuVnFUU282Y3FNX2tUSnJn?oc=5"
+        },
+        {
+          "name": "链捕手ChainCatcher",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FOXVONno3ckQ2QkZOOUxCazMzTjN1cVFtX3dCSmoyZmpqRWZzbnpSRWxFYi1vMXZVdGxqSUJlb2stSmE4Mi05WGc3UWR3XzZBS0E1a3lBMzhReWM?oc=5"
+        }
+      ]
+    },
     {
       "stable_id": "2026-12-07-67f2cb5ff4f3",
       "original_title": "Iran’s navy says oil tanker catches fire after hitting mine in Hormuz",
-      "published_at": "2026-12-07T15:09:36Z",
-      "discovery_source": "financialjuice",
+      "published_at": "2026-12-07T15:09:38Z",
+      "discovery_source": "news",
       "evidence": [
+        {
+          "headline": "Iran’s navy says oil tanker catches fire after hitting mine in Hormuz",
+          "source": "Arab News PK",
+          "snippet": "Iran’s navy says oil tanker catches fire after hitting mine in Hormuz &nbsp;&nbsp; Arab News PK",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPY0FWS3NXcndkMklzTHFOWmJVRHFrR3Y2OGpYaXNsRWwzN3pmekdTSWt1MF9pdjFfMFdKOWR3bnNva3BvOXBzSS1RRGxGdzJrdWR1MVFzTjFPOThfVjM3Y2RtVk4wWURTQ0ZlRkZua1BDNzFET240Q3V0Q21sY251MF9WMHR5NnBydTBWY1VRQ0JKWjdQb0FoN2doZlZiWUR1NkVfQW9tZE9jcEpwV05JaWtB?oc=5"
+        },
         {
           "headline": "Iran’s navy says oil tanker catches fire after hitting mine in Hormuz",
           "source": "Arab News",
           "snippet": "Iran’s navy says oil tanker catches fire after hitting mine in Hormuz &nbsp;&nbsp; Arab News",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWkgzWjZoR3B1aXdFa0xrSC01ekZJQUItdzBtZ1dwT3h3UjRRODFXZ2dxRDhEcmFzUmVuWXZfN1g1cU5BWlUtX1NGMFZsWDJiUUhQSF9ackRtZkRJbUx0bXl6TzlIQUtFRXc0ODlVS0NNdy1yXzUxSndUODZzNGZ4WElWMW42THFXcWNpTkNVS01vTXVYX0FCejFxSVZGNXR2bnQwNVJucDhfdjhWY2c0NHFpQQ?oc=5"
-        },
-        {
-          "headline": "FinancialJuice: Iran's Navy: Oil tanker catches fire after hitting mine in eastern Strait of Hormuz",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9883164/Irans-Navy-Oil-tanker-catches-fire-after-hitting-mine-in-eastern-Strait-of-Hormuz---Fars-News-Agency.aspx?xy=rss"
-        },
-        {
-          "headline": "Oil tanker explodes after hitting mine in Strait of Hormuz: Iran",
-          "source": "Aaj English TV",
-          "snippet": "Oil tanker explodes after hitting mine in Strait of Hormuz: Iran &nbsp;&nbsp; Aaj English TV",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XcUw0TG1JNmhnREdpOFJoY0hhWkplRnk2ZzQteVNJV1VvTXozcVFldVNRNlNQLWlGSDFPYmtFalJpNHZkV0dMeF9aYkp5UdIBU0FVX3lxTFB0LTZkM0xLbTRyanE5WW5OR0dyYkZMam9FZWFXTktwWUxDODJDT2VnMU42TEpzci16b1F0anFhQXFialRha19oU2hWZWFZQXhraXA0?oc=5"
         }
       ],
       "sources": [
         {
+          "name": "Arab News PK",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPY0FWS3NXcndkMklzTHFOWmJVRHFrR3Y2OGpYaXNsRWwzN3pmekdTSWt1MF9pdjFfMFdKOWR3bnNva3BvOXBzSS1RRGxGdzJrdWR1MVFzTjFPOThfVjM3Y2RtVk4wWURTQ0ZlRkZua1BDNzFET240Q3V0Q21sY251MF9WMHR5NnBydTBWY1VRQ0JKWjdQb0FoN2doZlZiWUR1NkVfQW9tZE9jcEpwV05JaWtB?oc=5"
+        },
+        {
           "name": "Arab News",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWkgzWjZoR3B1aXdFa0xrSC01ekZJQUItdzBtZ1dwT3h3UjRRODFXZ2dxRDhEcmFzUmVuWXZfN1g1cU5BWlUtX1NGMFZsWDJiUUhQSF9ackRtZkRJbUx0bXl6TzlIQUtFRXc0ODlVS0NNdy1yXzUxSndUODZzNGZ4WElWMW42THFXcWNpTkNVS01vTXVYX0FCejFxSVZGNXR2bnQwNVJucDhfdjhWY2c0NHFpQQ?oc=5"
-        },
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9883164/Irans-Navy-Oil-tanker-catches-fire-after-hitting-mine-in-eastern-Strait-of-Hormuz---Fars-News-Agency.aspx?xy=rss"
-        },
-        {
-          "name": "Aaj English TV",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XcUw0TG1JNmhnREdpOFJoY0hhWkplRnk2ZzQteVNJV1VvTXozcVFldVNRNlNQLWlGSDFPYmtFalJpNHZkV0dMeF9aYkp5UdIBU0FVX3lxTFB0LTZkM0xLbTRyanE5WW5OR0dyYkZMam9FZWFXTktwWUxDODJDT2VnMU42TEpzci16b1F0anFhQXFialRha19oU2hWZWFZQXhraXA0?oc=5"
         }
       ]
     },
@@ -268,6 +1408,46 @@
         {
           "name": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9883041/ECB-President-nominee-De-Cos-Monetary-policy-is-also-about-who-controls-the-payment-structure.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-07-7de02fd56880",
+      "original_title": "Strategy Buys 500 Bitcoin and Funds $293M STRC Buyback With Stock Sales",
+      "published_at": "2026-12-07T13:45:23Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Strategy Buys 500 Bitcoin and Funds $293M STRC Buyback With Stock Sales",
+          "source": "Bitcoin Foundation",
+          "snippet": "Strategy Buys 500 Bitcoin and Funds $293M STRC Buyback With Stock Sales &nbsp;&nbsp; Bitcoin Foundation",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWjFMZm5DSHRmQnZmYlRPc0lQdjk5TXd3STVFRHNuV204OTZsYmJLYk13dUlaclllal9PVEcyTUpKdjRLTlJnQXNBX2RfMGJTU1h1RjRhN3lRaWVDaVZWYjBKMkRFa1VCYm5DZTFLSTRDNkdQRzhVVjdqOXhsZlplRGZHaTRKNmp0elpISDlsSC1EOEM4OUx2anRPSnBFTDRWTjBQM3NENlMxTXY2ZXU3aGc2Nmg?oc=5"
+        },
+        {
+          "headline": "Strategy Buys 500 BTC in Bold $293M Stock Buyback Push",
+          "source": "CoinLaw",
+          "snippet": "Strategy Buys 500 BTC in Bold $293M Stock Buyback Push &nbsp;&nbsp; CoinLaw",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBha18wcnp4NkFlQ2dIZWpjXzQ1MmUtSjBUeW5YWjdDUDk5cHZodXFmSkVzN1pLWjBvVGRiMDlrZFlLQ210UDVaZ1dpaktqYlRGZXB3WVhQVVVRNkVmOERJSXJZdU0?oc=5"
+        },
+        {
+          "headline": "Strategy (MSTR) Buys 500 Bitcoin At $48,270, Spends $293M On STRC",
+          "source": "Bitcoin Magazine",
+          "snippet": "Strategy (MSTR) Buys 500 Bitcoin At $48,270, Spends $293M On STRC &nbsp;&nbsp; Bitcoin Magazine",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10Q0d4Z29RcDR2UXRxdGhmSzlJWGFIUm1OcGFnc3R0aEhSYzdKYko1eFFkY3hRU1czWWxmRjJDdVNHblN2UzkwTGtiRWI4c3E4V2NLdDJVaDRyRGZ2c25IaTU3d05xYzdmWlJrODBCc3hXZ2p3ZkE?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Bitcoin Foundation",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWjFMZm5DSHRmQnZmYlRPc0lQdjk5TXd3STVFRHNuV204OTZsYmJLYk13dUlaclllal9PVEcyTUpKdjRLTlJnQXNBX2RfMGJTU1h1RjRhN3lRaWVDaVZWYjBKMkRFa1VCYm5DZTFLSTRDNkdQRzhVVjdqOXhsZlplRGZHaTRKNmp0elpISDlsSC1EOEM4OUx2anRPSnBFTDRWTjBQM3NENlMxTXY2ZXU3aGc2Nmg?oc=5"
+        },
+        {
+          "name": "CoinLaw",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBha18wcnp4NkFlQ2dIZWpjXzQ1MmUtSjBUeW5YWjdDUDk5cHZodXFmSkVzN1pLWjBvVGRiMDlrZFlLQ210UDVaZ1dpaktqYlRGZXB3WVhQVVVRNkVmOERJSXJZdU0?oc=5"
+        },
+        {
+          "name": "Bitcoin Magazine",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10Q0d4Z29RcDR2UXRxdGhmSzlJWGFIUm1OcGFnc3R0aEhSYzdKYko1eFFkY3hRU1czWWxmRjJDdVNHblN2UzkwTGtiRWI4c3E4V2NLdDJVaDRyRGZ2c25IaTU3d05xYzdmWlJrODBCc3hXZ2p3ZkE?oc=5"
         }
       ]
     },
@@ -534,9 +1714,9 @@
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVzZzb3FpSGtZcndLMUs5OEtFMXJyMl9Zck5PellZRUp5VmhsY2R5dnp1eDBSSnRRamZVVmFiVkZpYWlfbUdEbzhXQTRNaGFSZWJvMUVoZFdRUFMwanFfZWFWV00zNllVbDJTanptMGplNjBDRWpQTjBqMkdRZFAxc25TS2lMTFNqZUstMkdsbE9HU0Q1SjhDVkIySk54ZkhsdlIwajB3bG5nNXBDUnhaZk9lNUJQcUx2S05SUQ?oc=5"
         },
         {
-          "headline": "Crypto Today: Bitcoin, Ethereum, XRP extend relief rally",
+          "headline": "What's driving Bitcoin, Ethereum and XRP's relief rally?",
           "source": "FXStreet",
-          "snippet": "Crypto Today: Bitcoin, Ethereum, XRP extend relief rally &nbsp;&nbsp; FXStreet",
+          "snippet": "What's driving Bitcoin, Ethereum and XRP's relief rally? &nbsp;&nbsp; FXStreet",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZDh3UHZ0RGNEMmVaNGloUDFtSXJrVDBaVEpzSFhjR1FGNFdBci1sbjdJQ29yaGw5SFRhUmQ5OW1DWEpOcS1zTncwMmR1UTlvSkRqNTZkdG9kMnF3bEhMX2c1MjNtMGR2U2pra0dfcmZxQzQzc2t4RS16S2FDWHlJRThiblFscXl4R2FKYnVNMnEzT21zTXl0NmxCS0QwRm1BU3VaQ1BBQXpZVFdpdWRaNnBGNA?oc=5"
         }
       ],
@@ -612,46 +1792,6 @@
       ]
     },
     {
-      "stable_id": "2026-12-07-33b25378d6dd",
-      "original_title": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade",
-      "published_at": "2026-12-07T09:08:40Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade",
-          "source": "gCaptain",
-          "snippet": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade &nbsp;&nbsp; gCaptain",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV1gzWTE3Q3FUSlgwTEpfaW9LLU9GeHRFSlpIOWNaYzVrSnZzbGFkZVJJR29nN0U4b054TFJzal84SlloVWF5TGtyNldnYTUtckg1ZmxOTjRZNzFlQzhQQTRmam9QZWVQamxKLWRyTE5PbHlSTlZnSzhoMGZvSVlBVGl5QVMtODhQOGROM1pyNA?oc=5"
-        },
-        {
-          "headline": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade",
-          "source": "Bloomberg.com",
-          "snippet": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade &nbsp;&nbsp; Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNk12ajZjbUczR0M4UURCUC1odE5HTG01VlUtYkU1NDY4N0xvRThMV0pVazVDWGhsaUpaU1ZqeEpFU0YtZDYyVWh2S2hXWFlTdTE1SGhnQi1uUGV1SDBHb1l4RUowVm9vMVdNT1EyQlpKa1prblJxUEl4YkVXTHVHaHFFRXRmNkpLY3NaREJmMlBVNDNEdU42Y054LU85U2Q3aTMyTkszLXg4ZjJMV01yV1JzRDhfdw?oc=5"
-        },
-        {
-          "headline": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade",
-          "source": "Yahoo Finance UK",
-          "snippet": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade &nbsp;&nbsp; Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb2lvNmtvZG5lcnBKeHczQXVtczNxbG1iYlE4VUIxeENxc1RoLWRzZzl0eUpaVjBCNlpnSlZhSDFEZ3h3dzdXQVdiaGtiQmFDTDctYVBTaFk3RWNMMUQ5T1o5Tm1hYVVDOVNWdS1hWVdOajV2dnB6OWdzb3BuTzdSWUV2MWNDT2V5d2xWNndn?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "gCaptain",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV1gzWTE3Q3FUSlgwTEpfaW9LLU9GeHRFSlpIOWNaYzVrSnZzbGFkZVJJR29nN0U4b054TFJzal84SlloVWF5TGtyNldnYTUtckg1ZmxOTjRZNzFlQzhQQTRmam9QZWVQamxKLWRyTE5PbHlSTlZnSzhoMGZvSVlBVGl5QVMtODhQOGROM1pyNA?oc=5"
-        },
-        {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNk12ajZjbUczR0M4UURCUC1odE5HTG01VlUtYkU1NDY4N0xvRThMV0pVazVDWGhsaUpaU1ZqeEpFU0YtZDYyVWh2S2hXWFlTdTE1SGhnQi1uUGV1SDBHb1l4RUowVm9vMVdNT1EyQlpKa1prblJxUEl4YkVXTHVHaHFFRXRmNkpLY3NaREJmMlBVNDNEdU42Y054LU85U2Q3aTMyTkszLXg4ZjJMV01yV1JzRDhfdw?oc=5"
-        },
-        {
-          "name": "Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb2lvNmtvZG5lcnBKeHczQXVtczNxbG1iYlE4VUIxeENxc1RoLWRzZzl0eUpaVjBCNlpnSlZhSDFEZ3h3dzdXQVdiaGtiQmFDTDctYVBTaFk3RWNMMUQ5T1o5Tm1hYVVDOVNWdS1hWVdOajV2dnB6OWdzb3BuTzdSWUV2MWNDT2V5d2xWNndn?oc=5"
-        }
-      ]
-    },
-    {
       "stable_id": "2026-12-07-e983586e2cdc",
       "original_title": "이스라엘 카츠 국방장관이 가디 아이젠코트가 미국·이스라엘의 이란 공동 타격 가능성을 막으려고 정부 구성 발표를 서둘렀다고 주장했다. 카츠 장관은 아이젠코트가 공격 이후 아랍계 의원들의 지지 철회를 우려해 정부 구성 연기를 요청한 헤르초그 대통령과 안보 당국자들의 경고를 무시했으며, 새 정부가 들어서면 이란에 대한 군사 행동의 가능성이 사라질 것이라고 말했다.",
       "published_at": "2026-12-07T08:49:56Z",
@@ -668,6 +1808,36 @@
         {
           "name": "Telegram @goddessTTF",
           "url": "https://t.me/goddessTTF/87915"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-07-8778dc8f12ee",
+      "original_title": "Bitcoin near three-year low, hurt by AI’s threat to encryption",
+      "published_at": "2026-12-07T07:15:29Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Bitcoin near three-year low, hurt by AI’s threat to encryption",
+          "source": "Business Day",
+          "snippet": "Bitcoin near three-year low, hurt by AI’s threat to encryption &nbsp;&nbsp; Business Day",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYzNRT1FjdUdZb0xHbGRZcXdBc1RyRWE0RGt1QVYxUkhCcXUyNmRlZE5za1EyM1R4ei1WNHBzTEJMSFhoblIzeldUakUzTjM2bFpjdjM1VXVrYzNLa1lBV3RKeUU3V01nNW8zc0lJUm80ZWR0dUd4M3dvVHJjME9wZ1RUSk9Pb1BSUG5GVmFUa3lvam4yUUNoVDBfcUg4X2pfTlpsRVN0V0drTldEVXBhckZnQ2tYdVl1XzJvNk9ocjd2Z0tPWlpJekNKcw?oc=5"
+        },
+        {
+          "headline": "Bitcoin hovers near lowest in almost three years, hurt by AI threat to encryption",
+          "source": "The Business Times",
+          "snippet": "Bitcoin hovers near lowest in almost three years, hurt by AI threat to encryption &nbsp;&nbsp; The Business Times",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMUhfOF9sLWZQMFJmVkFITFpLcU41UXhYZ3YxbFE5S3V2ejJjWGw3c2RRdmg0T3M0MUFCOThWTDJaQ2RUaHJ2WGxfZGxnbjFzTGFDajBVWWR2Wnd1U1lqSzFGa3pxbHVKRDJJSjVpT2hHNjZpdkdyMXlpRV9CZFV2T3c0enZqb3plQzg2NlB4bTFkT3dJOXlJLWJPSTJiSHdjRkpkQ1AzcHdWZEV2NWxoSWlpWW5lRDdYTVgtVWpWQWdhaXhrdnRKdFdKX0ZfN3lLT0dPNg?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Day",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYzNRT1FjdUdZb0xHbGRZcXdBc1RyRWE0RGt1QVYxUkhCcXUyNmRlZE5za1EyM1R4ei1WNHBzTEJMSFhoblIzeldUakUzTjM2bFpjdjM1VXVrYzNLa1lBV3RKeUU3V01nNW8zc0lJUm80ZWR0dUd4M3dvVHJjME9wZ1RUSk9Pb1BSUG5GVmFUa3lvam4yUUNoVDBfcUg4X2pfTlpsRVN0V0drTldEVXBhckZnQ2tYdVl1XzJvNk9ocjd2Z0tPWlpJekNKcw?oc=5"
+        },
+        {
+          "name": "The Business Times",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMUhfOF9sLWZQMFJmVkFITFpLcU41UXhYZ3YxbFE5S3V2ejJjWGw3c2RRdmg0T3M0MUFCOThWTDJaQ2RUaHJ2WGxfZGxnbjFzTGFDajBVWWR2Wnd1U1lqSzFGa3pxbHVKRDJJSjVpT2hHNjZpdkdyMXlpRV9CZFV2T3c0enZqb3plQzg2NlB4bTFkT3dJOXlJLWJPSTJiSHdjRkpkQ1AzcHdWZEV2NWxoSWlpWW5lRDdYTVgtVWpWQWdhaXhrdnRKdFdKX0ZfN3lLT0dPNg?oc=5"
         }
       ]
     },
@@ -758,6 +1928,36 @@
         {
           "name": "Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSkE4ODdNWlZTaGNSUVk2TGtlb2lQdHJFUHRDV1ZaNDBoWExtd1NSdGY4OWZseWs1VW1aVk5tT1NCZVpnZ1AtejlGTG1xOVNjQXJVOFhWeGEzMkpZZnNrU2psX2xCejFKTmNoRkNiMnFWcmxMZE5JbTdEOVI0N3VYWHBnVDVJdG51b2VFQWlWcTVKeWZxQ0Zhcw?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-07-33b25378d6dd",
+      "original_title": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade",
+      "published_at": "2026-12-07T04:57:00Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade",
+          "source": "Yahoo Finance UK",
+          "snippet": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade &nbsp;&nbsp; Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb2lvNmtvZG5lcnBKeHczQXVtczNxbG1iYlE4VUIxeENxc1RoLWRzZzl0eUpaVjBCNlpnSlZhSDFEZ3h3dzdXQVdiaGtiQmFDTDctYVBTaFk3RWNMMUQ5T1o5Tm1hYVVDOVNWdS1hWVdOajV2dnB6OWdzb3BuTzdSWUV2MWNDT2V5d2xWNndn?oc=5"
+        },
+        {
+          "headline": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade",
+          "source": "Bloomberg.com",
+          "snippet": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade &nbsp;&nbsp; Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNk12ajZjbUczR0M4UURCUC1odE5HTG01VlUtYkU1NDY4N0xvRThMV0pVazVDWGhsaUpaU1ZqeEpFU0YtZDYyVWh2S2hXWFlTdTE1SGhnQi1uUGV1SDBHb1l4RUowVm9vMVdNT1EyQlpKa1prblJxUEl4YkVXTHVHaHFFRXRmNkpLY3NaREJmMlBVNDNEdU42Y054LU85U2Q3aTMyTkszLXg4ZjJMV01yV1JzRDhfdw?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb2lvNmtvZG5lcnBKeHczQXVtczNxbG1iYlE4VUIxeENxc1RoLWRzZzl0eUpaVjBCNlpnSlZhSDFEZ3h3dzdXQVdiaGtiQmFDTDctYVBTaFk3RWNMMUQ5T1o5Tm1hYVVDOVNWdS1hWVdOajV2dnB6OWdzb3BuTzdSWUV2MWNDT2V5d2xWNndn?oc=5"
+        },
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNk12ajZjbUczR0M4UURCUC1odE5HTG01VlUtYkU1NDY4N0xvRThMV0pVazVDWGhsaUpaU1ZqeEpFU0YtZDYyVWh2S2hXWFlTdTE1SGhnQi1uUGV1SDBHb1l4RUowVm9vMVdNT1EyQlpKa1prblJxUEl4YkVXTHVHaHFFRXRmNkpLY3NaREJmMlBVNDNEdU42Y054LU85U2Q3aTMyTkszLXg4ZjJMV01yV1JzRDhfdw?oc=5"
         }
       ]
     },
@@ -1278,1366 +2478,6 @@
         {
           "name": "NTD News",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONFdROV9UcHpadHd0VzRRNUtOX1RsaWJldXNwQUdpUzlSV25RQnBZYTdjWDVMMXVVSzUwTnF3cU9Wd1FpUnVleGpMNGI5WFVtQnN1NkNFeGluZUszdWd3R3VmVUdxQlhjWDhWcUxseTRINnc1ZTA5WEd0dWxTbXhTclZkTEZUOUo2SlYtS3NhTm8wOWNIN2M5SFZFdw?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-5c1d2f9ff158",
-      "original_title": "FinancialJuice: Venezuela deputy finance minister estimates inflation will reach about 80% by end of 2027",
-      "published_at": "2026-12-06T22:59:18Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Venezuela deputy finance minister estimates inflation will reach about 80% by end of 2027",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9882140/Venezuela-deputy-finance-minister-estimates-inflation-will-reach-about-80-by-end-of-2027.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9882140/Venezuela-deputy-finance-minister-estimates-inflation-will-reach-about-80-by-end-of-2027.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-667e51e9d7ed",
-      "original_title": "US Says F-16 Fighter Downed Near Strait of Hormuz Due To Friendly Fire",
-      "published_at": "2026-12-06T22:41:01Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "US Says F-16 Fighter Downed Near Strait of Hormuz Due To Friendly Fire",
-          "source": "gCaptain",
-          "snippet": "US Says F-16 Fighter Downed Near Strait of Hormuz Due To Friendly Fire &nbsp;&nbsp; gCaptain",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbnFkWEtpM01ZejJZTl95aV9KaGVWQ0V2RDdUZ0dQRkpPeS04dk9hSjJSa2ZGaGJGVXNYbzF0R01BOXFVZVJVaFFDcFBRalE1RzRfdmFBN0ktRVBLY3RoUnNxRkdPNnlYTEpiN2NJWEswTUpZTng5WGdvZlRINHRDRlNUeU1WQ01pMmZkeFlzMGFyWjBPT2Rr?oc=5"
-        },
-        {
-          "headline": "US Says F-16 Fighter Downed Near Iran Due to Friendly Fire",
-          "source": "Bloomberg.com",
-          "snippet": "US Says F-16 Fighter Downed Near Iran Due to Friendly Fire &nbsp;&nbsp; Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZURZS2hCVDFyZDFTV0EwS3ZCTUF1MW1yRWtwSzRmN241YjJLdU9Sa21DQjJsVWlCUjloSUFIV1hLbGRKSXcwTk5zQnJ3T1MxUmRyb25Ma1VQanJjX3JFVXFNdERBUzd6ekZ6UkpzOXFfZlRCREVRaW0wbjRPMFNmQjdNR2hDeTdQcjhaYlRBS1JNb2N6MFdWMmhBTGhBOHhOZktKUDRJX2dMUjhud09pZThvbw?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "gCaptain",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbnFkWEtpM01ZejJZTl95aV9KaGVWQ0V2RDdUZ0dQRkpPeS04dk9hSjJSa2ZGaGJGVXNYbzF0R01BOXFVZVJVaFFDcFBRalE1RzRfdmFBN0ktRVBLY3RoUnNxRkdPNnlYTEpiN2NJWEswTUpZTng5WGdvZlRINHRDRlNUeU1WQ01pMmZkeFlzMGFyWjBPT2Rr?oc=5"
-        },
-        {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZURZS2hCVDFyZDFTV0EwS3ZCTUF1MW1yRWtwSzRmN241YjJLdU9Sa21DQjJsVWlCUjloSUFIV1hLbGRKSXcwTk5zQnJ3T1MxUmRyb25Ma1VQanJjX3JFVXFNdERBUzd6ekZ6UkpzOXFfZlRCREVRaW0wbjRPMFNmQjdNR2hDeTdQcjhaYlRBS1JNb2N6MFdWMmhBTGhBOHhOZktKUDRJX2dMUjhud09pZThvbw?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-3e7e47f49e92",
-      "original_title": "이란의 최고 안보 책임자가 심각한 경제 위기를 경고합니다: https://www.nytimes.com/2026/10/04/world/middleeast/iran-economy-rial.html",
-      "published_at": "2026-12-06T22:09:59Z",
-      "discovery_source": "telegram",
-      "evidence": [
-        {
-          "headline": "이란의 최고 안보 책임자가 심각한 경제 위기를 경고합니다: https://www.nytimes.com/2026/10/04/world/middleeast/iran-economy-rial.html",
-          "source": "Telegram @goddessTTF",
-          "snippet": "이란의 최고 안보 책임자가 심각한 경제 위기를 경고합니다: https://www.nytimes.com/2026/10/04/world/middleeast/iran-economy-rial.html",
-          "url": "https://t.me/goddessTTF/87896"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Telegram @goddessTTF",
-          "url": "https://t.me/goddessTTF/87896"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-2e53494c6204",
-      "original_title": "미 중부사령부가 지난 4일 오만 인근에서 F-16 조종사가 비상 탈출한 것은 다른 미군 항공기의 잘못된 표적 지정 때문이었다는 예비 평가 결과를 발표했다. 사고는 이란 혁명수비대가 호르무즈 해협 일대 상선과 미군을 향해 드론과 미사일 위협을 잇따라 가한 상황에서 벌어졌으며, 전면 조사가 진행 중이다.",
-      "published_at": "2026-12-06T22:08:00Z",
-      "discovery_source": "telegram",
-      "evidence": [
-        {
-          "headline": "미 중부사령부가 지난 4일 오만 인근에서 F-16 조종사가 비상 탈출한 것은 다른 미군 항공기의 잘못된 표적 지정 때문이었다는 예비 평가 결과를 발표했다. 사고는 이란 혁명수비대가 호르무즈 해협 일대 상선과 미군을 향해 드론과 미사일 위협을 잇따라 가한 상황에서 벌어졌으며, 전면 조사가 진행 중이다.",
-          "source": "Telegram @goddessTTF",
-          "snippet": "미 중부사령부가 지난 4일 오만 인근에서 F-16 조종사가 비상 탈출한 것은 다른 미군 항공기의 잘못된 표적 지정 때문이었다는 예비 평가 결과를 발표했다. 사고는 이란 혁명수비대가 호르무즈 해협 일대 상선과 미군을 향해 드론과 미사일 위협을 잇따라 가한 상황에서 벌어졌으며, 전면 조사가 진행 중이다.",
-          "url": "https://t.me/goddessTTF/87894"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Telegram @goddessTTF",
-          "url": "https://t.me/goddessTTF/87894"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-178dc8eb064e",
-      "original_title": "FinancialJuice: U.S. forces rescue F-16 pilot off Oman coast after friendly fire near Strait of Hormuz: Fox News",
-      "published_at": "2026-12-06T21:41:35Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: U.S. forces rescue F-16 pilot off Oman coast after friendly fire near Strait of Hormuz: Fox News",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9882119/US-forces-rescue-F-16-pilot-off-Oman-coast-after-friendly-fire-near-Strait-of-Hormuz-Fox-News.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9882119/US-forces-rescue-F-16-pilot-off-Oman-coast-after-friendly-fire-near-Strait-of-Hormuz-Fox-News.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-07e97aabd3da",
-      "original_title": "US Says F-16 Fighter Downed Near Iran Due to Friendly Fire",
-      "published_at": "2026-12-06T20:56:34Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "US Says F-16 Fighter Downed Near Iran Due to Friendly Fire",
-          "source": "Bloomberg",
-          "snippet": "US Says F-16 Fighter Downed Near Iran Due to Friendly Fire &nbsp;&nbsp; Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZURZS2hCVDFyZDFTV0EwS3ZCTUF1MW1yRWtwSzRmN241YjJLdU9Sa21DQjJsVWlCUjloSUFIV1hLbGRKSXcwTk5zQnJ3T1MxUmRyb25Ma1VQanJjX3JFVXFNdERBUzd6ekZ6UkpzOXFfZlRCREVRaW0wbjRPMFNmQjdNR2hDeTdQcjhaYlRBS1JNb2N6MFdWMmhBTGhBOHhOZktKUDRJX2dMUjhud09pZThvbw?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZURZS2hCVDFyZDFTV0EwS3ZCTUF1MW1yRWtwSzRmN241YjJLdU9Sa21DQjJsVWlCUjloSUFIV1hLbGRKSXcwTk5zQnJ3T1MxUmRyb25Ma1VQanJjX3JFVXFNdERBUzd6ekZ6UkpzOXFfZlRCREVRaW0wbjRPMFNmQjdNR2hDeTdQcjhaYlRBS1JNb2N6MFdWMmhBTGhBOHhOZktKUDRJX2dMUjhud09pZThvbw?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-d806ae20bb8a",
-      "original_title": "미군, 대이란 해상봉쇄 뚫으려던 유조선 정밀타격으로 무력화 [공부의여신 네트워크] 미 중부사령부(CENTCOM)는 6일 오만만에서 대이란 해상봉쇄를 뚫으려던 상업용 유조선을 무력화했다고 밝혔다. 중부사령부에 따르면 앙골라 선적 유조선 M/T 포가스호의 승무원들은 미군의 지시를 거듭 무시한 채 봉쇄를 위반하려 했다. 미군 항공기는 민간인 승무원들에게 경고한 뒤 정밀 유도탄으로 이 배를 멈춰 세",
-      "published_at": "2026-12-06T20:03:59Z",
-      "discovery_source": "telegram",
-      "evidence": [
-        {
-          "headline": "미군, 대이란 해상봉쇄 뚫으려던 유조선 정밀타격으로 무력화 [공부의여신 네트워크] 미 중부사령부(CENTCOM)는 6일 오만만에서 대이란 해상봉쇄를 뚫으려던 상업용 유조선을 무력화했다고 밝혔다. 중부사령부에 따르면 앙골라 선적 유조선 M/T 포가스호의 승무원들은 미군의 지시를 거듭 무시한 채 봉쇄를 위반하려 했다. 미군 항공기는 민간인 승무원들에게 경고한 뒤 정밀 유도탄으로 이 배를 멈춰 세",
-          "source": "Telegram @goddessTTF",
-          "snippet": "미군, 대이란 해상봉쇄 뚫으려던 유조선 정밀타격으로 무력화 [공부의여신 네트워크] 미 중부사령부(CENTCOM)는 6일 오만만에서 대이란 해상봉쇄를 뚫으려던 상업용 유조선을 무력화했다고 밝혔다. 중부사령부에 따르면 앙골라 선적 유조선 M/T 포가스호의 승무원들은 미군의 지시를 거듭 무시한 채 봉쇄를 위반하려 했다. 미군 항공기는 민간인 승무원들에게 경고한 뒤 정밀 유도탄으로 이 배를 멈춰 세웠다. 승무원 부상자는 보고되지 않았다. 이번 조치는 트럼프 대통령이 이란의 원유 수출을 막는 해상봉쇄를 이어가는 가운데 나왔다. 미군은 지난달에도 이란 항구를 떠나려던 화물선 M/V 후다호를 같은 방식으로 무력화한 것으로 알려졌다.",
-          "url": "https://t.me/goddessTTF/87891"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Telegram @goddessTTF",
-          "url": "https://t.me/goddessTTF/87891"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-08f1eca8c9f5",
-      "original_title": "Bitcoin Climbs 8% as Trump Calls for a “Giant” Rate Cut: Will the Fed Comply?",
-      "published_at": "2026-12-06T20:00:00Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Bitcoin Climbs 8% as Trump Calls for a “Giant” Rate Cut: Will the Fed Comply?",
-          "source": "Yahoo Finance",
-          "snippet": "Bitcoin Climbs 8% as Trump Calls for a “Giant” Rate Cut: Will the Fed Comply? &nbsp;&nbsp; Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSkE4ODdNWlZTaGNSUVk2TGtlb2lQdHJFUHRDV1ZaNDBoWExtd1NSdGY4OWZseWs1VW1aVk5tT1NCZVpnZ1AtejlGTG1xOVNjQXJVOFhWeGEzMkpZZnNrU2psX2xCejFKTmNoRkNiMnFWcmxMZE5JbTdEOVI0N3VYWHBnVDVJdG51b2VFQWlWcTVKeWZxQ0Zhcw?oc=5"
-        },
-        {
-          "headline": "Trump calls for a 'giant' Fed rate cut this week",
-          "source": "TradingView",
-          "snippet": "Trump calls for a 'giant' Fed rate cut this week &nbsp;&nbsp; TradingView",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa01QdEVaNUNibHlMamEzeE8zUGJUYzNDNmJjR0N0ajh6Y09CZzM4MFpXcDJjQ0xSV3JsemdLdzNXQ2JNclQ2TThkYUwxVjVwcHQ1bzlFUG14eFl3bmdFUDB3RWRYeDNqLUFCNlY0bUVCaXF3ZkxZRDlmc3JNc3pVMGNKSDFjNGhrdUdfMngybzJfeTh6RGViOXlYWTd1U25TbUE0QWh0MHVYenM0alE?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSkE4ODdNWlZTaGNSUVk2TGtlb2lQdHJFUHRDV1ZaNDBoWExtd1NSdGY4OWZseWs1VW1aVk5tT1NCZVpnZ1AtejlGTG1xOVNjQXJVOFhWeGEzMkpZZnNrU2psX2xCejFKTmNoRkNiMnFWcmxMZE5JbTdEOVI0N3VYWHBnVDVJdG51b2VFQWlWcTVKeWZxQ0Zhcw?oc=5"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa01QdEVaNUNibHlMamEzeE8zUGJUYzNDNmJjR0N0ajh6Y09CZzM4MFpXcDJjQ0xSV3JsemdLdzNXQ2JNclQ2TThkYUwxVjVwcHQ1bzlFUG14eFl3bmdFUDB3RWRYeDNqLUFCNlY0bUVCaXF3ZkxZRDlmc3JNc3pVMGNKSDFjNGhrdUdfMngybzJfeTh6RGViOXlYWTd1U25TbUE0QWh0MHVYenM0alE?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-49a5186dc7da",
-      "original_title": "FinancialJuice: Ship's crew repeatedly ignored orders from U.S. forces while attempting to breach naval blockade against Iran: Centcom",
-      "published_at": "2026-12-06T19:53:53Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Ship's crew repeatedly ignored orders from U.S. forces while attempting to breach naval blockade against Iran: Centcom",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9882073/Ships-crew-repeatedly-ignored-orders-from-US-forces-while-attempting-to-breach-naval-blockade-against-Iran-Centcom.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9882073/Ships-crew-repeatedly-ignored-orders-from-US-forces-while-attempting-to-breach-naval-blockade-against-Iran-Centcom.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-c85b4bf413ee",
-      "original_title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
-      "published_at": "2026-12-06T19:30:00Z",
-      "discovery_source": "coindesk",
-      "evidence": [
-        {
-          "headline": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
-          "source": "CoinDesk",
-          "snippet": "",
-          "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto"
-        }
-      ],
-      "sources": [
-        {
-          "name": "CoinDesk",
-          "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-db1c754b8c30",
-      "original_title": "FinancialJuice: Iran’s Araqchi through translator in interview with Qatar broadcaster Al Araby: Tehran will not quit negotiation table",
-      "published_at": "2026-12-06T19:09:27Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Iran’s Araqchi through translator in interview with Qatar broadcaster Al Araby: Tehran will not quit negotiation table",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9882063/Irans-Araqchi-through-translator-in-interview-with-Qatar-broadcaster-Al-Araby-Tehran-will-not-quit-negotiation-table.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9882063/Irans-Araqchi-through-translator-in-interview-with-Qatar-broadcaster-Al-Araby-Tehran-will-not-quit-negotiation-table.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-7e25ae2d5cd3",
-      "original_title": "FinancialJuice: Iran’s foreign minister Araqchi through translator in interview with Qatar broadcaster Al Araby: Ball is in Washington's court to reopen Strait of Hormuz",
-      "published_at": "2026-12-06T19:04:39Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Iran’s foreign minister Araqchi through translator in interview with Qatar broadcaster Al Araby: Ball is in Washington's court to reopen Strait of Hormuz",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9882062/Irans-foreign-minister-Araqchi-through-translator-in-interview-with-Qatar-broadcaster-Al-Araby-Ball-is-in-Washingtons-court-to-reopen-Strait-of-Hormuz.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9882062/Irans-foreign-minister-Araqchi-through-translator-in-interview-with-Qatar-broadcaster-Al-Araby-Ball-is-in-Washingtons-court-to-reopen-Strait-of-Hormuz.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-f0ced3cce1d4",
-      "original_title": "Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-      "published_at": "2026-12-06T18:34:55Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-          "source": "PBS",
-          "snippet": "Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis &nbsp;&nbsp; PBS",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMGoxbTNIYTRZNE5ma2hlSUUxM1JNUUNNY1pGN1oxbWw1X0lCemwyc0dtanNOYi1rb0dFWmNJOFVhYkhKcWgwQkFaRmJvNDFFckVpdWtOYlhZUGU4YXNqdVdzamNFbTk3QW1BMGk0QXNyaDd3WTVTNS1qSXZJSjRFVmRzM2J4Z3FScEZRUjJmUlMtdTB5RTFWTUlhNWY5WDUtWlBBcHZkbldGanFWaHgxa3h6akx1bXRTS2w0OGo2ONIBvwFBVV95cUxOMGoxbTNIYTRZNE5ma2hlSUUxM1JNUUNNY1pGN1oxbWw1X0lCemwyc0dtanNOYi1rb0dFWmNJOFVhYkhKcWgwQkFaRmJvNDFFckVpdWtOYlhZUGU4YXNqdVdzamNFbTk3QW1BMGk0QXNyaDd3WTVTNS1qSXZJSjRFVmRzM2J4Z3FScEZRUjJmUlMtdTB5RTFWTUlhNWY5WDUtWlBBcHZkbldGanFWaHgxa3h6akx1bXRTS2w0OGo2OA?oc=5"
-        },
-        {
-          "headline": "A skyscraper in Saudi Arabia’s capital is hit by Iran-backed Houthis as regional tensions rise",
-          "source": "CNBC",
-          "snippet": "A skyscraper in Saudi Arabia’s capital is hit by Iran-backed Houthis as regional tensions rise &nbsp;&nbsp; CNBC",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GRU4xNFlSTkRxQXd0YkljNmcyRDBnTzVEN0FpSm1Dbkl1cFFJanNrSkFuSXNkUjN1RTN2OE53VmZQUTlUTG10MmtlZk95cDRNWkg4cEd0dl9CMVJ1U2xFbjRodEltbXo5eUpxdWFuRFN6eERsaXBmMG9FaDlkUdIBgwFBVV95cUxPa09rREY1bmx3ckFjeWx1NFJuT2Frc2JhWkVfZUh3U0V6Tm9lcjlqdFBJX284ODZTWXZLYWRSaHg4YXVfSzd1NXB6TlVYYzdXX0xyWlRzbnhtX3lCX2RpTjRHX2QtaE1jUDNfOG9RZHJoRGhvQnFZTEdBN0VwcWF3VS1ITQ?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "PBS",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMGoxbTNIYTRZNE5ma2hlSUUxM1JNUUNNY1pGN1oxbWw1X0lCemwyc0dtanNOYi1rb0dFWmNJOFVhYkhKcWgwQkFaRmJvNDFFckVpdWtOYlhZUGU4YXNqdVdzamNFbTk3QW1BMGk0QXNyaDd3WTVTNS1qSXZJSjRFVmRzM2J4Z3FScEZRUjJmUlMtdTB5RTFWTUlhNWY5WDUtWlBBcHZkbldGanFWaHgxa3h6akx1bXRTS2w0OGo2ONIBvwFBVV95cUxOMGoxbTNIYTRZNE5ma2hlSUUxM1JNUUNNY1pGN1oxbWw1X0lCemwyc0dtanNOYi1rb0dFWmNJOFVhYkhKcWgwQkFaRmJvNDFFckVpdWtOYlhZUGU4YXNqdVdzamNFbTk3QW1BMGk0QXNyaDd3WTVTNS1qSXZJSjRFVmRzM2J4Z3FScEZRUjJmUlMtdTB5RTFWTUlhNWY5WDUtWlBBcHZkbldGanFWaHgxa3h6akx1bXRTS2w0OGo2OA?oc=5"
-        },
-        {
-          "name": "CNBC",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GRU4xNFlSTkRxQXd0YkljNmcyRDBnTzVEN0FpSm1Dbkl1cFFJanNrSkFuSXNkUjN1RTN2OE53VmZQUTlUTG10MmtlZk95cDRNWkg4cEd0dl9CMVJ1U2xFbjRodEltbXo5eUpxdWFuRFN6eERsaXBmMG9FaDlkUdIBgwFBVV95cUxPa09rREY1bmx3ckFjeWx1NFJuT2Frc2JhWkVfZUh3U0V6Tm9lcjlqdFBJX284ODZTWXZLYWRSaHg4YXVfSzd1NXB6TlVYYzdXX0xyWlRzbnhtX3lCX2RpTjRHX2QtaE1jUDNfOG9RZHJoRGhvQnFZTEdBN0VwcWF3VS1ITQ?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-2f90ca30d1f5",
-      "original_title": "FinancialJuice: Gambia's Barrow wins re-election, securing third presidential term: provisional results",
-      "published_at": "2026-12-06T17:43:47Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Gambia's Barrow wins re-election, securing third presidential term: provisional results",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9882037/Gambias-Barrow-wins-re-election-securing-third-presidential-term-provisional-results.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9882037/Gambias-Barrow-wins-re-election-securing-third-presidential-term-provisional-results.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-c5708ebfcefd",
-      "original_title": "FinancialJuice: Venezuelan state oil company PDVSA restarts distillation unit at Amuay refinery after brief halt due to fire – sources, documents",
-      "published_at": "2026-12-06T17:43:20Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Venezuelan state oil company PDVSA restarts distillation unit at Amuay refinery after brief halt due to fire – sources, documents",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9882036/Venezuelan-state-oil-company-PDVSA-restarts-distillation-unit-at-Amuay-refinery-after-brief-halt-due-to-fire--sources-documents.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9882036/Venezuelan-state-oil-company-PDVSA-restarts-distillation-unit-at-Amuay-refinery-after-brief-halt-due-to-fire--sources-documents.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-a21fbdddd11a",
-      "original_title": "사우디 리야드 상징 알파이살리아 타워 드론 피격…후티 경고 하루 만 [공부의여신 네트워크] 사우디아라비아 수도 리야드의 대표적인 고층 빌딩인 알파이살리아 타워가 6일(현지시간) 드론에 맞았다고 로이터 통신이 목격자를 인용해 보도했다. AFP 통신 기자도 리야드 도심에서 큰 폭발음을 들었다고 전했지만, 두 보도가 같은 사건인지는 아직 분명하지 않다. 사상자나 피해 규모는 확인되지 않았고, 사우",
-      "published_at": "2026-12-06T16:45:23Z",
-      "discovery_source": "telegram",
-      "evidence": [
-        {
-          "headline": "사우디 리야드 상징 알파이살리아 타워 드론 피격…후티 경고 하루 만 [공부의여신 네트워크] 사우디아라비아 수도 리야드의 대표적인 고층 빌딩인 알파이살리아 타워가 6일(현지시간) 드론에 맞았다고 로이터 통신이 목격자를 인용해 보도했다. AFP 통신 기자도 리야드 도심에서 큰 폭발음을 들었다고 전했지만, 두 보도가 같은 사건인지는 아직 분명하지 않다. 사상자나 피해 규모는 확인되지 않았고, 사우",
-          "source": "Telegram @goddessTTF",
-          "snippet": "사우디 리야드 상징 알파이살리아 타워 드론 피격…후티 경고 하루 만 [공부의여신 네트워크] 사우디아라비아 수도 리야드의 대표적인 고층 빌딩인 알파이살리아 타워가 6일(현지시간) 드론에 맞았다고 로이터 통신이 목격자를 인용해 보도했다. AFP 통신 기자도 리야드 도심에서 큰 폭발음을 들었다고 전했지만, 두 보도가 같은 사건인지는 아직 분명하지 않다. 사상자나 피해 규모는 확인되지 않았고, 사우디 당국의 공식 발표도 아직 없다. 공격 주체도 공식 확인되지 않았다. 이란의 지원을 받는 예멘 후티 반군은 하루 전인 5일 야히야 사리 대변인을 통해, 사우디 주도 연합군이 예멘 수도 사나를 공격하면 알파이살리아 타워와 아람코 본사를 겨냥하겠다고 경고하며 직원들에게 즉시 대피하라고 했다. 사우디와 후티 반군은 지난 10월 이후 거의 매일 충돌하고 있으며, 이 전투는 미국과 이란의 전쟁 구도에도 영향을 주고 있다.",
-          "url": "https://t.me/goddessTTF/87878"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Telegram @goddessTTF",
-          "url": "https://t.me/goddessTTF/87878"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-812b10ce54fe",
-      "original_title": "미국 금리가 훨씬 너무 높습니다! 그 책임은 연준에 있습니다! 우리는, 미국의 무역 지원이 없었다면 파산했을 나라들보다 더 높은 금리를 내고 있습니다. 실제 인플레이션은 없으며, 디플레이션이 있습니다. 주택 시장은 연준 때문에 “죽었고”, 다른 산업들도 뒤따를 것입니다. 작은 금리 인하가 아니라, 거대한 금리 인하가 필요합니다. 그래야 벌어들인 돈을 부채를 갚는 데 쓸 수 있고, 이자가 점점",
-      "published_at": "2026-12-06T16:44:30Z",
-      "discovery_source": "telegram",
-      "evidence": [
-        {
-          "headline": "미국 금리가 훨씬 너무 높습니다! 그 책임은 연준에 있습니다! 우리는, 미국의 무역 지원이 없었다면 파산했을 나라들보다 더 높은 금리를 내고 있습니다. 실제 인플레이션은 없으며, 디플레이션이 있습니다. 주택 시장은 연준 때문에 “죽었고”, 다른 산업들도 뒤따를 것입니다. 작은 금리 인하가 아니라, 거대한 금리 인하가 필요합니다. 그래야 벌어들인 돈을 부채를 갚는 데 쓸 수 있고, 이자가 점점",
-          "source": "Telegram @goddessTTF",
-          "snippet": "미국 금리가 훨씬 너무 높습니다! 그 책임은 연준에 있습니다! 우리는, 미국의 무역 지원이 없었다면 파산했을 나라들보다 더 높은 금리를 내고 있습니다. 실제 인플레이션은 없으며, 디플레이션이 있습니다. 주택 시장은 연준 때문에 “죽었고”, 다른 산업들도 뒤따를 것입니다. 작은 금리 인하가 아니라, 거대한 금리 인하가 필요합니다. 그래야 벌어들인 돈을 부채를 갚는 데 쓸 수 있고, 이자가 점점 더 쌓이게 하는 데 쓰지 않을 수 있습니다. 연준은 신속히 행동해야 합니다. 시간이 매우 중요합니다! 도널드 J. 트럼프 대통령",
-          "url": "https://t.me/goddessTTF/87877"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Telegram @goddessTTF",
-          "url": "https://t.me/goddessTTF/87877"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-bbf4e9cdb573",
-      "original_title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
-      "published_at": "2026-12-06T16:31:23Z",
-      "discovery_source": "coindesk",
-      "evidence": [
-        {
-          "headline": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
-          "source": "CoinDesk",
-          "snippet": "",
-          "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week"
-        }
-      ],
-      "sources": [
-        {
-          "name": "CoinDesk",
-          "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-d85e3699d3c6",
-      "original_title": "Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000",
-      "published_at": "2026-12-06T16:22:03Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000",
-          "source": "CryptoRank",
-          "snippet": "Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000 &nbsp;&nbsp; CryptoRank",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yTUpITndNSGF2SkRiMzFRS0FQQXRqYzYwejlGbTFTYVpiQ1VuSHdfQ24xdUdCVUtnYmlwSnNjZ1ItWExQc190dEdtdm9BcFNaU2p0QkdWNUN4NEZyQURWMG5CSEpEMXlmZWRkMEpCYzRuWVNr?oc=5"
-        },
-        {
-          "headline": "Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000",
-          "source": "Bitcoin Magazine",
-          "snippet": "Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000 &nbsp;&nbsp; Bitcoin Magazine",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yQU5nZEROQ3RFSU5hYkI5SzN0VkhnTVloZ3hMTVBVcG15SDJTekNWdHNQSEsybE10ZGIwdjBJdFRJUmgtTDRrMUFKWFh3OUp6SmQxb28wRkFmZkZhQUlvVzVTbjVCR1pSc2s0bk5aclZQQQ?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "CryptoRank",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yTUpITndNSGF2SkRiMzFRS0FQQXRqYzYwejlGbTFTYVpiQ1VuSHdfQ24xdUdCVUtnYmlwSnNjZ1ItWExQc190dEdtdm9BcFNaU2p0QkdWNUN4NEZyQURWMG5CSEpEMXlmZWRkMEpCYzRuWVNr?oc=5"
-        },
-        {
-          "name": "Bitcoin Magazine",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yQU5nZEROQ3RFSU5hYkI5SzN0VkhnTVloZ3hMTVBVcG15SDJTekNWdHNQSEsybE10ZGIwdjBJdFRJUmgtTDRrMUFKWFh3OUp6SmQxb28wRkFmZkZhQUlvVzVTbjVCR1pSc2s0bk5aclZQQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-1ceeb785c348",
-      "original_title": "Bitcoin Steadies After Reassurances Over AI Encryption Threats",
-      "published_at": "2026-12-06T15:58:59Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Bitcoin Steadies After Reassurances Over AI Encryption Threats",
-          "source": "Bloomberg",
-          "snippet": "Bitcoin Steadies After Reassurances Over AI Encryption Threats &nbsp;&nbsp; Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR0lBTjc4MWpWa2hsUy1yMkFubHNadWxmNDZfLVc1aTNscEtMeng3ZEcwYUdTNGVNRDhSaE96aTJJckk2dFhDQnlUb0RsMk0zeVl0WTZIUVRBTkQxMHdMOG9ZYzUtazlHazlEcG80eDZVenJkTk5mOXVsaFBaaFJBaF9SNFBLbXVRa1JhVkZ3Z2RmZ2F6VDk3cWhNTXF3cXlfTnNOckhONHA1dW1RTzdzYmNxUQ?oc=5"
-        },
-        {
-          "headline": "Bitcoin Steadies After Reassurances Over AI Encryption Threats",
-          "source": "Yahoo Finance",
-          "snippet": "Bitcoin Steadies After Reassurances Over AI Encryption Threats &nbsp;&nbsp; Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdWtlb0lvTlA0aE5tTUNYLVJUdzlESzVTZmdzQktVOEZobTBXVm9lMmlDdVJSZWRXUkNZcVIyUUdtVHdzQ0xOcE53NkFsUzNyMGluT3hLcDZObUhMd2ItakowTVVOazU1N1ZmZUVVekNIZ190b3B0ZW9QY1ZZTFpYX1dTS3kzUU1PcU1RSFBWQWlveDRqLTh3a3ZFeTQ3Qmd5U2lPTA?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR0lBTjc4MWpWa2hsUy1yMkFubHNadWxmNDZfLVc1aTNscEtMeng3ZEcwYUdTNGVNRDhSaE96aTJJckk2dFhDQnlUb0RsMk0zeVl0WTZIUVRBTkQxMHdMOG9ZYzUtazlHazlEcG80eDZVenJkTk5mOXVsaFBaaFJBaF9SNFBLbXVRa1JhVkZ3Z2RmZ2F6VDk3cWhNTXF3cXlfTnNOckhONHA1dW1RTzdzYmNxUQ?oc=5"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdWtlb0lvTlA0aE5tTUNYLVJUdzlESzVTZmdzQktVOEZobTBXVm9lMmlDdVJSZWRXUkNZcVIyUUdtVHdzQ0xOcE53NkFsUzNyMGluT3hLcDZObUhMd2ItakowTVVOazU1N1ZmZUVVekNIZ190b3B0ZW9QY1ZZTFpYX1dTS3kzUU1PcU1RSFBWQWlveDRqLTh3a3ZFeTQ3Qmd5U2lPTA?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-5d158a8bf5c1",
-      "original_title": "Iran's Guards say five tankers on a banned Hormuz route caught fire",
-      "published_at": "2026-12-06T14:26:25Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Iran's Guards say five tankers on a banned Hormuz route caught fire",
-          "source": "MLQ.ai",
-          "snippet": "Iran's Guards say five tankers on a banned Hormuz route caught fire &nbsp;&nbsp; MLQ.ai",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa182TWNNZnAxbzJqR2dsTy1MSjlUcmc3ZHI3MV80SDFsdnJKR0E1LVBhWlViVURZTmhJUlNjTVpYaHhPOTVNUGRlMFhfb0pia3g4bGxMWjZRVGtrS29oM1pPcVRBOGVFcXJEZVFMdHYtNV9GWlBMWnNJYm5zN0tKdGFnNlc3bDBuamF3bUt4TWM?oc=5"
-        },
-        {
-          "headline": "Iran's Guards say five tankers catch fire in Hormuz Strait - Region - World",
-          "source": "Ahram Online",
-          "snippet": "Iran's Guards say five tankers catch fire in Hormuz Strait - Region - World &nbsp;&nbsp; Ahram Online",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oM3NhVVA0eHV5QUp4eExpQ3h0c1h5emxIN1BpOExWaXhQYkhWQXZEdW9OaUVUckRuYnh0VU5GMEFRS1FfaTVtLXJORkNxY0V0dXZ2MUY2dlg?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "MLQ.ai",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa182TWNNZnAxbzJqR2dsTy1MSjlUcmc3ZHI3MV80SDFsdnJKR0E1LVBhWlViVURZTmhJUlNjTVpYaHhPOTVNUGRlMFhfb0pia3g4bGxMWjZRVGtrS29oM1pPcVRBOGVFcXJEZVFMdHYtNV9GWlBMWnNJYm5zN0tKdGFnNlc3bDBuamF3bUt4TWM?oc=5"
-        },
-        {
-          "name": "Ahram Online",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oM3NhVVA0eHV5QUp4eExpQ3h0c1h5emxIN1BpOExWaXhQYkhWQXZEdW9OaUVUckRuYnh0VU5GMEFRS1FfaTVtLXJORkNxY0V0dXZ2MUY2dlg?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-976a42b42c04",
-      "original_title": "Bitcoin Forecast: Is Fear Returning to the Market?",
-      "published_at": "2026-12-06T14:22:50Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Bitcoin Forecast: Is Fear Returning to the Market?",
-          "source": "FOREX.com",
-          "snippet": "Bitcoin Forecast: Is Fear Returning to the Market? &nbsp;&nbsp; FOREX.com",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPckw2ZWNfUUtKLWxhY3dhaEZLOVJJaDR3b1RQeVBjQ3RWV2tyQXFweGQ3QlQtdHVEVHZzeEdmdmQyNzMzSTJyejVoUU13WmpjRnhRbWdsMTlrMXV4MG5odE5WYUtXc0Z6dGtSc0t5OHlSYTg3djNvR3UzQnpCVzFPSEd5VWhDMDBVeG9rUTB3UTZHd21Bc0Q1SUgxQQ?oc=5"
-        },
-        {
-          "headline": "Bitcoin Forecast: Is Fear Returning to the Market?",
-          "source": "StoneX",
-          "snippet": "Bitcoin Forecast: Is Fear Returning to the Market? &nbsp;&nbsp; StoneX",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWtpUHJnbV9abGwzTDdpVWRJM0dyREJDVlozZUNVem9oY21uWTJQbklKOWY3dG90Nnd1YXFxNG5KM0RVbW04SUFESnh4a1hCMW1QeERuWUVtVnNSTkd4eXhpeWRHYmw5ZDR3N1pSR28yNnFyNWM2UlVlc3lwUzFBLTFvVUh0OUQ0LWkzRTBGSmx0TE13MWhoVW9lMXU?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FOREX.com",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPckw2ZWNfUUtKLWxhY3dhaEZLOVJJaDR3b1RQeVBjQ3RWV2tyQXFweGQ3QlQtdHVEVHZzeEdmdmQyNzMzSTJyejVoUU13WmpjRnhRbWdsMTlrMXV4MG5odE5WYUtXc0Z6dGtSc0t5OHlSYTg3djNvR3UzQnpCVzFPSEd5VWhDMDBVeG9rUTB3UTZHd21Bc0Q1SUgxQQ?oc=5"
-        },
-        {
-          "name": "StoneX",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWtpUHJnbV9abGwzTDdpVWRJM0dyREJDVlozZUNVem9oY21uWTJQbklKOWY3dG90Nnd1YXFxNG5KM0RVbW04SUFESnh4a1hCMW1QeERuWUVtVnNSTkd4eXhpeWRHYmw5ZDR3N1pSR28yNnFyNWM2UlVlc3lwUzFBLTFvVUh0OUQ0LWkzRTBGSmx0TE13MWhoVW9lMXU?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-d69031c62c41",
-      "original_title": "FinancialJuice: IMF: staff and Ukrainian authorities reach staff-level agreement on second and third reviews of Ukraine's $8.1 billion EFF",
-      "published_at": "2026-12-06T14:14:02Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: IMF: staff and Ukrainian authorities reach staff-level agreement on second and third reviews of Ukraine's $8.1 billion EFF",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9881967/IMF-staff-and-Ukrainian-authorities-reach-staff-level-agreement-on-second-and-third-reviews-of-Ukraines-81-billion-EFF.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9881967/IMF-staff-and-Ukrainian-authorities-reach-staff-level-agreement-on-second-and-third-reviews-of-Ukraines-81-billion-EFF.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-e6bf0dec4e16",
-      "original_title": "Iran says five oil tankers exploded in Strait of Hormuz",
-      "published_at": "2026-12-06T12:02:12Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Iran says five oil tankers exploded in Strait of Hormuz",
-          "source": "Digg",
-          "snippet": "Iran says five oil tankers exploded in Strait of Hormuz &nbsp;&nbsp; Digg",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XcERDb0tGcDBoSUl4VVk1Ry14RmFuSWhXRTN0OE1EUFU1T3FxYkNQQW4zY1lGY1NOQjVWaUE3UFNESUVvWjBPRmM3Y0x4RFE0U0E?oc=5"
-        },
-        {
-          "headline": "Iran says five oil tankers struck mines in Strait of Hormuz",
-          "source": "AzerNews",
-          "snippet": "Iran says five oil tankers struck mines in Strait of Hormuz &nbsp;&nbsp; AzerNews",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RTEt5YXJJV2NUT2piZEdnNTBiSUFRSkVDOVNpN19oV0hvaG5WZHJLbzlfdkVVVGFxRmdybEhPMFQ2MXRNVEdvWWJucEpudzYxS3oxOQ?oc=5"
-        },
-        {
-          "headline": "Explosions Reported Aboard Five Oil Tankers in Strait of Hormuz as US-Iran Tensions Escalate",
-          "source": "Open Magazine",
-          "snippet": "Explosions Reported Aboard Five Oil Tankers in Strait of Hormuz as US-Iran Tensions Escalate &nbsp;&nbsp; Open Magazine",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb2hmeEVEWlYxdDlPa3ZrMXUzZHlBTjVFV3FKLWlhWmNxNFJXb0I4S2NLVTZlX2l6WEZnZGEtZzdTeXNxOGtaNDJBRjF1SGkwM1BVQVY5ZFd0UU90TzNyWmlMWTVMclFNV1hheFZTbmV2dmhBN0JvWFF5amNJd2JKa3YyaWxCdDhRUE1GT3FwaklaMmJac2JBQjhySHhQdjNZLWlmOE1TajBoWUNxNmF1QkhzWU1jTHpyYTVIbjg3WHRCalRf?oc=5"
-        },
-        {
-          "headline": "Iran claims 5 oil tankers exploded trying to transit Strait of Hormuz",
-          "source": "DT Next",
-          "snippet": "Iran claims 5 oil tankers exploded trying to transit Strait of Hormuz &nbsp;&nbsp; DT Next",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYmxDNXFrZ3pFb1JiUm9udzByNkZPbU91OXFZcjREdy15OWhPUlp6NG00Sl9HN2R2cFpoLUZxNkVkNkxSZ05LQVU3aklkTlhKVktEcEFYVXcyMzV3NXU2TlZZYXZRVUNGRmJsc2UxLTk1Uk5YRTBGTzZ2WDhUQ1lGZlNLUkhUVngwanNFbVF2RHNSbVdfbVlZNnBfSFlZd1ZEMzRuTNIBsgFBVV95cUxPbUVOdFBsa2t5RGVmTHYyNjdLTERFS01LX3UxM1FGbE1lYzJ6QVRQZVFLVXo2eDh5eDdiMnU3Q0pKM1c1ME0yX0pVdmRYMDR0b0dfWWxQWDU3a1RFdzNLeFVWYU8xOVMwR3ZhLVRXaTgwQ1hiU1FjdHJodUtfUU5MRnRieXd0bnJYWmFTaXA2eElaSlJiZmVsRE1VcTB2OUFpUUJKdW9HRG5xcWhJVlFZSHR3?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Digg",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XcERDb0tGcDBoSUl4VVk1Ry14RmFuSWhXRTN0OE1EUFU1T3FxYkNQQW4zY1lGY1NOQjVWaUE3UFNESUVvWjBPRmM3Y0x4RFE0U0E?oc=5"
-        },
-        {
-          "name": "AzerNews",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RTEt5YXJJV2NUT2piZEdnNTBiSUFRSkVDOVNpN19oV0hvaG5WZHJLbzlfdkVVVGFxRmdybEhPMFQ2MXRNVEdvWWJucEpudzYxS3oxOQ?oc=5"
-        },
-        {
-          "name": "Open Magazine",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb2hmeEVEWlYxdDlPa3ZrMXUzZHlBTjVFV3FKLWlhWmNxNFJXb0I4S2NLVTZlX2l6WEZnZGEtZzdTeXNxOGtaNDJBRjF1SGkwM1BVQVY5ZFd0UU90TzNyWmlMWTVMclFNV1hheFZTbmV2dmhBN0JvWFF5amNJd2JKa3YyaWxCdDhRUE1GT3FwaklaMmJac2JBQjhySHhQdjNZLWlmOE1TajBoWUNxNmF1QkhzWU1jTHpyYTVIbjg3WHRCalRf?oc=5"
-        },
-        {
-          "name": "DT Next",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYmxDNXFrZ3pFb1JiUm9udzByNkZPbU91OXFZcjREdy15OWhPUlp6NG00Sl9HN2R2cFpoLUZxNkVkNkxSZ05LQVU3aklkTlhKVktEcEFYVXcyMzV3NXU2TlZZYXZRVUNGRmJsc2UxLTk1Uk5YRTBGTzZ2WDhUQ1lGZlNLUkhUVngwanNFbVF2RHNSbVdfbVlZNnBfSFlZd1ZEMzRuTNIBsgFBVV95cUxPbUVOdFBsa2t5RGVmTHYyNjdLTERFS01LX3UxM1FGbE1lYzJ6QVRQZVFLVXo2eDh5eDdiMnU3Q0pKM1c1ME0yX0pVdmRYMDR0b0dfWWxQWDU3a1RFdzNLeFVWYU8xOVMwR3ZhLVRXaTgwQ1hiU1FjdHJodUtfUU5MRnRieXd0bnJYWmFTaXA2eElaSlJiZmVsRE1VcTB2OUFpUUJKdW9HRG5xcWhJVlFZSHR3?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-6356926f0257",
-      "original_title": "Bitcoin BTC (BTC-USD) Live Price, News, Chart and Price History",
-      "published_at": "2026-12-06T11:44:15Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Bitcoin BTC (BTC-USD) Live Price, News, Chart and Price History",
-          "source": "Yahoo Finance Australia",
-          "snippet": "Bitcoin BTC (BTC-USD) Live Price, News, Chart and Price History &nbsp;&nbsp; Yahoo Finance Australia",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vY3UycVZqZEJIblcwdHR4dFFWTkl0YTNSZUNDdXl5bk9zdjVockJaMVJUZlEzYmFDLWlTSUJyX0FHdmVnOFFodWhUZE9MMjRXYmlBVlJB?oc=5"
-        },
-        {
-          "headline": "Bitcoin BTC (BTC-USD) Live Price, News, Chart & Price History",
-          "source": "Yahoo! Finance Canada",
-          "snippet": "Bitcoin BTC (BTC-USD) Live Price, News, Chart & Price History &nbsp;&nbsp; Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HSGlGRjBhSUlQdXZtSXRJWmhTcWlLMmt2WEM2WFk0LV9Bd3BzOGNZQzJmQXJycTBZcmpSNWZiWHMzMDdzY3cyQzlKYXNYSk0tUF9MVzdB?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Yahoo Finance Australia",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vY3UycVZqZEJIblcwdHR4dFFWTkl0YTNSZUNDdXl5bk9zdjVockJaMVJUZlEzYmFDLWlTSUJyX0FHdmVnOFFodWhUZE9MMjRXYmlBVlJB?oc=5"
-        },
-        {
-          "name": "Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HSGlGRjBhSUlQdXZtSXRJWmhTcWlLMmt2WEM2WFk0LV9Bd3BzOGNZQzJmQXJycTBZcmpSNWZiWHMzMDdzY3cyQzlKYXNYSk0tUF9MVzdB?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-fa2d0086468e",
-      "original_title": "Trump Media Transfers $25 Million to Cover Blockchain.com Margin Call on $200 Million Bitcoin Loan",
-      "published_at": "2026-12-06T11:21:41Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Trump Media Transfers $25 Million to Cover Blockchain.com Margin Call on $200 Million Bitcoin Loan",
-          "source": "NewsCord",
-          "snippet": "Trump Media Transfers $25 Million to Cover Blockchain.com Margin Call on $200 Million Bitcoin Loan &nbsp;&nbsp; NewsCord",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcVpCa2JwRXRtNERHSThwUkxtejNBUGZtWklZWTZ1NXp3d2FWWkd3Z3ZWcE1ZQ1JfTG9IaGM2SmZPMVVPb2RyQVpjQlVfU0FJZ29KckswcWlZY2lWZTc4WjRPVHNKZmVCYjRrd3Y0S1BWUU9LVHdrRThaRTNMaVNnOFlrWWVKOTdaN2czSFl0dWZXVFUydmtqTDRiREl6d0RobjMtTHg3cUFYcHZ2cXk1ak5YZzJJZW9qeDhvT0dxN3ZWdFdRcHVpb0MtWG9KMHR3ajQyQm1VSjRvVHhNV245TTBlZ3hPX3gtcGc?oc=5"
-        },
-        {
-          "headline": "Trump Media sent $25 million to cover a margin call on its Bitcoin-backed loan, Reuters reports",
-          "source": "CryptoSlate",
-          "snippet": "Trump Media sent $25 million to cover a margin call on its Bitcoin-backed loan, Reuters reports &nbsp;&nbsp; CryptoSlate",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYlE4N0ZUQzdITUQ3Z1NlZnpIaGZMSnIyWHluUlZRVlVRbzkxZ1RMS1VPOFUwZ0txRS1wSVRFWVVENTF2Mjgxd0w4bDM5ZFMxRDA1UjRTamJKZmpYQk9HVTZsM3lOdWVzd0lwT0hNV1E2VFU2azdnRzJNNll6MEZkN0Z0b2lNWHEyM0lZaTd3S3dGd2xFNzFUcFVGTkdjZl9xYlJQcWFHZ0tnWHI5MGR2Uy1wNzZCd1ViSHc?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "NewsCord",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcVpCa2JwRXRtNERHSThwUkxtejNBUGZtWklZWTZ1NXp3d2FWWkd3Z3ZWcE1ZQ1JfTG9IaGM2SmZPMVVPb2RyQVpjQlVfU0FJZ29KckswcWlZY2lWZTc4WjRPVHNKZmVCYjRrd3Y0S1BWUU9LVHdrRThaRTNMaVNnOFlrWWVKOTdaN2czSFl0dWZXVFUydmtqTDRiREl6d0RobjMtTHg3cUFYcHZ2cXk1ak5YZzJJZW9qeDhvT0dxN3ZWdFdRcHVpb0MtWG9KMHR3ajQyQm1VSjRvVHhNV245TTBlZ3hPX3gtcGc?oc=5"
-        },
-        {
-          "name": "CryptoSlate",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYlE4N0ZUQzdITUQ3Z1NlZnpIaGZMSnIyWHluUlZRVlVRbzkxZ1RMS1VPOFUwZ0txRS1wSVRFWVVENTF2Mjgxd0w4bDM5ZFMxRDA1UjRTamJKZmpYQk9HVTZsM3lOdWVzd0lwT0hNV1E2VFU2azdnRzJNNll6MEZkN0Z0b2lNWHEyM0lZaTd3S3dGd2xFNzFUcFVGTkdjZl9xYlJQcWFHZ0tnWHI5MGR2Uy1wNzZCd1ViSHc?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-6f6630b99e90",
-      "original_title": "Iran's Revolutionary Guards say they hit 5 tankers in Strait of Hormuz",
-      "published_at": "2026-12-06T09:39:05Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Iran's Revolutionary Guards say they hit 5 tankers in Strait of Hormuz",
-          "source": "DW.com",
-          "snippet": "Iran's Revolutionary Guards say they hit 5 tankers in Strait of Hormuz &nbsp;&nbsp; DW.com",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSlo1VExZNUpOVHNYWjVWeV80WmpBWXNWdC14NFZ3cUhHRWljWktja05lMEJRMXNkSFNKOHRfVnc3THlMcUJHV21Bd1JKSm9QSzc1dEJuSW1sVS1NRGZiOTM1bjdKV3FhVF9ScVNqa0E2d0dlZFNOLVZsVWFpblZzaHdPV2tNTWxISWpBN3pLeW1NY082RXZUUNIBmAFBVV95cUxOQUI0QXlnQU5zbTBLWDZoeGdPVElwWE5sS2J2bzdDb0Z4YWFGYjhVUVhEOVpsaHp0ZVJhSEROM0RZNWVKTkEyYng3RmU3T2d6VWhhaUk4V2hqX25iYW1hbUszNVVzdjZRaE1uMzRSeDllSlFHRVFRTDFUT0IyUGtONWNPdjk2MW1sNFVBVUxoVGlTNUJodGlYQg?oc=5"
-        },
-        {
-          "headline": "Iran’s Guards Say Two Tankers Hit Mines in Strait of Hormuz",
-          "source": "EnergyNow.com",
-          "snippet": "Iran’s Guards Say Two Tankers Hit Mines in Strait of Hormuz &nbsp;&nbsp; EnergyNow.com",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOamJLVm5XOWtabTJVVmRTZHgwMkxqdGtFdHhYYU5HYzBGdlhlQ19hcjZyTjRPWTJ6X1ZKYmtPdjIyMVc4ZWw5eWIya284SThKQ2ZVWm14MlljRjlfRHVFd1ZsRlBZWG5qdzh5OERHOVI1azM3REMya08xcW1oWHlXdG5YTUdINi1EcDR2WUQxczg0QVE?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "DW.com",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSlo1VExZNUpOVHNYWjVWeV80WmpBWXNWdC14NFZ3cUhHRWljWktja05lMEJRMXNkSFNKOHRfVnc3THlMcUJHV21Bd1JKSm9QSzc1dEJuSW1sVS1NRGZiOTM1bjdKV3FhVF9ScVNqa0E2d0dlZFNOLVZsVWFpblZzaHdPV2tNTWxISWpBN3pLeW1NY082RXZUUNIBmAFBVV95cUxOQUI0QXlnQU5zbTBLWDZoeGdPVElwWE5sS2J2bzdDb0Z4YWFGYjhVUVhEOVpsaHp0ZVJhSEROM0RZNWVKTkEyYng3RmU3T2d6VWhhaUk4V2hqX25iYW1hbUszNVVzdjZRaE1uMzRSeDllSlFHRVFRTDFUT0IyUGtONWNPdjk2MW1sNFVBVUxoVGlTNUJodGlYQg?oc=5"
-        },
-        {
-          "name": "EnergyNow.com",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOamJLVm5XOWtabTJVVmRTZHgwMkxqdGtFdHhYYU5HYzBGdlhlQ19hcjZyTjRPWTJ6X1ZKYmtPdjIyMVc4ZWw5eWIya284SThKQ2ZVWm14MlljRjlfRHVFd1ZsRlBZWG5qdzh5OERHOVI1azM3REMya08xcW1oWHlXdG5YTUdINi1EcDR2WUQxczg0QVE?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-952fbbc1200a",
-      "original_title": "Watch Out: Major Token Unlocks Are Coming for 11 Altcoins This Week—Here’s the Day-by-Day, Hour-by-Hour Schedule",
-      "published_at": "2026-12-06T09:29:32Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Watch Out: Major Token Unlocks Are Coming for 11 Altcoins This Week—Here’s the Day-by-Day, Hour-by-Hour Schedule",
-          "source": "Cryptonews.net",
-          "snippet": "Watch Out: Major Token Unlocks Are Coming for 11 Altcoins This Week—Here’s the Day-by-Day, Hour-by-Hour Schedule &nbsp;&nbsp; Cryptonews.net",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GUmJLVmc3TjFwbmtzQkxWQktyalZTUGdMem5icFc0eERSWmFZLUh5bnlrUVZPelJiSG9FM2lFSElqTmNHRmVsQnkxeDFHWXU3Y1ZRTkl1VGoyQQ?oc=5"
-        },
-        {
-          "headline": "Watch Out: Major Token Unlocks Are Coming for 11 Altcoins This Week—Here’s the Day-by-Day, Hour-by-Hour Schedule",
-          "source": "Bitcoin Sistemi",
-          "snippet": "Watch Out: Major Token Unlocks Are Coming for 11 Altcoins This Week—Here’s the Day-by-Day, Hour-by-Hour Schedule &nbsp;&nbsp; Bitcoin Sistemi",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMzRTYTZERDhYX25YeTRMUDZOWjZKdVJyaFQ4SmxCMko0a2JMSzJCMXBHTmRvUENMWXJIMEhEWW1WVW1pQ1JuWk1saEZXNXJoM1VxTU5Ta1BnS21SMWdfUTlwMjJacThwbkY5cGRxczRYUW9Vc25ycjVuYlJObkNxNVFzRmZxMzctM1lyQV9IcWJ6LVZ1X2lfXy1FdnlZUEh4SjhWVS1zQ1ZGT3IzVUJYY1ZfRnd1OGRULTFBRGU2MmpOR1VZY2owLW8xRQ?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Cryptonews.net",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GUmJLVmc3TjFwbmtzQkxWQktyalZTUGdMem5icFc0eERSWmFZLUh5bnlrUVZPelJiSG9FM2lFSElqTmNHRmVsQnkxeDFHWXU3Y1ZRTkl1VGoyQQ?oc=5"
-        },
-        {
-          "name": "Bitcoin Sistemi",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMzRTYTZERDhYX25YeTRMUDZOWjZKdVJyaFQ4SmxCMko0a2JMSzJCMXBHTmRvUENMWXJIMEhEWW1WVW1pQ1JuWk1saEZXNXJoM1VxTU5Ta1BnS21SMWdfUTlwMjJacThwbkY5cGRxczRYUW9Vc25ycjVuYlJObkNxNVFzRmZxMzctM1lyQV9IcWJ6LVZ1X2lfXy1FdnlZUEh4SjhWVS1zQ1ZGT3IzVUJYY1ZfRnd1OGRULTFBRGU2MmpOR1VZY2owLW8xRQ?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-0dd06424f12b",
-      "original_title": "CIA Chief Says Iran Could Lose All Oil Revenue by Year-End",
-      "published_at": "2026-12-06T08:47:12Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "CIA Chief Says Iran Could Lose All Oil Revenue by Year-End",
-          "source": "Khaama Press",
-          "snippet": "CIA Chief Says Iran Could Lose All Oil Revenue by Year-End &nbsp;&nbsp; Khaama Press",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rM1A5MmNTckVpT2F2U01ka3phVzBlTms5TFdQVmZ2clBoQ1hIaDA0WURSVTRxU1JqS0EzR182QXcxTUZHWXoyakxwODlXQnU4YmRJb2ZRbW1OWXF6emYtOVBrdnJ4eURHcnR6b2lFVFdYSC1WU0E?oc=5"
-        },
-        {
-          "headline": "CIA chief says Iran’s oil revenue will dry up by year-end",
-          "source": "Iran International",
-          "snippet": "CIA chief says Iran’s oil revenue will dry up by year-end &nbsp;&nbsp; Iran International",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jMnJFLVpmSEw2bGZka1Byc2NRZ043azkweTRxZjJTcmd2WVhuY2tBd2pPSkhSaUh4UnhRSXk4cy13RGtyNk1oSXlrajFBc1ZpRUE?oc=5"
-        },
-        {
-          "headline": "CIA Chief Says Iran Will Lose Oil Revenue by December",
-          "source": "cwibc.co.id",
-          "snippet": "CIA Chief Says Iran Will Lose Oil Revenue by December &nbsp;&nbsp; cwibc.co.id",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE01bXJWenRGekhWMlQ3SVp4VHZtQTRGSkZaNUZEZlZmZklRMHowcW1xOEI1dVhreXJhUHZoVjU2NHB1SkxBbl9VZm5zTXJMajFIWG1tdExPb2d1TW5hQy1iT3V3?oc=5"
-        },
-        {
-          "headline": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
-          "source": "Energy Connects",
-          "snippet": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says &nbsp;&nbsp; Energy Connects",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaWpJVlJiblYyY21mY0EtTEVCVTdSdmVWX2lkQXJYbXJaVDNCZzJSTjdjanFpNDd1TXNOTXZ5UURrTklEdDdVRlNMc2FyN1c4cjQxc0FCbGJzaUdGRDc2LXZ1WEhTWlMtRk1CclBkd2dOZjBjMl9xNURSMnFXZ0JZbnBONXU5WERJNGlkMXhpS0otMjd6bHhOU010dExCTVAteDVJRC1nWlRXTGtOSG1JSlduUQ?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Khaama Press",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rM1A5MmNTckVpT2F2U01ka3phVzBlTms5TFdQVmZ2clBoQ1hIaDA0WURSVTRxU1JqS0EzR182QXcxTUZHWXoyakxwODlXQnU4YmRJb2ZRbW1OWXF6emYtOVBrdnJ4eURHcnR6b2lFVFdYSC1WU0E?oc=5"
-        },
-        {
-          "name": "Iran International",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jMnJFLVpmSEw2bGZka1Byc2NRZ043azkweTRxZjJTcmd2WVhuY2tBd2pPSkhSaUh4UnhRSXk4cy13RGtyNk1oSXlrajFBc1ZpRUE?oc=5"
-        },
-        {
-          "name": "cwibc.co.id",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE01bXJWenRGekhWMlQ3SVp4VHZtQTRGSkZaNUZEZlZmZklRMHowcW1xOEI1dVhreXJhUHZoVjU2NHB1SkxBbl9VZm5zTXJMajFIWG1tdExPb2d1TW5hQy1iT3V3?oc=5"
-        },
-        {
-          "name": "Energy Connects",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaWpJVlJiblYyY21mY0EtTEVCVTdSdmVWX2lkQXJYbXJaVDNCZzJSTjdjanFpNDd1TXNOTXZ5UURrTklEdDdVRlNMc2FyN1c4cjQxc0FCbGJzaUdGRDc2LXZ1WEhTWlMtRk1CclBkd2dOZjBjMl9xNURSMnFXZ0JZbnBONXU5WERJNGlkMXhpS0otMjd6bHhOU010dExCTVAteDVJRC1nWlRXTGtOSG1JSlduUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-3fa7808325ef",
-      "original_title": "Bitcoin holders lock in a record $4 billion in single-day losses",
-      "published_at": "2026-12-06T08:14:21Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Bitcoin holders lock in a record $4 billion in single-day losses",
-          "source": "Yahoo Finance",
-          "snippet": "Bitcoin holders lock in a record $4 billion in single-day losses &nbsp;&nbsp; Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVFU1YUxZQUdMNVZ1ME8zNGVTLUd4cXlCLVVrXzJNUEt0YXZOUTI5b1JkVlB2c2JJbjF2MzFFSzhObHNxZW9QbjJ5aC1JNFBtWkc1WjVfb3MtYWdEbmFmZ0JnRlRMbFhnZm5QT3ExRzZhWDVLZExrRXlnYlBsSi1PZ2lIblM0MlJzeGFkczFMT2JxSEtVQk1Ha0Fn?oc=5"
-        },
-        {
-          "headline": "Bitcoin Holders Realize Record $5 Billion in Losses in One Day",
-          "source": "TradingView",
-          "snippet": "Bitcoin Holders Realize Record $5 Billion in Losses in One Day &nbsp;&nbsp; TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMzN5WHd4ZXQyMmVUZWc1ZzFRUmZEa1dpSGVENndJZ3JwVEdKNk9DeFY3bWxtSkladm8zOE9tX2NmelZfdTJfRVNLZk5jdGlpV0RwNThMTmxCX3NhUDdSOWhnSURTX3pYeEE0UFBjVmo0SHhjaUhBclpGMkxGT1R3Rm03bFFFV1FseEdHQnZDQ21ya1BDUjVTbTVILVVURG93eVFRcUJEaTVWOXZpSlhPMUNQY2pBUUp6dzRfSXdndzZUdw?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVFU1YUxZQUdMNVZ1ME8zNGVTLUd4cXlCLVVrXzJNUEt0YXZOUTI5b1JkVlB2c2JJbjF2MzFFSzhObHNxZW9QbjJ5aC1JNFBtWkc1WjVfb3MtYWdEbmFmZ0JnRlRMbFhnZm5QT3ExRzZhWDVLZExrRXlnYlBsSi1PZ2lIblM0MlJzeGFkczFMT2JxSEtVQk1Ha0Fn?oc=5"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMzN5WHd4ZXQyMmVUZWc1ZzFRUmZEa1dpSGVENndJZ3JwVEdKNk9DeFY3bWxtSkladm8zOE9tX2NmelZfdTJfRVNLZk5jdGlpV0RwNThMTmxCX3NhUDdSOWhnSURTX3pYeEE0UFBjVmo0SHhjaUhBclpGMkxGT1R3Rm03bFFFV1FseEdHQnZDQ21ya1BDUjVTbTVILVVURG93eVFRcUJEaTVWOXZpSlhPMUNQY2pBUUp6dzRfSXdndzZUdw?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-79ccef379995",
-      "original_title": "Trump Media sent $25 million to cover a margin call on its Bitcoin-backed loan, Reuters reports",
-      "published_at": "2026-12-06T07:30:00Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Trump Media sent $25 million to cover a margin call on its Bitcoin-backed loan, Reuters reports",
-          "source": "CryptoSlate",
-          "snippet": "Trump Media sent $25 million to cover a margin call on its Bitcoin-backed loan, Reuters reports &nbsp;&nbsp; CryptoSlate",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYlE4N0ZUQzdITUQ3Z1NlZnpIaGZMSnIyWHluUlZRVlVRbzkxZ1RMS1VPOFUwZ0txRS1wSVRFWVVENTF2Mjgxd0w4bDM5ZFMxRDA1UjRTamJKZmpYQk9HVTZsM3lOdWVzd0lwT0hNV1E2VFU2azdnRzJNNll6MEZkN0Z0b2lNWHEyM0lZaTd3S3dGd2xFNzFUcFVGTkdjZl9xYlJQcWFHZ0tnWHI5MGR2Uy1wNzZCd1ViSHc?oc=5"
-        },
-        {
-          "headline": "Trump Media Moves $25M After Margin Call on Bitcoin-backed Loan",
-          "source": "Briefs Finance",
-          "snippet": "Trump Media Moves $25M After Margin Call on Bitcoin-backed Loan &nbsp;&nbsp; Briefs Finance",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObWhEU09rdzkxMWFIM2tzMlo2Z0R2Vjg1SHRCTUNuNzBzUGRsNndLTXFjMExVUF9kQmU0QWFhb19oYTJNSUh0ekRFVV83S0JSRWRJbzBqR3RSY1NQeU5TNjQtN0FQYnJ4QVdWNE1vOElNUzZvOVJxSjFERm9ScjByWnl2dllyLUJmNDRUZGZCMW9rZw?oc=5"
-        },
-        {
-          "headline": "Trump Media transfers $25 million to cover bitcoin margin call, Reuters reports",
-          "source": "Digg",
-          "snippet": "Trump Media transfers $25 million to cover bitcoin margin call, Reuters reports &nbsp;&nbsp; Digg",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ITmF6YWx4VUh4a0xELXRBRnN5bWhBdkQ1dnh3T200b3RBZFlKSDhQNm1BMUtWVzQxeTR3bUtTMnV6Qjdy?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "CryptoSlate",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYlE4N0ZUQzdITUQ3Z1NlZnpIaGZMSnIyWHluUlZRVlVRbzkxZ1RMS1VPOFUwZ0txRS1wSVRFWVVENTF2Mjgxd0w4bDM5ZFMxRDA1UjRTamJKZmpYQk9HVTZsM3lOdWVzd0lwT0hNV1E2VFU2azdnRzJNNll6MEZkN0Z0b2lNWHEyM0lZaTd3S3dGd2xFNzFUcFVGTkdjZl9xYlJQcWFHZ0tnWHI5MGR2Uy1wNzZCd1ViSHc?oc=5"
-        },
-        {
-          "name": "Briefs Finance",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObWhEU09rdzkxMWFIM2tzMlo2Z0R2Vjg1SHRCTUNuNzBzUGRsNndLTXFjMExVUF9kQmU0QWFhb19oYTJNSUh0ekRFVV83S0JSRWRJbzBqR3RSY1NQeU5TNjQtN0FQYnJ4QVdWNE1vOElNUzZvOVJxSjFERm9ScjByWnl2dllyLUJmNDRUZGZCMW9rZw?oc=5"
-        },
-        {
-          "name": "Digg",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ITmF6YWx4VUh4a0xELXRBRnN5bWhBdkQ1dnh3T200b3RBZFlKSDhQNm1BMUtWVzQxeTR3bUtTMnV6Qjdy?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-33a35ead5aa5",
-      "original_title": "FinancialJuice: BoJ notifies government of plan to raise policy interest rate to 1.5% from 1.25% at next meeting on Dec. 17-18, Kyodo reports",
-      "published_at": "2026-12-06T06:20:08Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: BoJ notifies government of plan to raise policy interest rate to 1.5% from 1.25% at next meeting on Dec. 17-18, Kyodo reports",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9881856/BoJ-notifies-government-of-plan-to-raise-policy-interest-rate-to-15-from-125-at-next-meeting-on-Dec-17-18-Kyodo-reports.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9881856/BoJ-notifies-government-of-plan-to-raise-policy-interest-rate-to-15-from-125-at-next-meeting-on-Dec-17-18-Kyodo-reports.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-05426283986e",
-      "original_title": "Trump Media Got Margin Call on Bitcoin-Backed Loan: Reuters",
-      "published_at": "2026-12-06T06:08:52Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Trump Media Got Margin Call on Bitcoin-Backed Loan: Reuters",
-          "source": "The Defiant",
-          "snippet": "Trump Media Got Margin Call on Bitcoin-Backed Loan: Reuters &nbsp;&nbsp; The Defiant",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM3cwVnBoRi1UNlRIak1VTzZhaXNYN2dGbzlYNzNKZ3YxMmp0cTBSZDA0R1ZUMG9zWGJvS0YtZHZhV3JSY1ZCU2FQZi1hcGluS29ILUtDVDFmbURNc2lrcjdDVm1qamhOa3NQNHlidUZ4bEJ3RTR3S3lodTBsN2kycHJWd0ZuRG1VVWdNbFIwa0lMMEN6ZF85ajNSMjhWVFc5QW9YYkY4SQ?oc=5"
-        },
-        {
-          "headline": "Trump Media Moves $25M After Margin Call on Bitcoin-backed Loan",
-          "source": "Briefs Finance",
-          "snippet": "Trump Media Moves $25M After Margin Call on Bitcoin-backed Loan &nbsp;&nbsp; Briefs Finance",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObWhEU09rdzkxMWFIM2tzMlo2Z0R2Vjg1SHRCTUNuNzBzUGRsNndLTXFjMExVUF9kQmU0QWFhb19oYTJNSUh0ekRFVV83S0JSRWRJbzBqR3RSY1NQeU5TNjQtN0FQYnJ4QVdWNE1vOElNUzZvOVJxSjFERm9ScjByWnl2dllyLUJmNDRUZGZCMW9rZw?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "The Defiant",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM3cwVnBoRi1UNlRIak1VTzZhaXNYN2dGbzlYNzNKZ3YxMmp0cTBSZDA0R1ZUMG9zWGJvS0YtZHZhV3JSY1ZCU2FQZi1hcGluS29ILUtDVDFmbURNc2lrcjdDVm1qamhOa3NQNHlidUZ4bEJ3RTR3S3lodTBsN2kycHJWd0ZuRG1VVWdNbFIwa0lMMEN6ZF85ajNSMjhWVFc5QW9YYkY4SQ?oc=5"
-        },
-        {
-          "name": "Briefs Finance",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObWhEU09rdzkxMWFIM2tzMlo2Z0R2Vjg1SHRCTUNuNzBzUGRsNndLTXFjMExVUF9kQmU0QWFhb19oYTJNSUh0ekRFVV83S0JSRWRJbzBqR3RSY1NQeU5TNjQtN0FQYnJ4QVdWNE1vOElNUzZvOVJxSjFERm9ScjByWnl2dllyLUJmNDRUZGZCMW9rZw?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-f7e27f9dd5ee",
-      "original_title": "Trump Media Moves $25M After Margin Call on Bitcoin-backed Loan",
-      "published_at": "2026-12-06T03:43:00Z",
-      "discovery_source": "coindesk",
-      "evidence": [
-        {
-          "headline": "Trump Media Moves $25M After Margin Call on Bitcoin-backed Loan",
-          "source": "Briefs Finance",
-          "snippet": "Trump Media Moves $25M After Margin Call on Bitcoin-backed Loan &nbsp;&nbsp; Briefs Finance",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObWhEU09rdzkxMWFIM2tzMlo2Z0R2Vjg1SHRCTUNuNzBzUGRsNndLTXFjMExVUF9kQmU0QWFhb19oYTJNSUh0ekRFVV83S0JSRWRJbzBqR3RSY1NQeU5TNjQtN0FQYnJ4QVdWNE1vOElNUzZvOVJxSjFERm9ScjByWnl2dllyLUJmNDRUZGZCMW9rZw?oc=5"
-        },
-        {
-          "headline": "Trump Media Covers $25M Margin Call as Bitcoin Sinks Below $44K",
-          "source": "Bitbo",
-          "snippet": "Trump Media Covers $25M Margin Call as Bitcoin Sinks Below $44K &nbsp;&nbsp; Bitbo",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaclctRVgyRnFoODMyMmpwcVpSR1pzSGJhMEpkTjBELUF3U05xLXZMVDdDTm9RNUMtVWxLblFfcmpiVEhTWkxWdEEwZjQydURvalE4ZThrSWVUZGhyNkdHSXNRR2Y?oc=5"
-        },
-        {
-          "headline": "Trump Media hit with margin call on its bitcoin-backed loan",
-          "source": "Pasquale Pillitteri",
-          "snippet": "Trump Media hit with margin call on its bitcoin-backed loan &nbsp;&nbsp; Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb2xtdjY3ZnlLZllXSzJhVnF1TVEzTjVES3FUS3lfNTl0VndldGRVSEROMWczNWpxdXBGNl9OQUxldUoxMGNYTjFudWctbEN1MzVDNG45dzYtVzFuWGIxeU9zMFRqekU2SDRFOTVFRmFQN3FNeUQtRU03QjJCb3Y3Vjltb3BWN28?oc=5"
-        },
-        {
-          "headline": "Trump Media Sends $25M After Bitcoin Loan Margin Call as BTC Dips to $42K",
-          "source": "TradingView",
-          "snippet": "Trump Media Sends $25M After Bitcoin Loan Margin Call as BTC Dips to $42K &nbsp;&nbsp; TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOWZaeWdWVUF3MjFTY29jd0luYjJodUVXQUFUMTdKTWN5RktEWEdTUmF2QTZneUphMU5SMy10bHkwQld0UFJONEU2cWtzMXNyblplX3k5aHFlY3dnWkNVbmZ0d3JBQ2MwaVdKNkdHVDRDUWd3M0llWjVKRUNIcFI0MXJZbUJ1anAxckdXeXo0UW81V3NORlo1M1JZdi1naThrdnBmUFpQUFUyT1NsUmRTOUFDZU1JUmtYUDlDYVpWUVU4Tk8zd2NCUmZORQ?oc=5"
-        },
-        {
-          "headline": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
-          "source": "CoinDesk",
-          "snippet": "",
-          "url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Briefs Finance",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObWhEU09rdzkxMWFIM2tzMlo2Z0R2Vjg1SHRCTUNuNzBzUGRsNndLTXFjMExVUF9kQmU0QWFhb19oYTJNSUh0ekRFVV83S0JSRWRJbzBqR3RSY1NQeU5TNjQtN0FQYnJ4QVdWNE1vOElNUzZvOVJxSjFERm9ScjByWnl2dllyLUJmNDRUZGZCMW9rZw?oc=5"
-        },
-        {
-          "name": "Bitbo",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaclctRVgyRnFoODMyMmpwcVpSR1pzSGJhMEpkTjBELUF3U05xLXZMVDdDTm9RNUMtVWxLblFfcmpiVEhTWkxWdEEwZjQydURvalE4ZThrSWVUZGhyNkdHSXNRR2Y?oc=5"
-        },
-        {
-          "name": "Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb2xtdjY3ZnlLZllXSzJhVnF1TVEzTjVES3FUS3lfNTl0VndldGRVSEROMWczNWpxdXBGNl9OQUxldUoxMGNYTjFudWctbEN1MzVDNG45dzYtVzFuWGIxeU9zMFRqekU2SDRFOTVFRmFQN3FNeUQtRU03QjJCb3Y3Vjltb3BWN28?oc=5"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOWZaeWdWVUF3MjFTY29jd0luYjJodUVXQUFUMTdKTWN5RktEWEdTUmF2QTZneUphMU5SMy10bHkwQld0UFJONEU2cWtzMXNyblplX3k5aHFlY3dnWkNVbmZ0d3JBQ2MwaVdKNkdHVDRDUWd3M0llWjVKRUNIcFI0MXJZbUJ1anAxckdXeXo0UW81V3NORlo1M1JZdi1naThrdnBmUFpQUFUyT1NsUmRTOUFDZU1JUmtYUDlDYVpWUVU4Tk8zd2NCUmZORQ?oc=5"
-        },
-        {
-          "name": "CoinDesk",
-          "url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-375967f57016",
-      "original_title": "Why a scare has sent bitcoin and other crypto down sharply",
-      "published_at": "2026-12-06T03:37:48Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Why a scare has sent bitcoin and other crypto down sharply",
-          "source": "1News",
-          "snippet": "Why a scare has sent bitcoin and other crypto down sharply &nbsp;&nbsp; 1News",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbWZPX0d0LTh6WjR5Q0pXMGFsWFBjR3BtY1didkVIMmdUVk1UVkhoakstZk1fRWFkUkxIbG12Qi11RmJkd1hMQllFYmU4WDdMX3BDZkxyTUhyRG9RSG9nR1FwcG9JVWRyU2c0alZ2eUtZU1c2d25QZHRCSFI1VHNRMFRBWmJlbndvUjNSQlROMnBsZmhKOWdsSDVn?oc=5"
-        },
-        {
-          "headline": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply",
-          "source": "Tech Xplore",
-          "snippet": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply &nbsp;&nbsp; Tech Xplore",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSWg1U09ZS0ZVM0NmeUNIb1R4NnZGVHN0NHJNaEFCd3FONkRXRUh2RC1ZNldXYWF6UE16UHpiVkViS081cWNDNkxZcThLdlhnM2M5bVl1WWVPVFhGeml6eXJ1Y2M3WkxhakZGcTFpa2dQemt1QWJjczFWMUtQdnVZZU5ZMU5xaTBmbmlnSFdTbjY?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "1News",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbWZPX0d0LTh6WjR5Q0pXMGFsWFBjR3BtY1didkVIMmdUVk1UVkhoakstZk1fRWFkUkxIbG12Qi11RmJkd1hMQllFYmU4WDdMX3BDZkxyTUhyRG9RSG9nR1FwcG9JVWRyU2c0alZ2eUtZU1c2d25QZHRCSFI1VHNRMFRBWmJlbndvUjNSQlROMnBsZmhKOWdsSDVn?oc=5"
-        },
-        {
-          "name": "Tech Xplore",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSWg1U09ZS0ZVM0NmeUNIb1R4NnZGVHN0NHJNaEFCd3FONkRXRUh2RC1ZNldXYWF6UE16UHpiVkViS081cWNDNkxZcThLdlhnM2M5bVl1WWVPVFhGeml6eXJ1Y2M3WkxhakZGcTFpa2dQemt1QWJjczFWMUtQdnVZZU5ZMU5xaTBmbmlnSFdTbjY?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-9df29c93357f",
-      "original_title": "Iran Central Bank Restricts Bank Withdrawals at 8 Crypto Exchanges as Rial Plunges",
-      "published_at": "2026-12-06T02:53:12Z",
-      "discovery_source": "coindesk",
-      "evidence": [
-        {
-          "headline": "Iran Central Bank Restricts Bank Withdrawals at 8 Crypto Exchanges as Rial Plunges",
-          "source": "bloomingbit",
-          "snippet": "Iran Central Bank Restricts Bank Withdrawals at 8 Crypto Exchanges as Rial Plunges &nbsp;&nbsp; bloomingbit",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uZXBTdDZwOHQ0SnhaMzdaeGo0eXpONnJiZXAxUm5TeWFDM3prbDNtN0lLUS1rMzM4VW1Cd2hGVldhU1lzUUdrR3VQMXBBTUhpRlVnbg?oc=5"
-        },
-        {
-          "headline": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
-          "source": "CoinDesk",
-          "snippet": "",
-          "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar"
-        }
-      ],
-      "sources": [
-        {
-          "name": "bloomingbit",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uZXBTdDZwOHQ0SnhaMzdaeGo0eXpONnJiZXAxUm5TeWFDM3prbDNtN0lLUS1rMzM4VW1Cd2hGVldhU1lzUUdrR3VQMXBBTUhpRlVnbg?oc=5"
-        },
-        {
-          "name": "CoinDesk",
-          "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-9e3b9f46efc0",
-      "original_title": "Iran claims five oil tankers exploded while transiting the Strait of Hormuz",
-      "published_at": "2026-12-06T02:05:05Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Iran claims five oil tankers exploded while transiting the Strait of Hormuz",
-          "source": "Business Standard",
-          "snippet": "Iran claims five oil tankers exploded while transiting the Strait of Hormuz &nbsp;&nbsp; Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQLXJueXRrZXZUVEV0U2szLWYzSUM2eXJTbW1DdFpXQklDNlhLZ29VR1cxakJORXpRbnBCM3RzMUtUNmdJZ18tTFU4cEswc3Q0NTBvb3hFVENDMC1PQXU0aF80S3VIcEd1c2RPbktxaFVMNEZ1TFRldWZzcU56dFB0QWpTZnllaG43d0p6VjZOOHBUNS1xcHNQc19EaXVmVi1iQ2Q5ajBSc1hzR0JsN3dXelNUY1pzd1B4UnV4WkxkUEdRYVMyVlcwb1BYOEY0WGVmSVJZRkpDNNIB3AFBVV95cUxPS3plQ0FTaGQtdnNVYjh3Zmc3QWVaVk5uZk1vR1c4cFJsQmdMeVUzaXIxc0VKVjJUdDk1QlVIV0RlTExNd3dJVXJqOENiXzJoMkZENU01U3ZuOXJIamtqa01UdWNqVC1Fa3FFLU9XUDVGQm9uekI4bEVuVUpWYWxzNFRDVUxHTFNqMVh0NEZxY1RsMjVsUWtmVG00VGJQX2x2U1pUb25BNTZZN2d6a3YwX1hXNFpYMldPenAzU0Zyd0Fhb3Bid0V2Q3lsSW9tYV9hX25MTWU5MWtESlI3?oc=5"
-        },
-        {
-          "headline": "Iran claims five oil tankers caught fire while crossing Strait of Hormuz",
-          "source": "India Today",
-          "snippet": "Iran claims five oil tankers caught fire while crossing Strait of Hormuz &nbsp;&nbsp; India Today",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ3kyZmx1ZTlwSGxwZHNXZm85SjdBbWhYdU9vRzdadU1RaHNSUkVUem9aMUgzZGt2bkVCMXZKVVBvcWpUd2UwUGpGSjUyUVRlRGtuVTNodUF5N1lOSnVMeXdvTTM4b3pyb21URzJUQ3ZaNWl4TmVHbEdRd3k3M055c0RBV3RwNnVSY0JocG5UNjdLY18tVmhpeXc4aFU1YW1LUC1fQ0dUU0FPWTJybHRmQ0hOTEpIdVI0Zm5zMWUxUENRZjhJ0gHKAUFVX3lxTE5abVktTms5S0ptQ1FGYUVBVU1Jb1U5eEtaeTlVdUVDZHRBRElHRUxiSUJCS0RNa3Y2cmFET29GWmV1MUpOYTQzOC01NFgtTnh2bVZrWTVya2lwX2tTdTBpM0dWWnlFTkdjbXBDc0JSUnFDaGJndWlLRTVLRzhZLTM0QXJFZlF3SHNPMDE1dml3WG9jbEU4WERrWHhFRXBVNGVvWVRvSmFQYzRpWUNKcnRpMXY2WmlKaERnbk1PRjVqRDhUSFBqZnBQZ3c?oc=5"
-        },
-        {
-          "headline": "Iran Says 5 Oil Tankers Exploded In Strait Of Hormuz And Blames The Ships",
-          "source": "https://houseofsaud.com/",
-          "snippet": "Iran Says 5 Oil Tankers Exploded In Strait Of Hormuz And Blames The Ships &nbsp;&nbsp; https://houseofsaud.com/",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16SU9vZkZIUE9XX3Y2Q0h2aFVUQzNmdEs0Q1FoT0pFelVUeWctUElJaFpqSUE4ck5qLXhSQ0M4V25LTlVlSThLSW15cm5wek51Nmc5MlhnM2YtYjlWRzJESFdpNDhNRF9za0lIcw?oc=5"
-        },
-        {
-          "headline": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
-          "source": "Al Jazeera",
-          "snippet": "Five oil tankers catch fire in Strait of Hormuz, Iran says &nbsp;&nbsp; Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYlhuNi11aHFFNTIyYlY2bzFzRUhoMzBKVDJnMnpUV0JIRFVrNmlITGRrTkFIaXJqWV9hVzdmQ2daZHM4YUJ1X2VlVTg4MGY1cm1EUXB4eTZYbm5RczR3MGVUX2wwZmwwZ2hiY0sxbDlXbmNTcGk5WHJtOGRCSktqY1ExNEhwaXNUMWVvSFBBamVWOG5CQ2hZQk5hOWRMWldTU2VXVGt30gGrAUFVX3lxTFBEYWV4RlRsSWRWUERLT01OSXRRVVgwbktOeUNEdHd0QjdrdEJELXNvYUJZdlhIVklvYXdJbGY4TUtaRVBvOWZHLUh3SV9YSWlPWl9IaURiU2Z0Y3I1N05XeFlxTzllTTQxT3Btd1NySkN0cVBvTU5WMnh3dGFMSGtJZEZpZ3RPbDRLcDFnNktMeXdBS1Q0dFpIYWwzS2VEYTBmVXRJUU1BQW45OA?oc=5"
-        },
-        {
-          "headline": "Iran claims 5 oil tankers exploded trying to transit Strait of Hormuz",
-          "source": "thesamaja.com",
-          "snippet": "Iran claims 5 oil tankers exploded trying to transit Strait of Hormuz &nbsp;&nbsp; thesamaja.com",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRWRqb0ptN0QzOWEwTS1kempUNjlPdFR6a01EVVpXNDltSEdyLU5YRTBxOHJuTEtCM0ZQWmx6Mk9qLUtxQmJBVTJNd2l0SHV2SzdSMU5meDBGdFVvVVk5cEwwcHBCYW5MLTNDZXpxWTl1UWRDcFZWNWFua25LZGt1RGd4SHBUWnVVdFZjTDhFRUpJcXZ0UzFCX1ZNVDRrRDRS?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQLXJueXRrZXZUVEV0U2szLWYzSUM2eXJTbW1DdFpXQklDNlhLZ29VR1cxakJORXpRbnBCM3RzMUtUNmdJZ18tTFU4cEswc3Q0NTBvb3hFVENDMC1PQXU0aF80S3VIcEd1c2RPbktxaFVMNEZ1TFRldWZzcU56dFB0QWpTZnllaG43d0p6VjZOOHBUNS1xcHNQc19EaXVmVi1iQ2Q5ajBSc1hzR0JsN3dXelNUY1pzd1B4UnV4WkxkUEdRYVMyVlcwb1BYOEY0WGVmSVJZRkpDNNIB3AFBVV95cUxPS3plQ0FTaGQtdnNVYjh3Zmc3QWVaVk5uZk1vR1c4cFJsQmdMeVUzaXIxc0VKVjJUdDk1QlVIV0RlTExNd3dJVXJqOENiXzJoMkZENU01U3ZuOXJIamtqa01UdWNqVC1Fa3FFLU9XUDVGQm9uekI4bEVuVUpWYWxzNFRDVUxHTFNqMVh0NEZxY1RsMjVsUWtmVG00VGJQX2x2U1pUb25BNTZZN2d6a3YwX1hXNFpYMldPenAzU0Zyd0Fhb3Bid0V2Q3lsSW9tYV9hX25MTWU5MWtESlI3?oc=5"
-        },
-        {
-          "name": "India Today",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ3kyZmx1ZTlwSGxwZHNXZm85SjdBbWhYdU9vRzdadU1RaHNSUkVUem9aMUgzZGt2bkVCMXZKVVBvcWpUd2UwUGpGSjUyUVRlRGtuVTNodUF5N1lOSnVMeXdvTTM4b3pyb21URzJUQ3ZaNWl4TmVHbEdRd3k3M055c0RBV3RwNnVSY0JocG5UNjdLY18tVmhpeXc4aFU1YW1LUC1fQ0dUU0FPWTJybHRmQ0hOTEpIdVI0Zm5zMWUxUENRZjhJ0gHKAUFVX3lxTE5abVktTms5S0ptQ1FGYUVBVU1Jb1U5eEtaeTlVdUVDZHRBRElHRUxiSUJCS0RNa3Y2cmFET29GWmV1MUpOYTQzOC01NFgtTnh2bVZrWTVya2lwX2tTdTBpM0dWWnlFTkdjbXBDc0JSUnFDaGJndWlLRTVLRzhZLTM0QXJFZlF3SHNPMDE1dml3WG9jbEU4WERrWHhFRXBVNGVvWVRvSmFQYzRpWUNKcnRpMXY2WmlKaERnbk1PRjVqRDhUSFBqZnBQZ3c?oc=5"
-        },
-        {
-          "name": "https://houseofsaud.com/",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16SU9vZkZIUE9XX3Y2Q0h2aFVUQzNmdEs0Q1FoT0pFelVUeWctUElJaFpqSUE4ck5qLXhSQ0M4V25LTlVlSThLSW15cm5wek51Nmc5MlhnM2YtYjlWRzJESFdpNDhNRF9za0lIcw?oc=5"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYlhuNi11aHFFNTIyYlY2bzFzRUhoMzBKVDJnMnpUV0JIRFVrNmlITGRrTkFIaXJqWV9hVzdmQ2daZHM4YUJ1X2VlVTg4MGY1cm1EUXB4eTZYbm5RczR3MGVUX2wwZmwwZ2hiY0sxbDlXbmNTcGk5WHJtOGRCSktqY1ExNEhwaXNUMWVvSFBBamVWOG5CQ2hZQk5hOWRMWldTU2VXVGt30gGrAUFVX3lxTFBEYWV4RlRsSWRWUERLT01OSXRRVVgwbktOeUNEdHd0QjdrdEJELXNvYUJZdlhIVklvYXdJbGY4TUtaRVBvOWZHLUh3SV9YSWlPWl9IaURiU2Z0Y3I1N05XeFlxTzllTTQxT3Btd1NySkN0cVBvTU5WMnh3dGFMSGtJZEZpZ3RPbDRLcDFnNktMeXdBS1Q0dFpIYWwzS2VEYTBmVXRJUU1BQW45OA?oc=5"
-        },
-        {
-          "name": "thesamaja.com",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRWRqb0ptN0QzOWEwTS1kempUNjlPdFR6a01EVVpXNDltSEdyLU5YRTBxOHJuTEtCM0ZQWmx6Mk9qLUtxQmJBVTJNd2l0SHV2SzdSMU5meDBGdFVvVVk5cEwwcHBCYW5MLTNDZXpxWTl1UWRDcFZWNWFua25LZGt1RGd4SHBUWnVVdFZjTDhFRUpJcXZ0UzFCX1ZNVDRrRDRS?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-546bbb6cf49d",
-      "original_title": "Iran to lose all oil income by year-end for first time in 47 years: US CIA chief",
-      "published_at": "2026-12-06T01:50:29Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Iran to lose all oil income by year-end for first time in 47 years: US CIA chief",
-          "source": "The Economic Times",
-          "snippet": "Iran to lose all oil income by year-end for first time in 47 years: US CIA chief &nbsp;&nbsp; The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQV2owdVlucllTMG1fOExtazZaeWd1QWlsS0FvNmgtT2huQkFrYUdPbTRnZFg5bTU1cWhPZ0diNWt2ajRNZG1OazJwTldfNEVNUFdfLVZYeXNtcUNUMUNKbWwyU25zRlZ0WjdqT1REdmV5OGR5SmJWSVhkWkRvV0xNUjNJMnNhWndWUkZkdVViUEJhRldHX3JxYlItY3I5VjFBRl9DSWZhZFNjeDhiUVg0aDJVd2hnWmQ4U2YtdGRUNm5oUnhyR2NCNmljdnY2RENzNXFvb2F5ZWpORGZRcHhaVUZIMmloMDRqcmNlWHNNcmE2NGlJUmfSAfsBQVVfeXFMT2VWYXI0X1hGd1o3VV9MdDlvT3BFdzM4QTZJbzg2QlJfdFBpS2NUMHZ6UnlYdjFhSDNxUkNTV0VTUjgxaUpjTXV4YW9RWUhyU0pkYUxtaHZuN1FaY3VMUkNyZ3ZfOVh1OVlwSFU4UjZtWlk4U1EtZnNVd0hjQko4TzRpbjBpcDFXTl9DOXZncmdXSVRQTlUyQXNybF94UWlkZ190bXcxODVFWDU5TkVaUk9OTGxhNGlfd0g5c2ZNdHZUeko2VXhrLTNIZldVM2xtYVlRRWloWHQxd1pwYU9tODduYnVKSGRnZnBsVVAwVG1jRkRrTkdVTmJVcTg?oc=5"
-        },
-        {
-          "headline": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
-          "source": "Bloomberg.com",
-          "snippet": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says &nbsp;&nbsp; Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaUdjMnF3VnJhdXFHeXRfNUV4VElSdVFkcl9vMmZFbE1SVWhJZHZuWjNhRkQ4YUJ3Rm1hODhXbzZaSnF4elZoNFFHYXdfZmRiVlhEQnRseXFkTjFnUmRHQjBRa1FLa3hOM0VSc254dXA4YVc4VUF1NGlIcFEtS2l5QlM5eHJaeEprOFg3Q3J3RzJPbVNNU05Eb0E0TGlhR0hxdi1fNmdMSUhVeHZ0cWc?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQV2owdVlucllTMG1fOExtazZaeWd1QWlsS0FvNmgtT2huQkFrYUdPbTRnZFg5bTU1cWhPZ0diNWt2ajRNZG1OazJwTldfNEVNUFdfLVZYeXNtcUNUMUNKbWwyU25zRlZ0WjdqT1REdmV5OGR5SmJWSVhkWkRvV0xNUjNJMnNhWndWUkZkdVViUEJhRldHX3JxYlItY3I5VjFBRl9DSWZhZFNjeDhiUVg0aDJVd2hnWmQ4U2YtdGRUNm5oUnhyR2NCNmljdnY2RENzNXFvb2F5ZWpORGZRcHhaVUZIMmloMDRqcmNlWHNNcmE2NGlJUmfSAfsBQVVfeXFMT2VWYXI0X1hGd1o3VV9MdDlvT3BFdzM4QTZJbzg2QlJfdFBpS2NUMHZ6UnlYdjFhSDNxUkNTV0VTUjgxaUpjTXV4YW9RWUhyU0pkYUxtaHZuN1FaY3VMUkNyZ3ZfOVh1OVlwSFU4UjZtWlk4U1EtZnNVd0hjQko4TzRpbjBpcDFXTl9DOXZncmdXSVRQTlUyQXNybF94UWlkZ190bXcxODVFWDU5TkVaUk9OTGxhNGlfd0g5c2ZNdHZUeko2VXhrLTNIZldVM2xtYVlRRWloWHQxd1pwYU9tODduYnVKSGRnZnBsVVAwVG1jRkRrTkdVTmJVcTg?oc=5"
-        },
-        {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaUdjMnF3VnJhdXFHeXRfNUV4VElSdVFkcl9vMmZFbE1SVWhJZHZuWjNhRkQ4YUJ3Rm1hODhXbzZaSnF4elZoNFFHYXdfZmRiVlhEQnRseXFkTjFnUmRHQjBRa1FLa3hOM0VSc254dXA4YVc4VUF1NGlIcFEtS2l5QlM5eHJaeEprOFg3Q3J3RzJPbVNNU05Eb0E0TGlhR0hxdi1fNmdMSUhVeHZ0cWc?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-39dfe594e339",
-      "original_title": "랫클리프 CIA 국장 \"이란, 이달부로 석유 수출 끊긴다… 트럼프 대통령은 전략적 인내 중\" [공부의여신 네트워크] 존 랫클리프 미 중앙정보국(CIA) 국장이 5일(현지시간) 공개 발언에서 \"이란은 47년 동안 석유와 테러를 수출해 왔지만, 이달부로 남는 것은 테러 하나뿐\"이라고 말했다. 이란의 석유 수입이 47년 만에 처음으로 바닥날 것이라는 전망이다. 발언이 나온 행사는 확인되지 않았다.",
-      "published_at": "2026-12-06T01:34:01Z",
-      "discovery_source": "telegram",
-      "evidence": [
-        {
-          "headline": "랫클리프 CIA 국장 \"이란, 이달부로 석유 수출 끊긴다… 트럼프 대통령은 전략적 인내 중\" [공부의여신 네트워크] 존 랫클리프 미 중앙정보국(CIA) 국장이 5일(현지시간) 공개 발언에서 \"이란은 47년 동안 석유와 테러를 수출해 왔지만, 이달부로 남는 것은 테러 하나뿐\"이라고 말했다. 이란의 석유 수입이 47년 만에 처음으로 바닥날 것이라는 전망이다. 발언이 나온 행사는 확인되지 않았다.",
-          "source": "Telegram @goddessTTF",
-          "snippet": "랫클리프 CIA 국장 \"이란, 이달부로 석유 수출 끊긴다… 트럼프 대통령은 전략적 인내 중\" [공부의여신 네트워크] 존 랫클리프 미 중앙정보국(CIA) 국장이 5일(현지시간) 공개 발언에서 \"이란은 47년 동안 석유와 테러를 수출해 왔지만, 이달부로 남는 것은 테러 하나뿐\"이라고 말했다. 이란의 석유 수입이 47년 만에 처음으로 바닥날 것이라는 전망이다. 발언이 나온 행사는 확인되지 않았다. 랫클리프 국장은 \"트럼프 대통령은 전략적 인내를 발휘하고 있다. 이란 정권은 결국 막다른 길에 몰릴 것\"이라고 말했다. 이어 \"대통령은 합의가 필요하지 않다. 지금 작동하고 있는 경제적 요인들을 보면 시간문제\"라고 강조했다. 랫클리프 국장은 쿠바와 러시아도 언급했다. 그는 하바나 방문 때 쿠바 정권에 \"마두로에게 일어난 일이 당신에게도 일어나지 않게 하라\"고 경고했다며 \"이란과 러시아, 중국이 너무 오랫동안 쿠바에서 거리낌 없이 활동해 왔다. 대통령은 이를 용납하지 않을 것\"이라고 말했다. 러시아에 대해서는 \"푸틴 대통령이 우크라이나 전황에 대해 장밋빛 보고를 받아 왔다\"며 \"전선에 투입된 러시아 신병의 평균 기대 수명은 20~30분이고, 약 4분마다 러시아군 1명이 숨지며, 사상자 비율은 우크라이나군 대비 8대 1\"이라고 주장했다.",
-          "url": "https://t.me/goddessTTF/87873"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Telegram @goddessTTF",
-          "url": "https://t.me/goddessTTF/87873"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-4f0f0ab2b695",
-      "original_title": "‘사토시 지갑 이동’ 속보에 비트코인 급락... 아캄, 1시간도 안 돼 해명한 이유는?",
-      "published_at": "2026-12-06T00:18:38Z",
-      "discovery_source": "youtube",
-      "evidence": [
-        {
-          "headline": "‘사토시 지갑 이동’ 속보에 비트코인 급락... 아캄, 1시간도 안 돼 해명한 이유는?",
-          "source": "YouTube @새벽에온주호",
-          "snippet": "비트코인 급락장에 “사토시 지갑에서 50개가 움직였다”는 소식이 퍼졌습니다. 속보 18분 뒤 거래 기록을 근거로 반박이 나왔고, 아캄은 1시간도 안 돼 해명을 내놓으며 해당 주소에서 ‘사토시’ 이름을 지웠습니다. 17년 가까이 잠들어 있던 비트코인은 어디로 옮겨졌을까요? 하루 전 거래에서 나온 단서부터 초기 채굴자가 보안을 위해 지갑을 바꿨을 가능성, 급락장에 번진 AI 암호 해독설까지 짚어봅니다. #비트코인 #사토시나카모토 #사토시지갑 🔔 구독과 좋아요는 영상 제작에 큰 힘이 됩니다. ⚠️ [면책 조항 / Disclaimer] 본 채널의 모든 콘텐츠는 정보 제공 및 교육을 목적으로 제작되었으며, 투자를 유도하거나 특정 자산의 매수/매도를 권유하지 않습니다. 모든 투자의 판단과 책임은 투자자 본인에게 있음을 명시합니다.",
-          "url": "https://www.youtube.com/watch?v=asDpIFWbvrs"
-        }
-      ],
-      "sources": [
-        {
-          "name": "YouTube @새벽에온주호",
-          "url": "https://www.youtube.com/watch?v=asDpIFWbvrs"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-06-836a98d37b10",
-      "original_title": "Watch Weak Jobs Data Unlikely to Deter Fed Rate Hike",
-      "published_at": "2026-12-06T00:00:00Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Watch Weak Jobs Data Unlikely to Deter Fed Rate Hike",
-          "source": "Bloomberg",
-          "snippet": "Watch Weak Jobs Data Unlikely to Deter Fed Rate Hike &nbsp;&nbsp; Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRWt6NktzUlNoeXhlM0R2czI4RVV3WThjemNvbEs5VDZ3a0JvcmhFamtlNUFfd29xOFZBUHZXZm9IQ1p2V2pqQTk4dUJwaEo3VS0tdVRuZzAwOWpSd05MSWJSWXVhVUhlcGY5bGFucjNJZzZlbnAyajdYdXpuZ1ZPZUIyNEpxU1NJdFFZakY3VVB5a2cwZ3hxTGd4b0VjT0tBTnBKQjNuR2JuTXROa0NtSnY4WE5icHBjWGc?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRWt6NktzUlNoeXhlM0R2czI4RVV3WThjemNvbEs5VDZ3a0JvcmhFamtlNUFfd29xOFZBUHZXZm9IQ1p2V2pqQTk4dUJwaEo3VS0tdVRuZzAwOWpSd05MSWJSWXVhVUhlcGY5bGFucjNJZzZlbnAyajdYdXpuZ1ZPZUIyNEpxU1NJdFFZakY3VVB5a2cwZ3hxTGd4b0VjT0tBTnBKQjNuR2JuTXROa0NtSnY4WE5icHBjWGc?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-05-03b5fb4a5cba",
-      "original_title": "조금 전, 비극적이고 악명 높은 2009년 포트 후드 총기 난사 사건의 잔혹한 살인마 니달 말리크 하산(Nidal Malik Hasan)이 텍사스주 포트 후드에서 총살형으로 처형되었습니다. 이는 그 끔찍한 날 하산에게 살해당한 임산부와 그녀의 아기를 포함한 13명의 아름다운 영혼들과, 끔찍한 부상을 입은 30여 명의 피해자들을 위한 정의의 실현이었습니다. 이 테러리스트의 괴물 같은 만행으로 ",
-      "published_at": "2026-12-05T20:54:35Z",
-      "discovery_source": "telegram",
-      "evidence": [
-        {
-          "headline": "조금 전, 비극적이고 악명 높은 2009년 포트 후드 총기 난사 사건의 잔혹한 살인마 니달 말리크 하산(Nidal Malik Hasan)이 텍사스주 포트 후드에서 총살형으로 처형되었습니다. 이는 그 끔찍한 날 하산에게 살해당한 임산부와 그녀의 아기를 포함한 13명의 아름다운 영혼들과, 끔찍한 부상을 입은 30여 명의 피해자들을 위한 정의의 실현이었습니다. 이 테러리스트의 괴물 같은 만행으로 ",
-          "source": "Telegram @goddessTTF",
-          "snippet": "조금 전, 비극적이고 악명 높은 2009년 포트 후드 총기 난사 사건의 잔혹한 살인마 니달 말리크 하산(Nidal Malik Hasan)이 텍사스주 포트 후드에서 총살형으로 처형되었습니다. 이는 그 끔찍한 날 하산에게 살해당한 임산부와 그녀의 아기를 포함한 13명의 아름다운 영혼들과, 끔찍한 부상을 입은 30여 명의 피해자들을 위한 정의의 실현이었습니다. 이 테러리스트의 괴물 같은 만행으로 인해 수많은 슬픔과 고통이 야기되었고, 수많은 가족들이 산산조각 났습니다. 저의 리더십 아래에서 미국은 결코 무고한 미국인들을 잔인하게 살해하고 공격하는 테러리스트들의 안전한 도피처가 되지 않을 것입니다. 희생자들과 그 유가족들에게 신의 축복이 있기를 바라며, 미합중국에도 신의 축복이 함께하기를 기원합니다. 도널드 J. 트럼프 대통령",
-          "url": "https://t.me/goddessTTF/87857"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Telegram @goddessTTF",
-          "url": "https://t.me/goddessTTF/87857"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-05-038d76efe9a9",
-      "original_title": "Nvidia becomes the largest tokenized stock with a $367.8 million onchain market cap",
-      "published_at": "2026-12-05T19:01:44Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Nvidia becomes the largest tokenized stock with a $367.8 million onchain market cap",
-          "source": "PrimeXBT",
-          "snippet": "Nvidia becomes the largest tokenized stock with a $367.8 million onchain market cap &nbsp;&nbsp; PrimeXBT",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdUlCTkdkS2syN3ZFeWR4X3locDhUaEs0WTEzMFFwSHQ4NnZNM01QcUFwNHotSXBMV2R0cFN2S2tPamhBWWNTMHdUQ2NjQkVqTHR5dDFobjIwN29ET1p0UC10WG1kQktMdlZFNzNxZGpFbVdQMzlILU1DT25saFF4VzBfZWJveGhUYkJJRlBEcXYtY05najdQYnpBVlpOY2VMS0ZsLTBpZm9qUjQ?oc=5"
-        },
-        {
-          "headline": "Nvidia becomes the largest tokenized stock with a $367.8 million onchain market cap",
-          "source": "Crypto Briefing",
-          "snippet": "Nvidia becomes the largest tokenized stock with a $367.8 million onchain market cap &nbsp;&nbsp; Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13d0hpaVZSNG1DR3N4VXRFUWNnQ1JfcS10d0VoUXhURW56WjVydm82ak1SMU1vM1pqRXNRV1V1YmNvTjdTUWFFbjFWMVBxUW9fQ3UxNDhrdWY1RzdvX2hURmtSTDNEb2ZSMGRYOWRSM3BaYVUt?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "PrimeXBT",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdUlCTkdkS2syN3ZFeWR4X3locDhUaEs0WTEzMFFwSHQ4NnZNM01QcUFwNHotSXBMV2R0cFN2S2tPamhBWWNTMHdUQ2NjQkVqTHR5dDFobjIwN29ET1p0UC10WG1kQktMdlZFNzNxZGpFbVdQMzlILU1DT25saFF4VzBfZWJveGhUYkJJRlBEcXYtY05najdQYnpBVlpOY2VMS0ZsLTBpZm9qUjQ?oc=5"
-        },
-        {
-          "name": "Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13d0hpaVZSNG1DR3N4VXRFUWNnQ1JfcS10d0VoUXhURW56WjVydm82ak1SMU1vM1pqRXNRV1V1YmNvTjdTUWFFbjFWMVBxUW9fQ3UxNDhrdWY1RzdvX2hURmtSTDNEb2ZSMGRYOWRSM3BaYVUt?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-05-4af729901573",
-      "original_title": "FinancialJuice: Iran's Revolutionary Guards: five tankers explode after illicit oil transfers via unauthorized routes near Strait of Hormuz",
-      "published_at": "2026-12-05T18:49:02Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Iran's Revolutionary Guards: five tankers explode after illicit oil transfers via unauthorized routes near Strait of Hormuz",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9881638/Irans-Revolutionary-Guards-five-tankers-explode-after-illicit-oil-transfers-via-unauthorized-routes-near-Strait-of-Hormuz---Mehr.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9881638/Irans-Revolutionary-Guards-five-tankers-explode-after-illicit-oil-transfers-via-unauthorized-routes-near-Strait-of-Hormuz---Mehr.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-05-eef462d867e2",
-      "original_title": "Federal Reserve: A December Rate Hike Looks Almost Certain. Here's How I'm Investing Through It.",
-      "published_at": "2026-12-05T18:32:31Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Federal Reserve: A December Rate Hike Looks Almost Certain. Here's How I'm Investing Through It.",
-          "source": "WEEX",
-          "snippet": "Federal Reserve: A December Rate Hike Looks Almost Certain. Here's How I'm Investing Through It. &nbsp;&nbsp; WEEX",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYUJvcU9aZ0FsU2FVejlJVnNHOWVPX25vQlVRRDl0SEgxTkppUi1Sb29YOUwxQkRJNHV5aFk4UHdaZXZwYS1XRWZDY2p0QWIzLTRfMExfRkRvQUtyX05FQVdsc2EwZFVhTXVKWUNIS01oVUdmRHgycUlnYXZfdXd3OHNMdUpiQnZGQXN2SWpVZjh4VEpyZ244VVliYi12SFVTZlpFRWt0UldKZS02ZzdNdThIUmZpS0dQamhTclBsWXJVdU5OOFpmbV9nZ1JsMDRHa3htSFczRXZGdEszdWxvbkZVbw?oc=5"
-        },
-        {
-          "headline": "Federal Reserve: A December Rate Hike Looks Almost Certain. Here's How I'm Investing Through It.",
-          "source": "Yahoo Finance",
-          "snippet": "Federal Reserve: A December Rate Hike Looks Almost Certain. Here's How I'm Investing Through It. &nbsp;&nbsp; Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZG9rVnFVRWZqRFZNQ250RGtNQS0xNkNhQ19zV0JRZTN1aHY3d2p0M2Mwd2hMRURFTjB5OW5HYXpfblJKSWxJeVJidk0zMTdJUk80OF9KamxRSDFhUzc5V3dkQ21sam1tdm0yWnRvN01SU0VrVHNEZVhCRm5na1pYTFEtakZHdGRzdWpMMEdUcGJjZjlVY2pPa1hqeERidw?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "WEEX",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYUJvcU9aZ0FsU2FVejlJVnNHOWVPX25vQlVRRDl0SEgxTkppUi1Sb29YOUwxQkRJNHV5aFk4UHdaZXZwYS1XRWZDY2p0QWIzLTRfMExfRkRvQUtyX05FQVdsc2EwZFVhTXVKWUNIS01oVUdmRHgycUlnYXZfdXd3OHNMdUpiQnZGQXN2SWpVZjh4VEpyZ244VVliYi12SFVTZlpFRWt0UldKZS02ZzdNdThIUmZpS0dQamhTclBsWXJVdU5OOFpmbV9nZ1JsMDRHa3htSFczRXZGdEszdWxvbkZVbw?oc=5"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZG9rVnFVRWZqRFZNQ250RGtNQS0xNkNhQ19zV0JRZTN1aHY3d2p0M2Mwd2hMRURFTjB5OW5HYXpfblJKSWxJeVJidk0zMTdJUk80OF9KamxRSDFhUzc5V3dkQ21sam1tdm0yWnRvN01SU0VrVHNEZVhCRm5na1pYTFEtakZHdGRzdWpMMEdUcGJjZjlVY2pPa1hqeERidw?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-05-e012f14eb206",
-      "original_title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
-      "published_at": "2026-12-05T17:56:00Z",
-      "discovery_source": "coindesk",
-      "evidence": [
-        {
-          "headline": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
-          "source": "CoinDesk",
-          "snippet": "",
-          "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
-        }
-      ],
-      "sources": [
-        {
-          "name": "CoinDesk",
-          "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-05-2338327e73b9",
-      "original_title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
-      "published_at": "2026-12-05T17:56:00Z",
-      "discovery_source": "coindesk",
-      "evidence": [
-        {
-          "headline": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
-          "source": "CoinDesk",
-          "snippet": "",
-          "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
-        }
-      ],
-      "sources": [
-        {
-          "name": "CoinDesk",
-          "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-05-a18eb9c71d77",
-      "original_title": "FinancialJuice: Anthropic: limited access to findings, enhanced security for top models, withholding methods and precise discovery dates",
-      "published_at": "2026-12-05T17:27:28Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Anthropic: limited access to findings, enhanced security for top models, withholding methods and precise discovery dates",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9881606/Anthropic-limited-access-to-findings-enhanced-security-for-top-models-withholding-methods-and-precise-discovery-dates.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9881606/Anthropic-limited-access-to-findings-enhanced-security-for-top-models-withholding-methods-and-precise-discovery-dates.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-05-471188ffc21a",
-      "original_title": "FinancialJuice: Anthropic: Both companies are enhancing safeguards around commercial and internal models to stop them from aiding development of new attacks on widely used cryptography",
-      "published_at": "2026-12-05T17:26:46Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Anthropic: Both companies are enhancing safeguards around commercial and internal models to stop them from aiding development of new attacks on widely used cryptography",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9881605/Anthropic-Both-companies-are-enhancing-safeguards-around-commercial-and-internal-models-to-stop-them-from-aiding-development-of-new-attacks-on-widely-used-cryptography.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9881605/Anthropic-Both-companies-are-enhancing-safeguards-around-commercial-and-internal-models-to-stop-them-from-aiding-development-of-new-attacks-on-widely-used-cryptography.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-05-15fd98bc2385",
-      "original_title": "FinancialJuice: Anthropic: strongly back accelerating the shift to post-quantum cryptography",
-      "published_at": "2026-12-05T17:24:15Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Anthropic: strongly back accelerating the shift to post-quantum cryptography",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9881602/Anthropic-strongly-back-accelerating-the-shift-to-post-quantum-cryptography.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9881602/Anthropic-strongly-back-accelerating-the-shift-to-post-quantum-cryptography.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-05-1c09c21c545c",
-      "original_title": "FinancialJuice: Anthropic: recent tests on unreleased models reveal vulnerabilities in internet cryptography, researchers at Anthropic and OpenAI say",
-      "published_at": "2026-12-05T17:23:19Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Anthropic: recent tests on unreleased models reveal vulnerabilities in internet cryptography, researchers at Anthropic and OpenAI say",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9881600/Anthropic-recent-tests-on-unreleased-models-reveal-vulnerabilities-in-internet-cryptography-researchers-at-Anthropic-and-OpenAI-say.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9881600/Anthropic-recent-tests-on-unreleased-models-reveal-vulnerabilities-in-internet-cryptography-researchers-at-Anthropic-and-OpenAI-say.aspx?xy=rss"
         }
       ]
     }
