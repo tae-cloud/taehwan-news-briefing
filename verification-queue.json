@@ -1,6 +1,1386 @@
 {
-  "updated_at_kst": "2026-12-10T01:36:08+09:00",
+  "updated_at_kst": "2026-12-10T15:50:55+09:00",
   "items": [
+    {
+      "stable_id": "2026-12-10-b47b36ed1263",
+      "original_title": "Bitcoin’s Rebound to $50,000 Falters as Fed Signals More Hikes",
+      "published_at": "2026-12-10T06:39:00Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Bitcoin’s Rebound to $50,000 Falters as Fed Signals More Hikes",
+          "source": "Bloomberg",
+          "snippet": "Bitcoin’s Rebound to $50,000 Falters as Fed Signals More Hikes &nbsp;&nbsp; Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZHhNMHI5ZVBXbGhPN1dISURHNHU5QWIwMFJra1RUeGZaUi04VHFvWlBUdmMxUUJ5RkdaQ2RXY3czcEZHUmh5eUxaSm5NTGpDMU5qZjlKQlJTR0VWZFViWW9QWVRUbFVUSUg5OGdJLWZOSkZoeVFRU0xEbzRnWE5QcDd3aDF3XzFmcG1YMm4zOXJ4cEY1dVd6T0s4NGpxTUpUVHAtSmdzZUxzQ19KSzZaUGhB?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZHhNMHI5ZVBXbGhPN1dISURHNHU5QWIwMFJra1RUeGZaUi04VHFvWlBUdmMxUUJ5RkdaQ2RXY3czcEZHUmh5eUxaSm5NTGpDMU5qZjlKQlJTR0VWZFViWW9QWVRUbFVUSUg5OGdJLWZOSkZoeVFRU0xEbzRnWE5QcDd3aDF3XzFmcG1YMm4zOXJ4cEY1dVd6T0s4NGpxTUpUVHAtSmdzZUxzQ19KSzZaUGhB?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-10-ccd009e4aea4",
+      "original_title": "FinancialJuice: SNB Interest Rate Probabilities",
+      "published_at": "2026-12-10T06:32:30Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: SNB Interest Rate Probabilities",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9888109/SNB-Interest-Rate-Probabilities.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9888109/SNB-Interest-Rate-Probabilities.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-10-0c9e279aa116",
+      "original_title": "Investors brace for growth risks as Fed signals more rate hikes",
+      "published_at": "2026-12-10T06:16:20Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Investors brace for growth risks as Fed signals more rate hikes",
+          "source": "Reuters",
+          "snippet": "Investors brace for growth risks as Fed signals more rate hikes &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeEVkVGg5TEtUNFlQVjRXd0YzcVJzM0NEdzNDVEhqNFNTVVBJaENMVnBodHVyeWEzUENLeWtiZ3pRekhzTnVLbUZNMC0yaHdFY3dGbm9PUnBHd1BMdzA3VXNDWXNVZ05lN2NpQkJnZGtiU2ZhbHBhZlMxSnRVMGpFbmVHRW1pYlVLd0hBRnhOdzl1ZDB6X1JGNUlBQXAyeWx6Nk1z?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeEVkVGg5TEtUNFlQVjRXd0YzcVJzM0NEdzNDVEhqNFNTVVBJaENMVnBodHVyeWEzUENLeWtiZ3pRekhzTnVLbUZNMC0yaHdFY3dGbm9PUnBHd1BMdzA3VXNDWXNVZ05lN2NpQkJnZGtiU2ZhbHBhZlMxSnRVMGpFbmVHRW1pYlVLd0hBRnhOdzl1ZDB6X1JGNUlBQXAyeWx6Nk1z?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-10-acd047d908b5",
+      "original_title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
+      "published_at": "2026-12-10T05:19:07Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
+          "source": "Reuters",
+          "snippet": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5"
+        },
+        {
+          "headline": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
+          "source": "Sacramento Bee",
+          "snippet": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high &nbsp;&nbsp; Sacramento Bee",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wckdpRktWMmdXaXpqU3ZLNHI0ems2Q2s3QmlTTGVTWHFxc3lUb1RnNkIxY3ZINXJ3cXkzdXJvNHZFVlZDcllNZnVRZ0ctLXNDLTYzV0RxR3ItYTBlRmpCRTlwbWVMalR2VXNzQ3JwdFVCNE03SktnUktLZw?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5"
+        },
+        {
+          "name": "Sacramento Bee",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wckdpRktWMmdXaXpqU3ZLNHI0ems2Q2s3QmlTTGVTWHFxc3lUb1RnNkIxY3ZINXJ3cXkzdXJvNHZFVlZDcllNZnVRZ0ctLXNDLTYzV0RxR3ItYTBlRmpCRTlwbWVMalR2VXNzQ3JwdFVCNE03SktnUktLZw?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-10-e612706886c1",
+      "original_title": "Lower gasoline prices likely provided some relief from US inflation in November",
+      "published_at": "2026-12-10T05:15:22Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Lower gasoline prices likely provided some relief from US inflation in November",
+          "source": "Reuters",
+          "snippet": "Lower gasoline prices likely provided some relief from US inflation in November &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-10-966032c29d28",
+      "original_title": "Iran Can’t Stop the Oil Without All-Out War It Doesn’t Want",
+      "published_at": "2026-12-10T05:00:00Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Iran Can’t Stop the Oil Without All-Out War It Doesn’t Want",
+          "source": "Bloomberg",
+          "snippet": "Iran Can’t Stop the Oil Without All-Out War It Doesn’t Want &nbsp;&nbsp; Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUGNIRWQ1S1pLMGItSUdaVTZ2WnZER3lyR2h2TUdZLU0xcWNTMnF0ZVpiMmx0dGtkOTFUMUcyUWRENHg2MDVKTHV3enhQdmppM3I0YjBaODdBOXB2U1NCR2Q0NnpDTUlscjk3RGVRbUZwR2p6V2trU2EwQTRuZGktSHFsV29BNzc5X3lPVWRORnplN0NZN1FEZVJlNzJBR0hURTZ1Yy1XN05vbEVRZG1J?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUGNIRWQ1S1pLMGItSUdaVTZ2WnZER3lyR2h2TUdZLU0xcWNTMnF0ZVpiMmx0dGtkOTFUMUcyUWRENHg2MDVKTHV3enhQdmppM3I0YjBaODdBOXB2U1NCR2Q0NnpDTUlscjk3RGVRbUZwR2p6V2trU2EwQTRuZGktSHFsV29BNzc5X3lPVWRORnplN0NZN1FEZVJlNzJBR0hURTZ1Yy1XN05vbEVRZG1J?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-10-f5e3c6d4d74b",
+      "original_title": "Indian shares inch lower after US rate hike; IT declines after recent gains",
+      "published_at": "2026-12-10T04:33:45Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Indian shares inch lower after US rate hike; IT declines after recent gains",
+          "source": "Reuters",
+          "snippet": "Indian shares inch lower after US rate hike; IT declines after recent gains &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWxNQlZHWndidDNrSkZJT3FXa3lCamIwQzFUR2lBdV85R2RKcVJPTWJGaDFSMHkwdVhCWDFqSTNJcVZJYy16QlpZTDJ3eUdJbEx1b3hxTXVjMjRuemQtNmdkcnNLSlJ3ZnRnRVl2RmdrUVVXU0hVam4tcmI3a08yS3dQNFVvNlhrOWphYjFlSUpWSFl6ZFFNMVd6TW9kVUN6Ui1rMWg1YldUWXM?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWxNQlZHWndidDNrSkZJT3FXa3lCamIwQzFUR2lBdV85R2RKcVJPTWJGaDFSMHkwdVhCWDFqSTNJcVZJYy16QlpZTDJ3eUdJbEx1b3hxTXVjMjRuemQtNmdkcnNLSlJ3ZnRnRVl2RmdrUVVXU0hVam4tcmI3a08yS3dQNFVvNlhrOWphYjFlSUpWSFl6ZFFNMVd6TW9kVUN6Ui1rMWg1YldUWXM?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-10-25b9954ee5cb",
+      "original_title": "Here is how the latest rate hike will impact your money",
+      "published_at": "2026-12-10T04:28:47Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Here is how the latest rate hike will impact your money",
+          "source": "Reuters",
+          "snippet": "Here is how the latest rate hike will impact your money &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUYxVVk1SWJrVmpZTmlLT1JSSGFnQVpxOGlqNTQ2UEpyZFZ1S1V3TG12elVOR0hCQTFKTWJEWmFTTVRkQjh2S2JjSWdiVGFzaHVCX1AwdGgtdUd0WmJmQ243dFZjOXN5aEpSbzJsb0ZIY3RCRnJXODZySkI0N3R5ZEFyZUlRWXJJTFBPcHY0RVNCVm4zOTV0MjgtMzZ1R1NGUWtuamxUWnYtWHhH?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUYxVVk1SWJrVmpZTmlLT1JSSGFnQVpxOGlqNTQ2UEpyZFZ1S1V3TG12elVOR0hCQTFKTWJEWmFTTVRkQjh2S2JjSWdiVGFzaHVCX1AwdGgtdUd0WmJmQ243dFZjOXN5aEpSbzJsb0ZIY3RCRnJXODZySkI0N3R5ZEFyZUlRWXJJTFBPcHY0RVNCVm4zOTV0MjgtMzZ1R1NGUWtuamxUWnYtWHhH?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-10-f9b0b77c0ea8",
+      "original_title": "Kevin Warsh Says Fed Monitoring Cyber, Quantum Threats as Crypto Punters Bet on Bitcoin Encryption Failin",
+      "published_at": "2026-12-10T03:02:16Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Kevin Warsh Says Fed Monitoring Cyber, Quantum Threats as Crypto Punters Bet on Bitcoin Encryption Failin",
+          "source": "Benzinga",
+          "snippet": "Kevin Warsh Says Fed Monitoring Cyber, Quantum Threats as Crypto Punters Bet on Bitcoin Encryption Failin &nbsp;&nbsp; Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT2c4MVlRU2owa1oyaTJHVkxfcTdYSWpZZi1ZdmdvT1V2cDRGMEJDcVNuREtJOHdVbFMyRlowTzVWc2F2c0x3YVRnMjEwVktlZ2hGQkNydExFZ21fSHZ2MWJaTVA0QXpmTkxwRGpBS3AtX1liSnZfNGJJYUs2QUVfdFNQWGVCSXRaTFZzdXYySDB0Vnp1ZWF0d2pWaVNkeF9hbEpwQTJrMzJOa3JidW1WdWZ3NzEzSnV5eFptMlRGTmcwYThFMjdLQU9venhjaElnVHlabw?oc=5"
+        },
+        {
+          "headline": "Kevin Warsh Says Fed Monitoring Cyber, Quantum Threats as Crypto Punters Bet on Bitcoin Encryption Failing: ‘Alert to Those Risks’",
+          "source": "TradingView",
+          "snippet": "Kevin Warsh Says Fed Monitoring Cyber, Quantum Threats as Crypto Punters Bet on Bitcoin Encryption Failing: ‘Alert to Those Risks’ &nbsp;&nbsp; TradingView",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNV094Q3pIb0tVYVFfUzFCNEd0REFOMUFNNkdCY0hQOWxTa0pHWjNqUkRKYjFzbmVOaU9BSnhOSlVfRHo1TlVLSVM3MGY1dVpTbGQwMTRwZ1NwUXhwdkl4d1VyQmlfbmdjdU9lTnBUWncyNERxTlFBbjdoczNOaXFTNGctZm9MU0dEdnJJMzBmUmMyS3FSQ0ptMUlzVW5Rb09WZXBvdzhnUXM2RVdoUWZ2TTh5OUxybzlINjFTWEdjQXpHT3ZkY3RzVlhxeFVfcVFvXzZpQkFybkdhc2ROeWJ2T3F6YWdrUnFENjJiUHEtUU9wRVRqd3EyZUdzOEtSeFhzNDZJSXp6U3FhZUUwMXFqc1NTMA?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT2c4MVlRU2owa1oyaTJHVkxfcTdYSWpZZi1ZdmdvT1V2cDRGMEJDcVNuREtJOHdVbFMyRlowTzVWc2F2c0x3YVRnMjEwVktlZ2hGQkNydExFZ21fSHZ2MWJaTVA0QXpmTkxwRGpBS3AtX1liSnZfNGJJYUs2QUVfdFNQWGVCSXRaTFZzdXYySDB0Vnp1ZWF0d2pWaVNkeF9hbEpwQTJrMzJOa3JidW1WdWZ3NzEzSnV5eFptMlRGTmcwYThFMjdLQU9venhjaElnVHlabw?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNV094Q3pIb0tVYVFfUzFCNEd0REFOMUFNNkdCY0hQOWxTa0pHWjNqUkRKYjFzbmVOaU9BSnhOSlVfRHo1TlVLSVM3MGY1dVpTbGQwMTRwZ1NwUXhwdkl4d1VyQmlfbmdjdU9lTnBUWncyNERxTlFBbjdoczNOaXFTNGctZm9MU0dEdnJJMzBmUmMyS3FSQ0ptMUlzVW5Rb09WZXBvdzhnUXM2RVdoUWZ2TTh5OUxybzlINjFTWEdjQXpHT3ZkY3RzVlhxeFVfcVFvXzZpQkFybkdhc2ROeWJ2T3F6YWdrUnFENjJiUHEtUU9wRVRqd3EyZUdzOEtSeFhzNDZJSXp6U3FhZUUwMXFqc1NTMA?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-10-3d1b9334c1dd",
+      "original_title": "Widely anticipated Fed rate rise leaves Bitcoin and crypto market steady",
+      "published_at": "2026-12-10T02:08:10Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Widely anticipated Fed rate rise leaves Bitcoin and crypto market steady",
+          "source": "www.tmgm.com",
+          "snippet": "Widely anticipated Fed rate rise leaves Bitcoin and crypto market steady &nbsp;&nbsp; www.tmgm.com",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMW4xV2NVZko5dUhRc01YZTh1RGpycG5DYXVCS0E0ellOMlY1M0s4RHVOMkVXN3lkOFBDekNIdkFNTEJLaXVGa3htRHlzb2dyNExnSF9ldVBHeTBMZnEyNTdDZXlVNUtIZkFIU1VzWEpKbkU4M2FjVGhKYzVrN3FvNGllNWhXdC16WTRUWGhIYy0tOWVFUy1yWFA1d0s3X1Voa0ZKRUlnRjV4X1ktZTVTQnI2SE9oXzViUzVwTkNORGR2WFFTU2FpeFVEV01CQjhreENjSGxsVnJYWTEz?oc=5"
+        },
+        {
+          "headline": "Bitcoin, crypto market hold steady as Fed delivers widely expected rate hike",
+          "source": "FXStreet",
+          "snippet": "Bitcoin, crypto market hold steady as Fed delivers widely expected rate hike &nbsp;&nbsp; FXStreet",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWXBkY2JFZFRNYjJsb21Sazc3bGRYT2Z3QmRuTXpKT1NJOV9PR0tORmdyWjBRMC1IZldBZEpCLWstMUNDZFF3QkJDcF9zaWVpeUU0eHJicUJTX0xBRktwMVNOY1V3ZTRhOHozX0JrcTZvb0NLVXhQNWxIazR3ajlHTnM0ZjBpTkhBblQ1bFRfSUlFZ3pmZE16Q2dxd2tvelR4SmlyMGlmbTFkaU5UUHRsUGZkRXlIcXpibXotSXVDTDFOR1AxSHF2NGVUNXFuendN?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "www.tmgm.com",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMW4xV2NVZko5dUhRc01YZTh1RGpycG5DYXVCS0E0ellOMlY1M0s4RHVOMkVXN3lkOFBDekNIdkFNTEJLaXVGa3htRHlzb2dyNExnSF9ldVBHeTBMZnEyNTdDZXlVNUtIZkFIU1VzWEpKbkU4M2FjVGhKYzVrN3FvNGllNWhXdC16WTRUWGhIYy0tOWVFUy1yWFA1d0s3X1Voa0ZKRUlnRjV4X1ktZTVTQnI2SE9oXzViUzVwTkNORGR2WFFTU2FpeFVEV01CQjhreENjSGxsVnJYWTEz?oc=5"
+        },
+        {
+          "name": "FXStreet",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWXBkY2JFZFRNYjJsb21Sazc3bGRYT2Z3QmRuTXpKT1NJOV9PR0tORmdyWjBRMC1IZldBZEpCLWstMUNDZFF3QkJDcF9zaWVpeUU0eHJicUJTX0xBRktwMVNOY1V3ZTRhOHozX0JrcTZvb0NLVXhQNWxIazR3ajlHTnM0ZjBpTkhBblQ1bFRfSUlFZ3pmZE16Q2dxd2tvelR4SmlyMGlmbTFkaU5UUHRsUGZkRXlIcXpibXotSXVDTDFOR1AxSHF2NGVUNXFuendN?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-10-f96677e56a35",
+      "original_title": "Akash Network Launches Mainnet 21 With Feature to Permanently Freeze Wallets With Stolen Keys",
+      "published_at": "2026-12-10T01:37:00Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Akash Network Launches Mainnet 21 With Feature to Permanently Freeze Wallets With Stolen Keys",
+          "source": "Wisevoter",
+          "snippet": "Akash Network Launches Mainnet 21 With Feature to Permanently Freeze Wallets With Stolen Keys &nbsp;&nbsp; Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd3AtbjU2OVBvY09ZeFF5S1BjRi1uM2dKUlRQTWhzM3g0RE9HNjNfUVBxWmhiSTNINUdQNW80U29qQXN2QmJORlRXa0ZCYjJWZWdxR3VsajZxejltY1JjZ2dPWldfaG04cGdfbk1MSVNKZmpsVkVDc29NcXh2c2JaOF9Odw?oc=5"
+        },
+        {
+          "headline": "Akash Network Launches Mainnet 21 With Wallet Freeze Feature",
+          "source": "www.tokenpost.com",
+          "snippet": "Akash Network Launches Mainnet 21 With Wallet Freeze Feature &nbsp;&nbsp; www.tokenpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13OUpNWDdqOVptNlp4Z0RKTGRRM0hvSlM3aVhNclBFZ0ZCRXgzbk8wOW1JeHdkdEtwYTNRX1lJeWh4WFE4bFdGYV84bFlMdmg4T0s2UFR6Zk9OQ3M?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd3AtbjU2OVBvY09ZeFF5S1BjRi1uM2dKUlRQTWhzM3g0RE9HNjNfUVBxWmhiSTNINUdQNW80U29qQXN2QmJORlRXa0ZCYjJWZWdxR3VsajZxejltY1JjZ2dPWldfaG04cGdfbk1MSVNKZmpsVkVDc29NcXh2c2JaOF9Odw?oc=5"
+        },
+        {
+          "name": "www.tokenpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13OUpNWDdqOVptNlp4Z0RKTGRRM0hvSlM3aVhNclBFZ0ZCRXgzbk8wOW1JeHdkdEtwYTNRX1lJeWh4WFE4bFdGYV84bFlMdmg4T0s2UFR6Zk9OQ3M?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-10-17245e205e17",
+      "original_title": "미 상원, 정부 예산 패키지 절차 표결 부결…금요일 자정 셧다운 위기 고조 [공부의여신 네트워크] 미국 상원이 9일(현지시간) 존 튠 공화당 원내대표가 정부 예산 패키지를 처리하기 위해 상정한 법안의 절차 표결(클로처)을 찬성 45표, 반대 50표로 부결시켰다. 민주당이 최종 패키지의 세부 내용을 알 수 없다며 반대표를 던지면서, 금요일 자정 시한을 앞두고 연방정부 셧다운 가능성이 한층 커졌",
+      "published_at": "2026-12-10T00:52:41Z",
+      "discovery_source": "telegram",
+      "evidence": [
+        {
+          "headline": "미 상원, 정부 예산 패키지 절차 표결 부결…금요일 자정 셧다운 위기 고조 [공부의여신 네트워크] 미국 상원이 9일(현지시간) 존 튠 공화당 원내대표가 정부 예산 패키지를 처리하기 위해 상정한 법안의 절차 표결(클로처)을 찬성 45표, 반대 50표로 부결시켰다. 민주당이 최종 패키지의 세부 내용을 알 수 없다며 반대표를 던지면서, 금요일 자정 시한을 앞두고 연방정부 셧다운 가능성이 한층 커졌",
+          "source": "Telegram @goddessTTF",
+          "snippet": "미 상원, 정부 예산 패키지 절차 표결 부결…금요일 자정 셧다운 위기 고조 [공부의여신 네트워크] 미국 상원이 9일(현지시간) 존 튠 공화당 원내대표가 정부 예산 패키지를 처리하기 위해 상정한 법안의 절차 표결(클로처)을 찬성 45표, 반대 50표로 부결시켰다. 민주당이 최종 패키지의 세부 내용을 알 수 없다며 반대표를 던지면서, 금요일 자정 시한을 앞두고 연방정부 셧다운 가능성이 한층 커졌다. 공화당은 이 법안에 전쟁부 긴급 예산 수백억 달러, 항공 관제 시스템 개선 긴급 예산 125억 달러, 국방수권법(NDAA), 5년 농업법안을 함께 담을 계획이었다. 튠 원내대표는 표결 전 \"단순히 심의를 시작하자는 표결일 뿐\"이라며 \"양당 모두 원한다고 말해 온 내용들\"이라고 민주당을 비판했다. 공화당에서는 튠 원내대표가 재표결 동의를 내기 위해 반대표를 던졌고, 케네디·리·폴·슈미트·릭 스콧 상원의원도 반대했다. 앞서 하원은 정부 예산을 내년 3월 19일까지 연장하는 단순 임시예산안을 초당적으로 통과시켰다. 상원 표결이 무산되면서 튠 원내대표가 하원안을 그대로 받아들여야 한다는 압박도 커지고 있다. 셧다운이 현실화하면 연방 공무원 수백만 명이 크리스마스 기간까지 무급휴직에 들어갈 수 있다.",
+          "url": "https://t.me/goddessTTF/88001"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Telegram @goddessTTF",
+          "url": "https://t.me/goddessTTF/88001"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-10-5d92963e7fbc",
+      "original_title": "'I give this Fed a B-minus,' investor says after rate hike | Market Talk",
+      "published_at": "2026-12-10T00:29:49Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "'I give this Fed a B-minus,' investor says after rate hike | Market Talk",
+          "source": "Reuters",
+          "snippet": "'I give this Fed a B-minus,' investor says after rate hike | Market Talk &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzSUFMVmVWRWdwM2RieEwwd01hZEI3MWgwTjlTc0QzZXp2ZXFsd0xDbVR4QUJtM3ROMjVqdWM4R21maXF4c1dOMWtBVV81clVGdDVCQ2dJYTFzUk1CYVlxdllVZWpiVl9oQzBUeERnaFJJLUZtUGVwaA?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzSUFMVmVWRWdwM2RieEwwd01hZEI3MWgwTjlTc0QzZXp2ZXFsd0xDbVR4QUJtM3ROMjVqdWM4R21maXF4c1dOMWtBVV81clVGdDVCQ2dJYTFzUk1CYVlxdllVZWpiVl9oQzBUeERnaFJJLUZtUGVwaA?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-10-2db2d3382d4d",
+      "original_title": "FinancialJuice: China PBOC forecast to fix yuan midpoint at 6.6665 per dollar: estimate",
+      "published_at": "2026-12-10T00:26:13Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: China PBOC forecast to fix yuan midpoint at 6.6665 per dollar: estimate",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9887707/China-PBOC-forecast-to-fix-yuan-midpoint-at-66665-per-dollar-estimate.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9887707/China-PBOC-forecast-to-fix-yuan-midpoint-at-66665-per-dollar-estimate.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-10-cc14bc3dd686",
+      "original_title": "우리는 이란과의 전쟁에서 승리해 나가는 과정에 있는데, 민주당은 미군을 철수시키고 전쟁을 포기하라고 요구하고 있습니다. 하지만 우리는 결코 그럴 수 없습니다. 이란은 절대로 핵무기를 가질 수 없으며, 앞으로도 가지지 못할 것이기 때문입니다! 대통령 DJT",
+      "published_at": "2026-12-10T00:09:38Z",
+      "discovery_source": "telegram",
+      "evidence": [
+        {
+          "headline": "우리는 이란과의 전쟁에서 승리해 나가는 과정에 있는데, 민주당은 미군을 철수시키고 전쟁을 포기하라고 요구하고 있습니다. 하지만 우리는 결코 그럴 수 없습니다. 이란은 절대로 핵무기를 가질 수 없으며, 앞으로도 가지지 못할 것이기 때문입니다! 대통령 DJT",
+          "source": "Telegram @goddessTTF",
+          "snippet": "우리는 이란과의 전쟁에서 승리해 나가는 과정에 있는데, 민주당은 미군을 철수시키고 전쟁을 포기하라고 요구하고 있습니다. 하지만 우리는 결코 그럴 수 없습니다. 이란은 절대로 핵무기를 가질 수 없으며, 앞으로도 가지지 못할 것이기 때문입니다! 대통령 DJT",
+          "url": "https://t.me/goddessTTF/88000"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Telegram @goddessTTF",
+          "url": "https://t.me/goddessTTF/88000"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-85f71e64411e",
+      "original_title": "FinancialJuice: Japan Nov domestic corporate goods price inflation rises 0.6% m/m: BoJ (Poll: +0.4%)",
+      "published_at": "2026-12-09T23:50:06Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: Japan Nov domestic corporate goods price inflation rises 0.6% m/m: BoJ (Poll: +0.4%)",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9887676/Japan-Nov-domestic-corporate-goods-price-inflation-rises-06-mm-BoJ-Poll-04.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9887676/Japan-Nov-domestic-corporate-goods-price-inflation-rises-06-mm-BoJ-Poll-04.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-6f1c5ab7b85b",
+      "original_title": "FinancialJuice: Hong Kong Monetary Authority hikes base rate 25 basis points to 4.50%, matching US Federal Reserve move",
+      "published_at": "2026-12-09T23:30:29Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: Hong Kong Monetary Authority hikes base rate 25 basis points to 4.50%, matching US Federal Reserve move",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9887630/Hong-Kong-Monetary-Authority-hikes-base-rate-25-basis-points-to-450-matching-US-Federal-Reserve-move.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9887630/Hong-Kong-Monetary-Authority-hikes-base-rate-25-basis-points-to-450-matching-US-Federal-Reserve-move.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-98c6e30ea413",
+      "original_title": "COMMENTARY: China's crude oil imports roar in November, but may whimper by January",
+      "published_at": "2026-12-09T23:27:36Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "COMMENTARY: China's crude oil imports roar in November, but may whimper by January",
+          "source": "Reuters",
+          "snippet": "COMMENTARY: China's crude oil imports roar in November, but may whimper by January &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaGdkRmVmMUlmdnNCUkNqVUdiQzVsTGRDVjNHak1PNzVIUW9sUFhIUTZGWmszTlVuYnpnWkZNblNZVmxoamdpY1hEZFY1eEJsUVE2TXZQb0FjdUgxc3drbXRmdFFsMGJaUFUxNFlIc3B3S3dtMzhndTl6X2pqXy1FZURwbHpZWXVKS0I5bVlYcFY5V3hjbnBhcGVDb1YtZmNzcFlLaWs4ZXZfbUJIYVlBd0NSOEttbGRaTFRlX0x1UkZCSzFBMmU5S2FB?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaGdkRmVmMUlmdnNCUkNqVUdiQzVsTGRDVjNHak1PNzVIUW9sUFhIUTZGWmszTlVuYnpnWkZNblNZVmxoamdpY1hEZFY1eEJsUVE2TXZQb0FjdUgxc3drbXRmdFFsMGJaUFUxNFlIc3B3S3dtMzhndTl6X2pqXy1FZURwbHpZWXVKS0I5bVlYcFY5V3hjbnBhcGVDb1YtZmNzcFlLaWs4ZXZfbUJIYVlBd0NSOEttbGRaTFRlX0x1UkZCSzFBMmU5S2FB?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-40460f5c921f",
+      "original_title": "Fed's Warsh signals dot plot's days are numbered",
+      "published_at": "2026-12-09T23:15:23Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Fed's Warsh signals dot plot's days are numbered",
+          "source": "Reuters",
+          "snippet": "Fed's Warsh signals dot plot's days are numbered &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNVJ0Yjl0ZGJwZmdzTkQ0V0pLQ2dTZXpYdzJBWEN2S0xYSGF0V0NHWW9ES1I4N0ZCTk41NEQ4aE1wWldEcWVMMWxya3RaWWNPN2RKN0I5LTUwcDF0T1FORmtTSDJJbkM1UWpXbGozOWV1WkhYTDhrTzFJNkxmMWRTY0pyTUhSUUdrSjRub2xIdkt4aHlKX2RxeTFYZXZBVEE?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNVJ0Yjl0ZGJwZmdzTkQ0V0pLQ2dTZXpYdzJBWEN2S0xYSGF0V0NHWW9ES1I4N0ZCTk41NEQ4aE1wWldEcWVMMWxya3RaWWNPN2RKN0I5LTUwcDF0T1FORmtTSDJJbkM1UWpXbGozOWV1WkhYTDhrTzFJNkxmMWRTY0pyTUhSUUdrSjRub2xIdkt4aHlKX2RxeTFYZXZBVEE?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-c945d092b8c6",
+      "original_title": "연준, 내년 두 차례 금리 인상 전망… 비트코인 ETF에는 자금 유입",
+      "published_at": "2026-12-09T22:55:58Z",
+      "discovery_source": "youtube",
+      "evidence": [
+        {
+          "headline": "연준, 내년 두 차례 금리 인상 전망… 비트코인 ETF에는 자금 유입",
+          "source": "YouTube @새벽에온주호",
+          "snippet": "미국 연준이 기준금리를 인상하고 내년에도 두 차례 추가 인상을 전망했습니다. 트럼프의 금리 인하 압박에도 연준이 인상을 강행한 배경을 살펴봅니다. 월가의 금리 전망과 비트코인 ETF 자금 흐름을 통해 코인 시장의 향방을 분석합니다. #비트코인 #금리인상 #미국연준 #비트코인ETF 🔔 구독과 좋아요는 영상 제작에 큰 힘이 됩니다. ⚠️ [면책 조항 / Disclaimer] 본 채널의 모든 콘텐츠는 정보 제공 및 교육을 목적으로 제작되었으며, 투자를 유도하거나 특정 자산의 매수/매도를 권유하지 않습니다. 모든 투자의 판단과 책임은 투자자 본인에게 있음을 명시합니다.",
+          "url": "https://www.youtube.com/watch?v=BBeAF8uOkFU"
+        }
+      ],
+      "sources": [
+        {
+          "name": "YouTube @새벽에온주호",
+          "url": "https://www.youtube.com/watch?v=BBeAF8uOkFU"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-9b1c044dd5ba",
+      "original_title": "FinancialJuice: RBNZ: Kate Le Quesne named acting assistant governor for monetary policy",
+      "published_at": "2026-12-09T22:53:09Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: RBNZ: Kate Le Quesne named acting assistant governor for monetary policy",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9887605/RBNZ-Kate-Le-Quesne-named-acting-assistant-governor-for-monetary-policy.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9887605/RBNZ-Kate-Le-Quesne-named-acting-assistant-governor-for-monetary-policy.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-2f3144b9cc99",
+      "original_title": "트럼프 대통령이 백악관 하누카 리셉션에서 이란 핵시설 타격을 언급하며 \"아마 하나 더 해야 할 곳이 있다\"고 말해 이란 '곡괭이 산(Pickaxe Mountain)' 시설 추가 타격 가능성을 시사했다. 트럼프 대통령은 \"이란의 핵 프로그램을 완전히 초토화했다. 아무도 접근할 수 없다고 생각한 곳들을 타격했다\"고 강조했다.",
+      "published_at": "2026-12-09T22:46:09Z",
+      "discovery_source": "telegram",
+      "evidence": [
+        {
+          "headline": "트럼프 대통령이 백악관 하누카 리셉션에서 이란 핵시설 타격을 언급하며 \"아마 하나 더 해야 할 곳이 있다\"고 말해 이란 '곡괭이 산(Pickaxe Mountain)' 시설 추가 타격 가능성을 시사했다. 트럼프 대통령은 \"이란의 핵 프로그램을 완전히 초토화했다. 아무도 접근할 수 없다고 생각한 곳들을 타격했다\"고 강조했다.",
+          "source": "Telegram @goddessTTF",
+          "snippet": "트럼프 대통령이 백악관 하누카 리셉션에서 이란 핵시설 타격을 언급하며 \"아마 하나 더 해야 할 곳이 있다\"고 말해 이란 '곡괭이 산(Pickaxe Mountain)' 시설 추가 타격 가능성을 시사했다. 트럼프 대통령은 \"이란의 핵 프로그램을 완전히 초토화했다. 아무도 접근할 수 없다고 생각한 곳들을 타격했다\"고 강조했다.",
+          "url": "https://t.me/goddessTTF/87999"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Telegram @goddessTTF",
+          "url": "https://t.me/goddessTTF/87999"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-5c42457ec52c",
+      "original_title": "Crypto Firms Commit to Developing Post-Quantum Security Measures",
+      "published_at": "2026-12-09T22:40:04Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Crypto Firms Commit to Developing Post-Quantum Security Measures",
+          "source": "GV Wire",
+          "snippet": "Crypto Firms Commit to Developing Post-Quantum Security Measures &nbsp;&nbsp; GV Wire",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYjgwVHVuRnBMMkN4dm1oTndybHBrMm8wUVFoSmo2UUJTTElsR2NrUWRPZkE5Sk94b2hNeUNFd2U1WElGVzhwSWRIMjU5VHdIT0hSR1RTc1F1QWJ2ZDdZbncyN3dPUE5aR1RXRGNoYXhaYk5pXzlIX2MzREFzSU1vakJtREo4NHg1aE1Rek03UDkzTkFGUDFsRE82QQ?oc=5"
+        },
+        {
+          "headline": "More than 80 crypto firms jointly commit to developing post-quantum security measures",
+          "source": "Reuters",
+          "snippet": "More than 80 crypto firms jointly commit to developing post-quantum security measures &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY0lCMXp2V3JpMk90dEFRZVVybUpPRE5EZmttWEdIWUZydG92YTd4QXp3UW5HYUNMc1AxdF80SzZHQUZGenRDLThOUFRTWFRxUXdYVG9kaHZWUGpCTEFKNVpRVDF3WmZkTEJ3YUgzMjFxTXU2VkcxSEZCQkNJd2lhd1lSTWVhaEx3ZlJsWnNSWEpNTkJ5NFpYNHV1UFhzUXY5YUFuanQ0Ql9FTGIwLTVnMVlQMXJab3NZRkE?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "GV Wire",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYjgwVHVuRnBMMkN4dm1oTndybHBrMm8wUVFoSmo2UUJTTElsR2NrUWRPZkE5Sk94b2hNeUNFd2U1WElGVzhwSWRIMjU5VHdIT0hSR1RTc1F1QWJ2ZDdZbncyN3dPUE5aR1RXRGNoYXhaYk5pXzlIX2MzREFzSU1vakJtREo4NHg1aE1Rek03UDkzTkFGUDFsRE82QQ?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY0lCMXp2V3JpMk90dEFRZVVybUpPRE5EZmttWEdIWUZydG92YTd4QXp3UW5HYUNMc1AxdF80SzZHQUZGenRDLThOUFRTWFRxUXdYVG9kaHZWUGpCTEFKNVpRVDF3WmZkTEJ3YUgzMjFxTXU2VkcxSEZCQkNJd2lhd1lSTWVhaEx3ZlJsWnNSWEpNTkJ5NFpYNHV1UFhzUXY5YUFuanQ0Ql9FTGIwLTVnMVlQMXJab3NZRkE?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-36732b7173f4",
+      "original_title": "VIEW Fed unanimously raises rates; Treasury yields pull back",
+      "published_at": "2026-12-09T22:21:45Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "VIEW Fed unanimously raises rates; Treasury yields pull back",
+          "source": "Reuters",
+          "snippet": "VIEW Fed unanimously raises rates; Treasury yields pull back &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYm1zeERaeTgxcy1oSkRKMVhxRGlVYlBiOFVJZUpuM2VzWWRreW9xZnc2VUpudnExUHpRV2lrd3cwNHUzZUdfaUdmai1qMkNSS2dDTDdTRkR5M0RfcUR1UGdnNDA1X05IVm1zWnVRYVhzSDdic2htVVlYSWlRaE9PdFVTdDVFWU9PVU5pVVl0Uk51bk5zXzg3ajNmaw?oc=5"
+        },
+        {
+          "headline": "Fed unanimously raises rates; Treasury yields pull back",
+          "source": "Yahoo Finance",
+          "snippet": "Fed unanimously raises rates; Treasury yields pull back &nbsp;&nbsp; Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYXV0enZIZDVXUW92REREdWRhVXJJSXh1OEtFZ1hlMG1OUUpFUVF1aEhZWHQ1bUQ2WUozWndrM0hLendReTZjLTFyQlpDdHRweGVXOTd4Rk1xVlYzajd0MFdndk9RbFpWZDZFNnVNMlhmQkZkbFJTN3FYOEQ2NE1oZkFEQlhrWnJadzhWZjcyX2l6cFhvOTNEWlpDWEZKSzVpWnc?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYm1zeERaeTgxcy1oSkRKMVhxRGlVYlBiOFVJZUpuM2VzWWRreW9xZnc2VUpudnExUHpRV2lrd3cwNHUzZUdfaUdmai1qMkNSS2dDTDdTRkR5M0RfcUR1UGdnNDA1X05IVm1zWnVRYVhzSDdic2htVVlYSWlRaE9PdFVTdDVFWU9PVU5pVVl0Uk51bk5zXzg3ajNmaw?oc=5"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYXV0enZIZDVXUW92REREdWRhVXJJSXh1OEtFZ1hlMG1OUUpFUVF1aEhZWHQ1bUQ2WUozWndrM0hLendReTZjLTFyQlpDdHRweGVXOTd4Rk1xVlYzajd0MFdndk9RbFpWZDZFNnVNMlhmQkZkbFJTN3FYOEQ2NE1oZkFEQlhrWnJadzhWZjcyX2l6cFhvOTNEWlpDWEZKSzVpWnc?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-62df6ba541e8",
+      "original_title": "트럼프 대통령, 금리 올린 연준에 \"최고의 경제를 죽이려 한다\"…\"금리 내려라\" [공부의여신 네트워크] 트럼프 대통령이 9일 연방준비제도(연준)가 기준금리를 0.25%포인트 올린 직후 트루스소셜에 글을 올려 \"연준은 잠재적으로 미국 역사상 가장 위대한 경제를 죽이기 위해 할 수 있는 모든 것을 하고 있다\"고 직격했다. 트럼프 대통령은 \"금리를 올릴 것이 아니라 내려야 한다\"며 금리 차익을 부",
+      "published_at": "2026-12-09T22:20:33Z",
+      "discovery_source": "telegram",
+      "evidence": [
+        {
+          "headline": "트럼프 대통령, 금리 올린 연준에 \"최고의 경제를 죽이려 한다\"…\"금리 내려라\" [공부의여신 네트워크] 트럼프 대통령이 9일 연방준비제도(연준)가 기준금리를 0.25%포인트 올린 직후 트루스소셜에 글을 올려 \"연준은 잠재적으로 미국 역사상 가장 위대한 경제를 죽이기 위해 할 수 있는 모든 것을 하고 있다\"고 직격했다. 트럼프 대통령은 \"금리를 올릴 것이 아니라 내려야 한다\"며 금리 차익을 부",
+          "source": "Telegram @goddessTTF",
+          "snippet": "트럼프 대통령, 금리 올린 연준에 \"최고의 경제를 죽이려 한다\"…\"금리 내려라\" [공부의여신 네트워크] 트럼프 대통령이 9일 연방준비제도(연준)가 기준금리를 0.25%포인트 올린 직후 트루스소셜에 글을 올려 \"연준은 잠재적으로 미국 역사상 가장 위대한 경제를 죽이기 위해 할 수 있는 모든 것을 하고 있다\"고 직격했다. 트럼프 대통령은 \"금리를 올릴 것이 아니라 내려야 한다\"며 금리 차익을 부채 상환에 쓰면 이자 비용이 줄고 경제가 치솟을 것이라고 주장했다. 트럼프 대통령은 연준을 향해 \"경제가 정말 강하니 죽여버리자고 말한다\"며 \"인플레이션 '입스'에 걸렸다\"고 꼬집었다. 이어 \"성공이 인플레이션을 부르는 것이 아니라 어리석음이 부른다\"며 \"우리나라가 전례 없이 성장하게 하라\"고 말했다. 【\"미국은 세계 최저 금리 내야\"】 트럼프 대통령은 \"미국이 대부분의 나라를 지탱하고 있는 만큼 세계에서 가장 낮은 금리를 내야 한다\"며 \"금리를 내려라\"라고 거듭 요구했다. 연준은 이날 만장일치로 기준금리를 4.00~4.25%로 인상했다.",
+          "url": "https://t.me/goddessTTF/87997"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Telegram @goddessTTF",
+          "url": "https://t.me/goddessTTF/87997"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-8b9fd6c19875",
+      "original_title": "PODCAST: Fed rate hike, Saudi strike and SCOTUS deportations case (Updated)",
+      "published_at": "2026-12-09T22:19:18Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "PODCAST: Fed rate hike, Saudi strike and SCOTUS deportations case (Updated)",
+          "source": "Reuters",
+          "snippet": "PODCAST: Fed rate hike, Saudi strike and SCOTUS deportations case (Updated) &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTTJMSHNGek9YVU5Mc21xUUFPTzRuYXVZVEZmbWt4amhIbVNzd1cwQVFHMGlHRm8xa2d5WnA1Q0xreHQ4Z1ZrdzFGTzZXRDFvaHdyaWc3Y2dfOGs3bjVvZ3JQWGR1MnduOHdlX0dVV0dXdVlnOWpGZmNiUk5vYmdXMTV1NVZ0Qy1Pd1hHR0hfVlBjZ0d3UU80Z2dGbXRueU9hVnpwcFp1X1dwMTRVQTBkUTJpOA?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTTJMSHNGek9YVU5Mc21xUUFPTzRuYXVZVEZmbWt4amhIbVNzd1cwQVFHMGlHRm8xa2d5WnA1Q0xreHQ4Z1ZrdzFGTzZXRDFvaHdyaWc3Y2dfOGs3bjVvZ3JQWGR1MnduOHdlX0dVV0dXdVlnOWpGZmNiUk5vYmdXMTV1NVZ0Qy1Pd1hHR0hfVlBjZ0d3UU80Z2dGbXRueU9hVnpwcFp1X1dwMTRVQTBkUTJpOA?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-c94964a60fe1",
+      "original_title": "FinancialJuice: Poll: 55% Say BoJ Rate Hikes Impeded if Successors to Hawkish Board Members Takata, Tamura Are Dovish; 58% See Dovish Picks Most Likely",
+      "published_at": "2026-12-09T22:00:29Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: Poll: 55% Say BoJ Rate Hikes Impeded if Successors to Hawkish Board Members Takata, Tamura Are Dovish; 58% See Dovish Picks Most Likely",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9887539/Poll-55-Say-BoJ-Rate-Hikes-Impeded-if-Successors-to-Hawkish-Board-Members-Takata-Tamura-Are-Dovish-58-See-Dovish-Picks-Most-Likely.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9887539/Poll-55-Say-BoJ-Rate-Hikes-Impeded-if-Successors-to-Hawkish-Board-Members-Takata-Tamura-Are-Dovish-58-See-Dovish-Picks-Most-Likely.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-8c079bc4e614",
+      "original_title": "FinancialJuice: Poll: Bank of Japan set to lift benchmark interest rate to 1.5% this month, say all 70 economists surveyed",
+      "published_at": "2026-12-09T22:00:18Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: Poll: Bank of Japan set to lift benchmark interest rate to 1.5% this month, say all 70 economists surveyed",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9887532/Poll-Bank-of-Japan-set-to-lift-benchmark-interest-rate-to-15-this-month-say-all-70-economists-surveyed.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9887532/Poll-Bank-of-Japan-set-to-lift-benchmark-interest-rate-to-15-this-month-say-all-70-economists-surveyed.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-5da24d15d713",
+      "original_title": "FinancialJuice: Nvidia reviewing workers' US security clearance requirements $NVDA",
+      "published_at": "2026-12-09T21:54:55Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: Nvidia reviewing workers' US security clearance requirements $NVDA",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9887524/Nvidia-reviewing-workers-US-security-clearance-requirements-NVDA.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9887524/Nvidia-reviewing-workers-US-security-clearance-requirements-NVDA.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-0d021c974510",
+      "original_title": "FinancialJuice: US citing Trump: Innovation must enhance cybersecurity",
+      "published_at": "2026-12-09T21:52:39Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: US citing Trump: Innovation must enhance cybersecurity",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9887523/US-citing-Trump-Innovation-must-enhance-cybersecurity.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9887523/US-citing-Trump-Innovation-must-enhance-cybersecurity.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-828e41d4238b",
+      "original_title": "FinancialJuice: Nvidia: SEC, DOJ, Commerce probing matters tied to Megaspeed; received grand jury subpoena on Megaspeed in Dec. 2025 $NVDA",
+      "published_at": "2026-12-09T21:46:35Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: Nvidia: SEC, DOJ, Commerce probing matters tied to Megaspeed; received grand jury subpoena on Megaspeed in Dec. 2025 $NVDA",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9887500/Nvidia-SEC-DOJ-Commerce-probing-matters-tied-to-Megaspeed-received-grand-jury-subpoena-on-Megaspeed-in-Dec-2025-NVDA.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9887500/Nvidia-SEC-DOJ-Commerce-probing-matters-tied-to-Megaspeed-received-grand-jury-subpoena-on-Megaspeed-in-Dec-2025-NVDA.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-eb2a77b67382",
+      "original_title": "FinancialJuice: Trump reiterates Iran pickaxe mountain threat.",
+      "published_at": "2026-12-09T21:43:19Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: Trump reiterates Iran pickaxe mountain threat.",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9887492/Trump-reiterates-Iran-pickaxe-mountain-threat.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9887492/Trump-reiterates-Iran-pickaxe-mountain-threat.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-09ae61106f41",
+      "original_title": "FinancialJuice: Trump on Iran strikes: Perhaps have another one to do",
+      "published_at": "2026-12-09T21:43:15Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: Trump on Iran strikes: Perhaps have another one to do",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9887491/Trump-on-Iran-strikes-Perhaps-have-another-one-to-do.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9887491/Trump-on-Iran-strikes-Perhaps-have-another-one-to-do.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-1772cb3a2f22",
+      "original_title": "US dollar jumps against yen after Fed delivers hawkish rate hike",
+      "published_at": "2026-12-09T21:42:17Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "US dollar jumps against yen after Fed delivers hawkish rate hike",
+          "source": "Reuters",
+          "snippet": "US dollar jumps against yen after Fed delivers hawkish rate hike &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdDlwSVd3aVRlamIwZjlnU3ZZcktfRFR6UmZoeVdnbjVlSDN0Wndxd2tjYnpvYmUzX3NieUtPeGN1VGNVNnU3bzIxVFl2WU9leGhkYTl0VWNnaDlseS1RYzJNV2swNnVRR1BUVWFXWG4tMWxMNUZ1LWpsLU56Q0xTbVBKcFgxcTMxZG9WZm1LNG1rTkhSbmQ5Wjl1NjkwWF9lNDRJRzJ6NFBPdTlsanNVMmJGZWYyRG8?oc=5"
+        },
+        {
+          "headline": "US dollar jumps after Fed delivers hawkish rate hike",
+          "source": "Yahoo Finance",
+          "snippet": "US dollar jumps after Fed delivers hawkish rate hike &nbsp;&nbsp; Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaGFNLXZxbEhRc2xEcm5rNmNsOHVSYjVPSmRxUEk3SDBFaTlFa3RyWDQ1N2lXSWVCSDk1OFBpSmZTd1RXdjhPdlAtNC1lQkk0bnd1Mk1HdXFJaDNpdmhUOUk0aUtoRU5mcml6SWlwNWU4MG1KeTEwODhnOHFSTkIyMjEtbldIaVQyMERKbFQteHk5QURPY3RHRw?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdDlwSVd3aVRlamIwZjlnU3ZZcktfRFR6UmZoeVdnbjVlSDN0Wndxd2tjYnpvYmUzX3NieUtPeGN1VGNVNnU3bzIxVFl2WU9leGhkYTl0VWNnaDlseS1RYzJNV2swNnVRR1BUVWFXWG4tMWxMNUZ1LWpsLU56Q0xTbVBKcFgxcTMxZG9WZm1LNG1rTkhSbmQ5Wjl1NjkwWF9lNDRJRzJ6NFBPdTlsanNVMmJGZWYyRG8?oc=5"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaGFNLXZxbEhRc2xEcm5rNmNsOHVSYjVPSmRxUEk3SDBFaTlFa3RyWDQ1N2lXSWVCSDk1OFBpSmZTd1RXdjhPdlAtNC1lQkk0bnd1Mk1HdXFJaDNpdmhUOUk0aUtoRU5mcml6SWlwNWU4MG1KeTEwODhnOHFSTkIyMjEtbldIaVQyMERKbFQteHk5QURPY3RHRw?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-9ccea1628d2f",
+      "original_title": "FinancialJuice: Trump joined white house al task force meeting to discuss cybersecurity, AI on Wednesday",
+      "published_at": "2026-12-09T21:33:12Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: Trump joined white house al task force meeting to discuss cybersecurity, AI on Wednesday",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9887482/Trump-joined-white-house-al-task-force-meeting-to-discuss-cybersecurity-AI-on-Wednesday---White-House-Statement.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9887482/Trump-joined-white-house-al-task-force-meeting-to-discuss-cybersecurity-AI-on-Wednesday---White-House-Statement.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-6d47c9cac675",
+      "original_title": "Gold hits three-week high as Fed Chairman Warsh's dovish remarks weigh on yields",
+      "published_at": "2026-12-09T21:29:47Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Gold hits three-week high as Fed Chairman Warsh's dovish remarks weigh on yields",
+          "source": "Reuters",
+          "snippet": "Gold hits three-week high as Fed Chairman Warsh's dovish remarks weigh on yields &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-4ddb7e8c36c6",
+      "original_title": "Federal Reserve issues FOMC statement",
+      "published_at": "2026-12-09T21:26:17Z",
+      "discovery_source": "federal_reserve",
+      "evidence": [
+        {
+          "headline": "Federal Reserve issues FOMC statement",
+          "source": "Federal Reserve (.gov)",
+          "snippet": "Federal Reserve issues FOMC statement &nbsp;&nbsp; Federal Reserve (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOR1g4ZWZjektJY1BLS1Zsd2ZKM0xucGs0ZW9yMEE5Q3p5enFyM1k1dkU0WUsxazJmaHBPZDl6Q2xlV0RQT3ExenFPM2hOc1IzamNUbVFCZGRQN21nUVhTV3FOWEpGekEyT0ZwRlVXeGlDUE5URTQyQ0k2R0hRX3Fkc2l0cw?oc=5"
+        },
+        {
+          "headline": "Federal Reserve issues FOMC statement",
+          "source": "Federal Reserve",
+          "snippet": "Federal Reserve issues FOMC statement",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Federal Reserve (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOR1g4ZWZjektJY1BLS1Zsd2ZKM0xucGs0ZW9yMEE5Q3p5enFyM1k1dkU0WUsxazJmaHBPZDl6Q2xlV0RQT3ExenFPM2hOc1IzamNUbVFCZGRQN21nUVhTV3FOWEpGekEyT0ZwRlVXeGlDUE5URTQyQ0k2R0hRX3Fkc2l0cw?oc=5"
+        },
+        {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-d52d6b262fe6",
+      "original_title": "연방준비제도(Fed)는 미국 역사상 가장 위대한 경제가 될 잠재력을 짓밟기 위해 온갖 수단을 다 쓰고 있습니다. 연준은 금리를 올릴 것이 아니라 낮춰야 하며, 그로 인해 발생하는 막대한 금융 차액 전부를 국가 부채를 상환하는 데 사용해야 합니다 — 그렇게 되면 우리의 이자 비용은 줄어들고 경제는 급성장할 것입니다. 이 차액의 규모는 어마어마합니다. 그럼에도 연준은 “경제가 정말 강하니, 이제",
+      "published_at": "2026-12-09T21:23:18Z",
+      "discovery_source": "telegram",
+      "evidence": [
+        {
+          "headline": "연방준비제도(Fed)는 미국 역사상 가장 위대한 경제가 될 잠재력을 짓밟기 위해 온갖 수단을 다 쓰고 있습니다. 연준은 금리를 올릴 것이 아니라 낮춰야 하며, 그로 인해 발생하는 막대한 금융 차액 전부를 국가 부채를 상환하는 데 사용해야 합니다 — 그렇게 되면 우리의 이자 비용은 줄어들고 경제는 급성장할 것입니다. 이 차액의 규모는 어마어마합니다. 그럼에도 연준은 “경제가 정말 강하니, 이제",
+          "source": "Telegram @goddessTTF",
+          "snippet": "연방준비제도(Fed)는 미국 역사상 가장 위대한 경제가 될 잠재력을 짓밟기 위해 온갖 수단을 다 쓰고 있습니다. 연준은 금리를 올릴 것이 아니라 낮춰야 하며, 그로 인해 발생하는 막대한 금융 차액 전부를 국가 부채를 상환하는 데 사용해야 합니다 — 그렇게 되면 우리의 이자 비용은 줄어들고 경제는 급성장할 것입니다. 이 차액의 규모는 어마어마합니다. 그럼에도 연준은 “경제가 정말 강하니, 이제 주저앉히자”라고 말하고 있습니다. 그들은 인플레이션에 대한 ‘입스(yips·불안 증세)’에 걸려 있으며, 인플레이션을 유발하는 것은 ‘성공’이 아니라 ‘어리석음’이라는 사실을 깨닫지 못하고 있습니다. 우리 나라가 그 어느 때보다 성장하도록 내버려 두십시오! 우리는 전 세계에서 가장 낮은 금리를 지불해야 합니다. 왜냐하면 우리가 전 세계 대부분의 국가가 파산하지 않도록 지탱해 주고 있으며, 심지어 그들을 선진국 반열에 올려주고 있기 때문입니다. 제가 펜 한 번만 휘둘러 그들이 우리에게 의존하지 못하게 만들면, 그들은 더 이상 선진국 지위를 유지하지 못할 것입니다. 금리를 인하하십시오! 도널드 J. 트럼프 대통령",
+          "url": "https://t.me/goddessTTF/87995"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Telegram @goddessTTF",
+          "url": "https://t.me/goddessTTF/87995"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-a13f01d06747",
+      "original_title": "Bitcoin Regains Ground While Corporate Sales Weigh on Crypto",
+      "published_at": "2026-12-09T21:20:20Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Bitcoin Regains Ground While Corporate Sales Weigh on Crypto",
+          "source": "Bloomberg",
+          "snippet": "Bitcoin Regains Ground While Corporate Sales Weigh on Crypto &nbsp;&nbsp; Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRUw1cUd3RUZuV2R4bjNNRmRFLVhfTmRiXzZQd3VXUWF0Q2NUS19ndE56ak1fbXp6QmNqZEpaaXdMWXRTeU1HU2Fla3hhdHJVaUlhTEU4RW5qeldRUFZjZE1mblNGRUtnVi1pRXVPX2ZJSV96WlVfdXpVUGxQRlM2T1FlRllBVVZwSS1PVXowOFBkd1N0TGJETk9nSkJDWVJJY1VXaERyMlZyMTc5dEwweEZ1RUdiZw?oc=5"
+        },
+        {
+          "headline": "Bitcoin Regains Ground While Corporate Sales Weigh on Crypto",
+          "source": "Yahoo Finance",
+          "snippet": "Bitcoin Regains Ground While Corporate Sales Weigh on Crypto &nbsp;&nbsp; Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYkJ4Q2FDbGRMNXBSQm1XZU12VlVtR1FUR3FqbVYxZ0o1NEdvOUlPNWlqRThKTl9vTi0ySTk3OGktdFBXVGg5TGRrZnZwU3hzNHlsbGZFQUNMbmk1YUxPMFZ6d0N0TjZXbDA2VnBJUVczR2UybXZNa2I1dmtWVFVjMWhCQnB1RnJSX2xSRWlKX2wtSVBtZ2ZwQXBWTWpqd2UzUnFWc2pB?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRUw1cUd3RUZuV2R4bjNNRmRFLVhfTmRiXzZQd3VXUWF0Q2NUS19ndE56ak1fbXp6QmNqZEpaaXdMWXRTeU1HU2Fla3hhdHJVaUlhTEU4RW5qeldRUFZjZE1mblNGRUtnVi1pRXVPX2ZJSV96WlVfdXpVUGxQRlM2T1FlRllBVVZwSS1PVXowOFBkd1N0TGJETk9nSkJDWVJJY1VXaERyMlZyMTc5dEwweEZ1RUdiZw?oc=5"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYkJ4Q2FDbGRMNXBSQm1XZU12VlVtR1FUR3FqbVYxZ0o1NEdvOUlPNWlqRThKTl9vTi0ySTk3OGktdFBXVGg5TGRrZnZwU3hzNHlsbGZFQUNMbmk1YUxPMFZ6d0N0TjZXbDA2VnBJUVczR2UybXZNa2I1dmtWVFVjMWhCQnB1RnJSX2xSRWlKX2wtSVBtZ2ZwQXBWTWpqd2UzUnFWc2pB?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-34be21a20e46",
+      "original_title": "Venice AI Plans to Halve Annual VVV Token Issuance",
+      "published_at": "2026-12-09T21:19:54Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Venice AI Plans to Halve Annual VVV Token Issuance",
+          "source": "Cryptonews.net",
+          "snippet": "Venice AI Plans to Halve Annual VVV Token Issuance &nbsp;&nbsp; Cryptonews.net",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YMHEyRUNFZzZHaUZGMnJSTmExbHVFRG9OTVFGQWhERE96RDNOWklPcDJCaHJSdWlibGhFaGgyTHpTRXVlSlJuM0hkZFk0Zm92cHdXNG9yZ0pPZw?oc=5"
+        },
+        {
+          "headline": "Venice AI Plans to Halve Annual VVV Token Issuance",
+          "source": "The Defiant",
+          "snippet": "Venice AI Plans to Halve Annual VVV Token Issuance &nbsp;&nbsp; The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ0J3YlA0RGVaSFczX0lPZFQ3ZHlPOExWb1A2dV9iSGk4Sko0bVllYVhsU0txdDZKb1lLOVMxVm1OTW94aUQ0NDFaM2R1U0tQb3V4Y0NFLXRtVGQ1Qkxkb1VRNlBvQzN5SUJvZDZBMmZ4aWdWSElXdWdHQXlnRDN5YzdzaGJ1VkpSMXZpQQ?oc=5"
+        },
+        {
+          "headline": "Venice AI plans to halve VVV token issuance by March 5",
+          "source": "Crypto Briefing",
+          "snippet": "Venice AI plans to halve VVV token issuance by March 5 &nbsp;&nbsp; Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lYjNBRU1PSjVlZ1B4TFdKcjVjaHVhOFZ2Rk9BUTBmOGhISWE1Z1hCQVRxbDRuUHJRXzc4SThITkdHeWNKY3kxX2RJckJjc25wYi1teVRRVzRqb2o1S0MwVWZSOWk5R0tvaU9hd3duRQ?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Cryptonews.net",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YMHEyRUNFZzZHaUZGMnJSTmExbHVFRG9OTVFGQWhERE96RDNOWklPcDJCaHJSdWlibGhFaGgyTHpTRXVlSlJuM0hkZFk0Zm92cHdXNG9yZ0pPZw?oc=5"
+        },
+        {
+          "name": "The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ0J3YlA0RGVaSFczX0lPZFQ3ZHlPOExWb1A2dV9iSGk4Sko0bVllYVhsU0txdDZKb1lLOVMxVm1OTW94aUQ0NDFaM2R1U0tQb3V4Y0NFLXRtVGQ1Qkxkb1VRNlBvQzN5SUJvZDZBMmZ4aWdWSElXdWdHQXlnRDN5YzdzaGJ1VkpSMXZpQQ?oc=5"
+        },
+        {
+          "name": "Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lYjNBRU1PSjVlZ1B4TFdKcjVjaHVhOFZ2Rk9BUTBmOGhISWE1Z1hCQVRxbDRuUHJRXzc4SThITkdHeWNKY3kxX2RJckJjc25wYi1teVRRVzRqb2o1S0MwVWZSOWk5R0tvaU9hd3duRQ?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-c406a8e4a9d6",
+      "original_title": "Extended’s XTEN Issuer Sets $6.25M Buyback and Burn Budget",
+      "published_at": "2026-12-09T21:19:54Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Extended’s XTEN Issuer Sets $6.25M Buyback and Burn Budget",
+          "source": "Cryptonews.net",
+          "snippet": "Extended’s XTEN Issuer Sets $6.25M Buyback and Burn Budget &nbsp;&nbsp; Cryptonews.net",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rYXFXcE91WHk2LVp0OE1SWVdpeGJtNmd0VEdSX1dKMXhyd1d0cXlpNXNvckZONU1zREppSGw3VDV6NnRiOHFBalFtdWFOX0NLRy1Kam5sdWRDUQ?oc=5"
+        },
+        {
+          "headline": "Extended’s XTEN Issuer Sets $6.25M Buyback and Burn Budget",
+          "source": "The Defiant",
+          "snippet": "Extended’s XTEN Issuer Sets $6.25M Buyback and Burn Budget &nbsp;&nbsp; The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRENEWW5OalIyRk1EMHJ6X3F3Yk1pbWxqakR4ZmhJMFVKbnAwY01CZk5xdFM1b0pBUWtuSVBTeFQwa0d3UkFoY05ieGhVT2FxMktiTkJ4WTBNYlB3N21pVGUwVU5yenI4cS12b3BCNlNxZE1XUE1DNVZSNUlmeFJxWmRxWVdDZWxIdmxTU0tIV2l3V2hPWWc?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Cryptonews.net",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rYXFXcE91WHk2LVp0OE1SWVdpeGJtNmd0VEdSX1dKMXhyd1d0cXlpNXNvckZONU1zREppSGw3VDV6NnRiOHFBalFtdWFOX0NLRy1Kam5sdWRDUQ?oc=5"
+        },
+        {
+          "name": "The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRENEWW5OalIyRk1EMHJ6X3F3Yk1pbWxqakR4ZmhJMFVKbnAwY01CZk5xdFM1b0pBUWtuSVBTeFQwa0d3UkFoY05ieGhVT2FxMktiTkJ4WTBNYlB3N21pVGUwVU5yenI4cS12b3BCNlNxZE1XUE1DNVZSNUlmeFJxWmRxWVdDZWxIdmxTU0tIV2l3V2hPWWc?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-2f106d78e4ea",
+      "original_title": "Bitcoin Slips Below $50,000 After Fed Raises Rates",
+      "published_at": "2026-12-09T21:19:21Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Bitcoin Slips Below $50,000 After Fed Raises Rates",
+          "source": "The Defiant",
+          "snippet": "Bitcoin Slips Below $50,000 After Fed Raises Rates &nbsp;&nbsp; The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX19TTmZCaExVWUsydmVPTXR4cmlaWDUzNXFqNkNDWUcxemhlRDRTUGJtNjRIdlZoemZkZ3dmY3IxTW5MeDJIYmF4UVJuWllac3dQZkVpRDJNY25IYndPSkI1RmhyQWtITDh5Nnc2eVdITERqNkFCZmgxVVdNdDloVWgxOGJ0ZEltSkQwMQ?oc=5"
+        },
+        {
+          "headline": "Fed Raises Interest Rates by 25 BPS: Could Bitcoin Fall Below $40,000?",
+          "source": "Coinpaper",
+          "snippet": "Fed Raises Interest Rates by 25 BPS: Could Bitcoin Fall Below $40,000? &nbsp;&nbsp; Coinpaper",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTllDckpyQlFsVlR1elFQMExLUUotZTg0c3hQQXZGZEdWQmtUUTVNa3ZETVJXalNabGUyRElXbjQzTFR0b1BmQlM4Y3U4MEZDXzdkdnQ0Um9yZ0dVdnBCZDZBZ1dhai1NOWt0QXZLQ09ZZTVSX011LU14ZkdCdlB6YW02SGN4eG9UeXlBLVJlSzVWMERuaDZlZUxfWQ?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX19TTmZCaExVWUsydmVPTXR4cmlaWDUzNXFqNkNDWUcxemhlRDRTUGJtNjRIdlZoemZkZ3dmY3IxTW5MeDJIYmF4UVJuWllac3dQZkVpRDJNY25IYndPSkI1RmhyQWtITDh5Nnc2eVdITERqNkFCZmgxVVdNdDloVWgxOGJ0ZEltSkQwMQ?oc=5"
+        },
+        {
+          "name": "Coinpaper",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTllDckpyQlFsVlR1elFQMExLUUotZTg0c3hQQXZGZEdWQmtUUTVNa3ZETVJXalNabGUyRElXbjQzTFR0b1BmQlM4Y3U4MEZDXzdkdnQ0Um9yZ0dVdnBCZDZBZ1dhai1NOWt0QXZLQ09ZZTVSX011LU14ZkdCdlB6YW02SGN4eG9UeXlBLVJlSzVWMERuaDZlZUxfWQ?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-3850e7d2cb2d",
+      "original_title": "월시 연준 의장 \"인플레이션 너무 높다… 시험대는 2027년\", 트럼프와 \"매우 좋은 관계\"지만 \"독립적이라는 것이 고립은 아니다\" [공부의여신 네트워크] 미국 연방준비제도(연준)가 9일(현지시간) 연방공개시장위원회(FOMC) 회의에서 기준금리를 0.25%포인트 올려 연 4.00~4.25%로 결정한 가운데, 케빈 월시 연준 의장이 결정 직후 열린 기자회견에서 \"인플레이션이 너무 높다\"고 거듭",
+      "published_at": "2026-12-09T20:56:28Z",
+      "discovery_source": "telegram",
+      "evidence": [
+        {
+          "headline": "월시 연준 의장 \"인플레이션 너무 높다… 시험대는 2027년\", 트럼프와 \"매우 좋은 관계\"지만 \"독립적이라는 것이 고립은 아니다\" [공부의여신 네트워크] 미국 연방준비제도(연준)가 9일(현지시간) 연방공개시장위원회(FOMC) 회의에서 기준금리를 0.25%포인트 올려 연 4.00~4.25%로 결정한 가운데, 케빈 월시 연준 의장이 결정 직후 열린 기자회견에서 \"인플레이션이 너무 높다\"고 거듭",
+          "source": "Telegram @goddessTTF",
+          "snippet": "월시 연준 의장 \"인플레이션 너무 높다… 시험대는 2027년\", 트럼프와 \"매우 좋은 관계\"지만 \"독립적이라는 것이 고립은 아니다\" [공부의여신 네트워크] 미국 연방준비제도(연준)가 9일(현지시간) 연방공개시장위원회(FOMC) 회의에서 기준금리를 0.25%포인트 올려 연 4.00~4.25%로 결정한 가운데, 케빈 월시 연준 의장이 결정 직후 열린 기자회견에서 \"인플레이션이 너무 높다\"고 거듭 강조했다. 이번 결정은 위원 12명 전원 찬성, 만장일치로 이뤄졌다. 연준은 성명에서 경제 활동이 강한 속도로 확장되고 있으며 국내 소비는 견조하고 생산성 증가세가 강하다고 평가했다. 그러면서 \"인플레이션이 여전히 높은 수준\"이라며 \"위원회는 물가 안정을 반드시 달성할 것\"이라고 강조했다. 월시 의장은 이번 인상이 물가 안정과 최대 고용이라는 연준의 두 가지 책무를 뒷받침하기 위한 결정이었다고 설명했다. 그는 \"오늘 우리는 두 번째로 완화 기조를 거둬들였다\"며 다른 중앙은행들도 비슷한 판단을 하고 있다고 말했다. 연준이 정책 대응에서 뒤처져 있다는 지적에 대해서는 \"틀렸다고 말하겠다\"고 반박했다. 월시 의장은 PCE(개인소비지출) 구성 항목의 52%가 3%를 웃돌고 있다고 지적했다. 그는 6개월 PCE 물가 지표가 약간의 개선을 보였다면서도 \"6개월간의 개선에서 너무 많은 것을 읽어내지는 않겠다\"고 선을 그었고, 지난 회의 이후 인플레이션이 약간 너무 높은 수준에 머물러 있다고 말했다. 근원 인플레이션이 왜 올랐느냐는 질문에는 \"내가 (연준에) 온 이후 인플레이션이 악화됐다고 생각하지 않는다\"고 답했다. 그는 연준이 인플레이션을 낮추기 시작했으며 \"시험대는 2027년에 어떤 일이 일어나느냐가 될 것\"이라고 밝혔고, 통화정책이 인플레이션을 낮추는 데 도움이 되고 있다고 말했다. 연준이 왜 0.5%포인트가 아닌 0.25%포인트 인상을 했느냐는 질문에 대해, 월시 의장은 일본은행(BOJ) 우에다 가즈오 총재에 대한 자신의 발언이 이 질문에 대한 답변이었다고 설명했다. 그는 우에다 총재의 판단을 크게 신뢰하며, 우에다 총재는 일본 경제에 근거해 판단할 것이고 자신은 그에게 조언하지 않겠다고 말했다. 월가에 전하는 메시지는 연준이 \"대응하고 있다(on the case)\"는 것이라고 밝혔다. 트럼프 대통령과의 관계에 대해 월시 의장은 \"매우 좋은\" 관계를 유지하고 있다고 밝혔다. 그는 대통령실이 다른 연준 이사들에게 보낸 금리 관련 이메일에 대해 자신은 받지 않았다며 \"그들에게서 그 이야기를 들었다\"고 말했고, 이사들 중 누구도 그 이메일을 그다지 중대한 것으로 받아들이지 않았다고 덧붙였다. 월시 의장은 대통령과 주기적으로 대화한다고 말했다. 그러면서도 통화정책의 운용은 독립적이라고 강조했다. 그는 \"독립적이라는 것이 고립됐다는 뜻은 아니다\"라며 \"우리는 첫날부터 오늘까지 독립적으로 행동해 왔다\"고 말했다. 트럼프 대통령과의 통화가 왜 공개 일정에 나와 있지 않느냐는 질문에는 일정은 계획된 하루를 반영한 것이며 일정은 중간에 중단될 수 있다고 답했다. 금융 여건에 대해 월시 의장은 \"9월 이후 금융 여건이 긴축된 것은 분명하다\"며 최저 등급 회사채 스프레드가 확대되고 가계 차입 비용도 다소 올랐지만, 소비자들은 회복력을 보이고 있다고 말했다. 다만 전반적인 금융 여건을 긴축적이라고 규정하기는 어렵다고 덧붙였다. 달러에 대해서는 9월 금리 인상 이후 달러 가치 상승이 인플레이션에 하방 압력을 가했고, 이는 미국에 대한 \"확실한 신임투표\"라고 평가했다. 주식시장에 대해 월시 의장은 \"주식시장이 무관하다고 말하고 싶지는 않다\"며 주식시장은 부와 신뢰, 소비에 영향을 미친다고 말했다. 다만 \"",
+          "url": "https://t.me/goddessTTF/87994"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Telegram @goddessTTF",
+          "url": "https://t.me/goddessTTF/87994"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-ea7251bb310c",
+      "original_title": "Oil settles $1 lower on hefty US crude stock build",
+      "published_at": "2026-12-09T20:29:49Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Oil settles $1 lower on hefty US crude stock build",
+          "source": "Reuters",
+          "snippet": "Oil settles $1 lower on hefty US crude stock build &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-3455f272fcc3",
+      "original_title": "Bitcoin, Ether Retreat as Fed Raises Rates Despite Trump's Calls for Cuts",
+      "published_at": "2026-12-09T20:25:21Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Bitcoin, Ether Retreat as Fed Raises Rates Despite Trump's Calls for Cuts",
+          "source": "TradingView",
+          "snippet": "Bitcoin, Ether Retreat as Fed Raises Rates Despite Trump's Calls for Cuts &nbsp;&nbsp; TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU0lndkRZRFlSMGFQc3lzSk56V3A0YXltUlg3Z1hUcjFhYTJPZWhxUXFMenh0VmhTcXctb2dEcWpiTXJseXYtWjdJbDkxMDhMeVRyYVAwc2Y4ZHNRMjFDUkF2Z3gtU3RpS1VyNWpVaTAtdVY3YVN5bnFyaWRiZnZhOXNoMklodHVBVkg1a1h5RlN2Sk43dEFNV211dVhkbDcxcE9EcFVlZHZMMVZaTWN6d0FhTTBMbWhBc2hHOFExOXdGckFTeDJNRVlObGtEX1ZN?oc=5"
+        },
+        {
+          "headline": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
+          "source": "The Block",
+          "snippet": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts &nbsp;&nbsp; The Block",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ2NiSFhhMmgtY01SMExrMnU5QUJxMUwzZUJ5czU2Q3Y1TjQ0eFREUkZnR0ZhbzVsUGNUYXlXWmRYaU1tSmdBUFhrX0daTUVqY0xQQWwxeXgxbE1nenpTeXVKTE9xSXQ3YzFoZl94MVRUdWxwOUV6ZGFkLWV6aTliX0NDVmozNkY3SnVEd1hnanRYR213c21IaUprUjM1TklEV2VFaDNld1JVN3pJdTh4QnN2WlRhOXVfdGlqUUUwUGpnTF9uTmsw?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU0lndkRZRFlSMGFQc3lzSk56V3A0YXltUlg3Z1hUcjFhYTJPZWhxUXFMenh0VmhTcXctb2dEcWpiTXJseXYtWjdJbDkxMDhMeVRyYVAwc2Y4ZHNRMjFDUkF2Z3gtU3RpS1VyNWpVaTAtdVY3YVN5bnFyaWRiZnZhOXNoMklodHVBVkg1a1h5RlN2Sk43dEFNV211dVhkbDcxcE9EcFVlZHZMMVZaTWN6d0FhTTBMbWhBc2hHOFExOXdGckFTeDJNRVlObGtEX1ZN?oc=5"
+        },
+        {
+          "name": "The Block",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ2NiSFhhMmgtY01SMExrMnU5QUJxMUwzZUJ5czU2Q3Y1TjQ0eFREUkZnR0ZhbzVsUGNUYXlXWmRYaU1tSmdBUFhrX0daTUVqY0xQQWwxeXgxbE1nenpTeXVKTE9xSXQ3YzFoZl94MVRUdWxwOUV6ZGFkLWV6aTliX0NDVmozNkY3SnVEd1hnanRYR213c21IaUprUjM1TklEV2VFaDNld1JVN3pJdTh4QnN2WlRhOXVfdGlqUUUwUGpnTF9uTmsw?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-019fbf33e4eb",
+      "original_title": "Federal Reserve raised interest rates to 4% to 4.25%, signaled more hikes",
+      "published_at": "2026-12-09T20:23:51Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Federal Reserve raised interest rates to 4% to 4.25%, signaled more hikes",
+          "source": "Quartz",
+          "snippet": "Federal Reserve raised interest rates to 4% to 4.25%, signaled more hikes &nbsp;&nbsp; Quartz",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DS21vSFk1TnVzMVFQRDZrMllaQ3lxTFRPZGxic0VOc0FGUE1lWTlkZklQOUkwcjJQa0JVODRLLTNDdElwTG9vMndyRXRGbTNIWFR3ek40Ui1ob3dLQVFTNm16YU5hY29IVnUwWEV5d2wxeVBEdW5KWEhoSTA?oc=5"
+        },
+        {
+          "headline": "US stocks fall after the Federal Reserve hikes interest rates and indicates more to come",
+          "source": "RiverBender.com",
+          "snippet": "US stocks fall after the Federal Reserve hikes interest rates and indicates more to come &nbsp;&nbsp; RiverBender.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc1ZSdDdaOEhsd255eElKNlVPVDNFbHZrY2J1VXcxWGdtVmRoRmlRQWRTODYwdDVkT2FSQTdYTUhySXk1S25XR0JFZllCUk14dXBtN2E0MjlOMVVnQ1dyRWtiQjhzUXFjS2VoTlZfT1VqTDIyVXUtY2pvWFBhaEpNb1hGM2hnNEs2WGlzRHZ1aHl6bWdNU2RST0Y2X2dzTzlxbC0zLWpxclphZw?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Quartz",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DS21vSFk1TnVzMVFQRDZrMllaQ3lxTFRPZGxic0VOc0FGUE1lWTlkZklQOUkwcjJQa0JVODRLLTNDdElwTG9vMndyRXRGbTNIWFR3ek40Ui1ob3dLQVFTNm16YU5hY29IVnUwWEV5d2wxeVBEdW5KWEhoSTA?oc=5"
+        },
+        {
+          "name": "RiverBender.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc1ZSdDdaOEhsd255eElKNlVPVDNFbHZrY2J1VXcxWGdtVmRoRmlRQWRTODYwdDVkT2FSQTdYTUhySXk1S25XR0JFZllCUk14dXBtN2E0MjlOMVVnQ1dyRWtiQjhzUXFjS2VoTlZfT1VqTDIyVXUtY2pvWFBhaEpNb1hGM2hnNEs2WGlzRHZ1aHl6bWdNU2RST0Y2X2dzTzlxbC0zLWpxclphZw?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-efa7dfe9c7a8",
+      "original_title": "Oil Steadies as Middle East Tanker Attacks Keep Market on Edge",
+      "published_at": "2026-12-09T20:14:51Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Oil Steadies as Middle East Tanker Attacks Keep Market on Edge",
+          "source": "Bloomberg",
+          "snippet": "Oil Steadies as Middle East Tanker Attacks Keep Market on Edge &nbsp;&nbsp; Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVlRqdU1rbkRvemZ3OU5BQjE5dS0xQzBFTGlkM0tpNjFwM1J3YU81NEJBbDVrNVRjeXhGYjlIeklEOUhYd1ZtUEJ0QUtsTTNyaFRtZWExZlF2OG5UWlVvSHRqc2FqN1g3MTlBWWtXcm1NZkFjcmNaVTd3YmRZd3hHMmFoUEdtLUpyN1pwVnQ0S2l3WXNmbUlWZHhhVF8?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVlRqdU1rbkRvemZ3OU5BQjE5dS0xQzBFTGlkM0tpNjFwM1J3YU81NEJBbDVrNVRjeXhGYjlIeklEOUhYd1ZtUEJ0QUtsTTNyaFRtZWExZlF2OG5UWlVvSHRqc2FqN1g3MTlBWWtXcm1NZkFjcmNaVTd3YmRZd3hHMmFoUEdtLUpyN1pwVnQ0S2l3WXNmbUlWZHhhVF8?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-d9d2f960eedf",
+      "original_title": "월시 연준 의장 \"점도표, 새해에 다른 방식 정할 것\"… 본인은 금리 전망 점 제출 안 해 [공부의여신 네트워크] 케빈 월시 연방준비제도(연준) 의장이 9일(현지시간) 기준금리를 0.25%포인트 인상한 연방공개시장위원회(FOMC) 결정 직후 열린 기자회견에서 연준의 금리 전망 점도표(dot plot)를 새해에 손보겠다는 뜻을 밝혔다. 월시 의장은 \"다른 방식을 정할 때까지 점도표를 계속 유지",
+      "published_at": "2026-12-09T19:37:12Z",
+      "discovery_source": "telegram",
+      "evidence": [
+        {
+          "headline": "월시 연준 의장 \"점도표, 새해에 다른 방식 정할 것\"… 본인은 금리 전망 점 제출 안 해 [공부의여신 네트워크] 케빈 월시 연방준비제도(연준) 의장이 9일(현지시간) 기준금리를 0.25%포인트 인상한 연방공개시장위원회(FOMC) 결정 직후 열린 기자회견에서 연준의 금리 전망 점도표(dot plot)를 새해에 손보겠다는 뜻을 밝혔다. 월시 의장은 \"다른 방식을 정할 때까지 점도표를 계속 유지",
+          "source": "Telegram @goddessTTF",
+          "snippet": "월시 연준 의장 \"점도표, 새해에 다른 방식 정할 것\"… 본인은 금리 전망 점 제출 안 해 [공부의여신 네트워크] 케빈 월시 연방준비제도(연준) 의장이 9일(현지시간) 기준금리를 0.25%포인트 인상한 연방공개시장위원회(FOMC) 결정 직후 열린 기자회견에서 연준의 금리 전망 점도표(dot plot)를 새해에 손보겠다는 뜻을 밝혔다. 월시 의장은 \"다른 방식을 정할 때까지 점도표를 계속 유지할 것이며, 이는 새해에 이뤄질 것으로 예상한다\"고 말했다. 월시 의장은 또 이번 점도표에 본인의 금리 전망 점을 제출하지 않았다고 밝혔다. 월시 의장은 이번 금리 인상이 연준의 두 가지 책무(물가 안정과 최대 고용)를 뒷받침하기 위한 결정이었다고 설명했다. 경기 상황에 대해서는 \"4분기 국내총생산(GDP) 성장이 상당히 강한 것으로 보인다\"며 \"기업 설비투자가 놀라운 속도로 확대되고 있고 기술 부문이 여전히 가장 큰 동력\"이라고 진단했다. 월시 의장은 인공지능(AI) 문제도 언급했다. 그는 \"초지능(superintelligence)은 큰 가능성을 지니고 있지만 악의적 행위자를 우려하는 것도 옳다\"며 \"연준은 초지능 위험을 경계하고 있으며 정부 내 협력 기관들과 함께 이에 대비하고 있다\"고 말했다. 이어 연준이 AI와 관련한 대비 태세와 회복력 확보에 적극적으로 나서고 있다고 덧붙였다.",
+          "url": "https://t.me/goddessTTF/87992"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Telegram @goddessTTF",
+          "url": "https://t.me/goddessTTF/87992"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-4013f27b7723",
+      "original_title": "Cryptography Warning Turned One Computer Scientist Into Online Target",
+      "published_at": "2026-12-09T19:32:26Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Cryptography Warning Turned One Computer Scientist Into Online Target",
+          "source": "Bloomberg",
+          "snippet": "Cryptography Warning Turned One Computer Scientist Into Online Target &nbsp;&nbsp; Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMF82ZXduNEFKOTJrRzg2M3hTekg5eHlPeEh1UUVCQXNvSXVsRDNoREZDMk9xb3lURjRqT3REVzNUNHhKakJ0VTh5Vmdra3hBTnhlMlhndExSVjJRb05ZdEtuVkM3cWNsMG81dzJfbjBhaVQ4SnpVQ0JXQXBiWjNaX3B6by1PZ2ZYLWx6dDk5SVZCYUNsVWk1ckxoV3RoSGtNNEk4aThPRnJETDZXdFF1YVgzemVTMTFwNGFxQ09HVzQ?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMF82ZXduNEFKOTJrRzg2M3hTekg5eHlPeEh1UUVCQXNvSXVsRDNoREZDMk9xb3lURjRqT3REVzNUNHhKakJ0VTh5Vmdra3hBTnhlMlhndExSVjJRb05ZdEtuVkM3cWNsMG81dzJfbjBhaVQ4SnpVQ0JXQXBiWjNaX3B6by1PZ2ZYLWx6dDk5SVZCYUNsVWk1ckxoV3RoSGtNNEk4aThPRnJETDZXdFF1YVgzemVTMTFwNGFxQ09HVzQ?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-6198fa51e846",
+      "original_title": "Fed policymakers see two more rate hikes in 2027, forecasts show",
+      "published_at": "2026-12-09T19:05:05Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Fed policymakers see two more rate hikes in 2027, forecasts show",
+          "source": "Reuters",
+          "snippet": "Fed policymakers see two more rate hikes in 2027, forecasts show &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRjlTN2lGRGw5TG9RVFJhX1VVbmN1NElUemx5U3NDUU05dFFvN1R4UlB0bmo3VWVoQkR5cExqQ3dud1JaM2t3d0dGXy1hVmxuSWVILVRXV2tYWFQtUzVTR21iemtRQU1fLWRQamt0dUw0RlpJaVk3bFZiV0l5aWhkY1BSejJyaVkzNjIzV20tbHJDYmx4Q3pmV29XZnJod1dIUHozWlBLbXY?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRjlTN2lGRGw5TG9RVFJhX1VVbmN1NElUemx5U3NDUU05dFFvN1R4UlB0bmo3VWVoQkR5cExqQ3dud1JaM2t3d0dGXy1hVmxuSWVILVRXV2tYWFQtUzVTR21iemtRQU1fLWRQamt0dUw0RlpJaVk3bFZiV0l5aWhkY1BSejJyaVkzNjIzV20tbHJDYmx4Q3pmV29XZnJod1dIUHozWlBLbXY?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-f72f6dc76762",
+      "original_title": "연준, 기준금리 0.25%p 인상…4.00~4.25%로 만장일치 결정 [공부의여신 네트워크] 미국 연방준비제도(연준)가 9일 연방공개시장위원회(FOMC) 회의를 마치고 기준금리를 0.25%포인트 인상했다. 이에 따라 미국 기준금리 목표 범위는 연 4.00~4.25%가 됐다. 이번 결정은 위원 12명 전원 찬성, 만장일치로 이뤄졌다. 연준은 성명에서 \"연준의 이중 책무를 뒷받침하기 위해 기준금",
+      "published_at": "2026-12-09T19:02:02Z",
+      "discovery_source": "telegram",
+      "evidence": [
+        {
+          "headline": "연준, 기준금리 0.25%p 인상…4.00~4.25%로 만장일치 결정 [공부의여신 네트워크] 미국 연방준비제도(연준)가 9일 연방공개시장위원회(FOMC) 회의를 마치고 기준금리를 0.25%포인트 인상했다. 이에 따라 미국 기준금리 목표 범위는 연 4.00~4.25%가 됐다. 이번 결정은 위원 12명 전원 찬성, 만장일치로 이뤄졌다. 연준은 성명에서 \"연준의 이중 책무를 뒷받침하기 위해 기준금",
+          "source": "Telegram @goddessTTF",
+          "snippet": "연준, 기준금리 0.25%p 인상…4.00~4.25%로 만장일치 결정 [공부의여신 네트워크] 미국 연방준비제도(연준)가 9일 연방공개시장위원회(FOMC) 회의를 마치고 기준금리를 0.25%포인트 인상했다. 이에 따라 미국 기준금리 목표 범위는 연 4.00~4.25%가 됐다. 이번 결정은 위원 12명 전원 찬성, 만장일치로 이뤄졌다. 연준은 성명에서 \"연준의 이중 책무를 뒷받침하기 위해 기준금리 목표 범위를 0.25%포인트 올리기로 결정했다\"며 \"은행 시스템 내 충분한 지급준비금을 유지하는 정책은 계속 이어간다\"고 밝혔다. 연준은 미국 경제에 대해 \"경제 활동이 강한 속도로 확장되고 있다\"고 평가했다. 이어 \"지정학적 상황 등으로 불확실성이 여전히 높지만 국내 소비는 견조하다\"며 \"생산성 증가세가 강하고 설비 투자도 활발하다\"고 진단했다. 고용에 대해서는 \"일자리 증가가 노동력 증가와 보조를 맞추고 있으며 실업률은 거의 변하지 않았다\"고 설명했다. 금리 인상의 배경으로는 물가를 꼽았다. 연준은 \"인플레이션이 여전히 높은 수준\"이라며 \"오늘의 정책 결정은 인플레이션이 2% 목표로 적시에 돌아가는 데 도움이 될 것\"이라고 밝혔다. 그러면서 \"위원회는 물가 안정을 반드시 달성할 것\"이라고 강조했다. https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "url": "https://t.me/goddessTTF/87991"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Telegram @goddessTTF",
+          "url": "https://t.me/goddessTTF/87991"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-e15a7775c941",
+      "original_title": "연준 기준금리 0.25%p 인상, 4.00~4.25%로 결정 ( 연준 공식 발표 )",
+      "published_at": "2026-12-09T19:00:33Z",
+      "discovery_source": "telegram",
+      "evidence": [
+        {
+          "headline": "연준 기준금리 0.25%p 인상, 4.00~4.25%로 결정 ( 연준 공식 발표 )",
+          "source": "Telegram @goddessTTF",
+          "snippet": "연준 기준금리 0.25%p 인상, 4.00~4.25%로 결정 ( 연준 공식 발표 )",
+          "url": "https://t.me/goddessTTF/87990"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Telegram @goddessTTF",
+          "url": "https://t.me/goddessTTF/87990"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-3617bd6cac54",
+      "original_title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "published_at": "2026-12-09T19:00:00Z",
+      "discovery_source": "federal_reserve",
+      "evidence": [
+        {
+          "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+          "source": "Federal Reserve",
+          "snippet": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-6f8176c2c5cd",
+      "original_title": "Texas lost half of its $10 million Bitcoin investment",
+      "published_at": "2026-12-09T18:19:00Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Texas lost half of its $10 million Bitcoin investment",
+          "source": "Spectrum News",
+          "snippet": "Texas lost half of its $10 million Bitcoin investment &nbsp;&nbsp; Spectrum News",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNclZtcHJ1c0RuOUw4QWkyUDAtc3hNaXZlaDN4eUgwbWxDX0szdVBITTNVOE5fQ0lZbnJpTDBpOHNYcDFXVUZLbWtEZk9QbXIxTklSeUhsZFZuR1Nwa2czQVhEZjVKcmdEeFFwam9yQjY2ZkpwVmFoUE0yQlRheWl6MjVqc2dRUkhFN3UxdGo2ZVk3NE5wYWZMbWtMVlF5YWozUGxZSDlaX2k4WDRnRm1ZUGV5RUZraTE3SzQ0aHNiVQ?oc=5"
+        },
+        {
+          "headline": "Texas lost half of its $10 million Bitcoin investment - crossville-chronicle.com",
+          "source": "crossville-chronicle.com",
+          "snippet": "Texas lost half of its $10 million Bitcoin investment &nbsp;&nbsp; crossville-chronicle.com",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcWNLT2VCLVRlS2ZSbEt5MjE0cHFJSDNvSl9MM1hKSFNaeXBwdjI0SWNkT2ZvMVNOdGhJcTRTVmM0aV90QmJaU05mTWpEOVdEZ0xLbXNRd3hhMlhacWtNTDJmTDQteXBacGNHNjdMUnI3UktuLVZ1d1NhdDRoQlVkR25vNlpMb2NsZFFOR05MSC1fdEpHNGdNSS1ZZkVYNzZqZEtzSENKSVBTQWhLRkl3RFhKbkRTXzdhQ1dMYjh6UGpwenB5VTUwdDNxM25KcTB4aW50T0ZqRXFZVVZ1ek95SWFXQXFJYm8?oc=5"
+        },
+        {
+          "headline": "Texas lost half of its $10 million Bitcoin investment",
+          "source": "AP News",
+          "snippet": "Texas lost half of its $10 million Bitcoin investment &nbsp;&nbsp; AP News",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQlhvWDVoQUlfSGIxcEg5UjNXYWFHNnowNnpoQUtnY0RyY2EzVjc3eHphaE8td0dQMVZ3bkhEMl9jd3V5T0JrdVpjMndaV3Q3WHdPRkVYN0cwcUxpbVFDM3N1dTVUYXNmUnpyUkFHSHF4blpGTDB3enBMd2FLdnVFUVhuMEJTQ2dKZzhGRXA2MFJxdkF3YWVhbQ?oc=5"
+        },
+        {
+          "headline": "Texas lost half of its $10 million Bitcoin investment",
+          "source": "Click2Houston",
+          "snippet": "Texas lost half of its $10 million Bitcoin investment &nbsp;&nbsp; Click2Houston",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcEJ4N2ZWQmxXUWVVclhOWlc3RnFBelZyUktsaHJXWEpSWkFiaFB5SHN2MnhsZzR2eUp0QnhWVWlPb09oSmNEU2RZQmRwVVZKSVJqQXVWMHN1cmJsSGxXMFNyNmUzSmc3aG1DMDk1VzFFT1FsVG5fOElWdWxpQmx1Rzh6QzNNanhYdFdiaXJFc3V5OHQ2bHQtbmtQVTRjdExlemRKdjMyc1A?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Spectrum News",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNclZtcHJ1c0RuOUw4QWkyUDAtc3hNaXZlaDN4eUgwbWxDX0szdVBITTNVOE5fQ0lZbnJpTDBpOHNYcDFXVUZLbWtEZk9QbXIxTklSeUhsZFZuR1Nwa2czQVhEZjVKcmdEeFFwam9yQjY2ZkpwVmFoUE0yQlRheWl6MjVqc2dRUkhFN3UxdGo2ZVk3NE5wYWZMbWtMVlF5YWozUGxZSDlaX2k4WDRnRm1ZUGV5RUZraTE3SzQ0aHNiVQ?oc=5"
+        },
+        {
+          "name": "crossville-chronicle.com",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcWNLT2VCLVRlS2ZSbEt5MjE0cHFJSDNvSl9MM1hKSFNaeXBwdjI0SWNkT2ZvMVNOdGhJcTRTVmM0aV90QmJaU05mTWpEOVdEZ0xLbXNRd3hhMlhacWtNTDJmTDQteXBacGNHNjdMUnI3UktuLVZ1d1NhdDRoQlVkR25vNlpMb2NsZFFOR05MSC1fdEpHNGdNSS1ZZkVYNzZqZEtzSENKSVBTQWhLRkl3RFhKbkRTXzdhQ1dMYjh6UGpwenB5VTUwdDNxM25KcTB4aW50T0ZqRXFZVVZ1ek95SWFXQXFJYm8?oc=5"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQlhvWDVoQUlfSGIxcEg5UjNXYWFHNnowNnpoQUtnY0RyY2EzVjc3eHphaE8td0dQMVZ3bkhEMl9jd3V5T0JrdVpjMndaV3Q3WHdPRkVYN0cwcUxpbVFDM3N1dTVUYXNmUnpyUkFHSHF4blpGTDB3enBMd2FLdnVFUVhuMEJTQ2dKZzhGRXA2MFJxdkF3YWVhbQ?oc=5"
+        },
+        {
+          "name": "Click2Houston",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcEJ4N2ZWQmxXUWVVclhOWlc3RnFBelZyUktsaHJXWEpSWkFiaFB5SHN2MnhsZzR2eUp0QnhWVWlPb09oSmNEU2RZQmRwVVZKSVJqQXVWMHN1cmJsSGxXMFNyNmUzSmc3aG1DMDk1VzFFT1FsVG5fOElWdWxpQmx1Rzh6QzNNanhYdFdiaXJFc3V5OHQ2bHQtbmtQVTRjdExlemRKdjMyc1A?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-55776c7d70a9",
+      "original_title": "Hyperliquid Outperforms Bitcoin by 28% in a Month: Can HYPE Reach $70?",
+      "published_at": "2026-12-09T17:35:25Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Hyperliquid Outperforms Bitcoin by 28% in a Month: Can HYPE Reach $70?",
+          "source": "CryptoRank",
+          "snippet": "Hyperliquid Outperforms Bitcoin by 28% in a Month: Can HYPE Reach $70? &nbsp;&nbsp; CryptoRank",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWDZQVkg4YWFIbHkzZWxvX1QwVWtDYUt6U3RvcmgyWjZnUGppdnZKYjNWTTJIeEJOS3FVajBkbi1BZVJtTTU0SHB0QVg1bDQwMEUxZzY2Sm04Ym52Ym5KN1pkY1lfUW5CTDdYT0JpaEE5Yk4yWVJFV3F0YVJIbG9QUnNtSnlaWVRhaFhaZU83eTRTMTVLV0VfMl9laDZDZ1lMYkpGNnZLSQ?oc=5"
+        },
+        {
+          "headline": "Hyperliquid Outperforms Bitcoin by 28% in a Month: Can HYPE Reach $70?",
+          "source": "Coinpaper",
+          "snippet": "Hyperliquid Outperforms Bitcoin by 28% in a Month: Can HYPE Reach $70? &nbsp;&nbsp; Coinpaper",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU3BvWGdXa0pYVnMtZTc4SXpPcWdqMEgyczE5RVdmcmk3dm5fN3VaUjRMaUc2dUMzWmxuTFV1bWRSQXFjaVplX1RlejZnczhwMlpiZFhzc3lFWFhKbHFVeFNabmtkNW5SVGVQNFltWi15Qi1FZXJKdWZhLXNNdlNLd0tPNU9zT05DMWI3blZIMmN4cFh2TS1ETUNR?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "CryptoRank",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWDZQVkg4YWFIbHkzZWxvX1QwVWtDYUt6U3RvcmgyWjZnUGppdnZKYjNWTTJIeEJOS3FVajBkbi1BZVJtTTU0SHB0QVg1bDQwMEUxZzY2Sm04Ym52Ym5KN1pkY1lfUW5CTDdYT0JpaEE5Yk4yWVJFV3F0YVJIbG9QUnNtSnlaWVRhaFhaZU83eTRTMTVLV0VfMl9laDZDZ1lMYkpGNnZLSQ?oc=5"
+        },
+        {
+          "name": "Coinpaper",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU3BvWGdXa0pYVnMtZTc4SXpPcWdqMEgyczE5RVdmcmk3dm5fN3VaUjRMaUc2dUMzWmxuTFV1bWRSQXFjaVplX1RlejZnczhwMlpiZFhzc3lFWFhKbHFVeFNabmtkNW5SVGVQNFltWi15Qi1FZXJKdWZhLXNNdlNLd0tPNU9zT05DMWI3blZIMmN4cFh2TS1ETUNR?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-c0ef58ea39e0",
+      "original_title": "Dollar holds near 21-month peak as markets brace for Fed hike",
+      "published_at": "2026-12-09T17:06:22Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Dollar holds near 21-month peak as markets brace for Fed hike",
+          "source": "Reuters",
+          "snippet": "Dollar holds near 21-month peak as markets brace for Fed hike &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONjdNV25jVGVlRlBVeWwxVnNwN2dsdGU0WENZRHBYTmpPMl9ueUtKUC1Ob0xKaTNDemlzYW9RRnJ6cEI0YlFJMUp4TGZWS3ZBTHoxMVktaEVmcDhKWXE4TzFrY3lZZExqenJac09mYmtsUjcxeDhWeF96Umtaekppdl9adnl3S0dXT1M4eHJzNHJiay1iT3E5VjJhUk1obV9Ja2NVajZGNDc?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONjdNV25jVGVlRlBVeWwxVnNwN2dsdGU0WENZRHBYTmpPMl9ueUtKUC1Ob0xKaTNDemlzYW9RRnJ6cEI0YlFJMUp4TGZWS3ZBTHoxMVktaEVmcDhKWXE4TzFrY3lZZExqenJac09mYmtsUjcxeDhWeF96Umtaekppdl9adnl3S0dXT1M4eHJzNHJiay1iT3E5VjJhUk1obV9Ja2NVajZGNDc?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-5b7e4040723f",
+      "original_title": "The Real Cost of Trump’s War in Iran: Waning Influence in the Gulf",
+      "published_at": "2026-12-09T16:45:01Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "The Real Cost of Trump’s War in Iran: Waning Influence in the Gulf",
+          "source": "Bloomberg",
+          "snippet": "The Real Cost of Trump’s War in Iran: Waning Influence in the Gulf &nbsp;&nbsp; Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaF9wR1h0WHc1dFlZNnZmdWpCZVY2X1JfZVV0VjBVQmwwS1psVEpLYm5QamNOLW04U2xWUnNqLUcwLThTMEFsQjFUNHdELUV1VlRDdVJZM3YwdFRWY1N0T3ZMX045Z3NfdDNYV0RBeWZBX3Y3NkVLcDBLQmV3TzdNb05kU1dOS04wLXQzNHpnVmNHVDI2TFdHeFZkcGJvakswZXdvalFOcnA5QWtjalJJQ2NFaUE1RmFKM2NoUVpkRTgzVkJIQkE?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaF9wR1h0WHc1dFlZNnZmdWpCZVY2X1JfZVV0VjBVQmwwS1psVEpLYm5QamNOLW04U2xWUnNqLUcwLThTMEFsQjFUNHdELUV1VlRDdVJZM3YwdFRWY1N0T3ZMX045Z3NfdDNYV0RBeWZBX3Y3NkVLcDBLQmV3TzdNb05kU1dOS04wLXQzNHpnVmNHVDI2TFdHeFZkcGJvakswZXdvalFOcnA5QWtjalJJQ2NFaUE1RmFKM2NoUVpkRTgzVkJIQkE?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-39b79d61cad5",
+      "original_title": "Bitcoin vs Gold Forecast: BTC reclaims $50,000 as XAU looks towards $3,800 before Fed decision",
+      "published_at": "2026-12-09T16:44:20Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Bitcoin vs Gold Forecast: BTC reclaims $50,000 as XAU looks towards $3,800 before Fed decision",
+          "source": "www.tmgm.com",
+          "snippet": "Bitcoin vs Gold Forecast: BTC reclaims $50,000 as XAU looks towards $3,800 before Fed decision &nbsp;&nbsp; www.tmgm.com",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSXRWLTc5anB4WmpkX0V5aUxUckVIMlpYQUhTWEhKRlBLT1lsVGZ0enRidmdDSmpqcy1BUkF2LVhacW5XQnNDaDVnZFlqZXZJS1RDa2lyblZ4aU9GdER4c25sTFc2M0xKN3dQa0ZwaUxBYTljNnJVV2dSMERkNm0wbGVZT045cTZVbVN3R0RTYTB4N0NqcUplbUVFTVNTV3BnZEZQcHdqeGhzMVB2aGZ4d0JIenY4YlBtcUN0ZGRieHRIN0JMc3BTcTA2d2hPNW1JV1FneVl4N2RSd05BUUF6N1FESQ?oc=5"
+        },
+        {
+          "headline": "Bitcoin vs Gold Forecast: BTC regains $50,000, XAU eyes $3,800 ahead of Fed decision",
+          "source": "FXStreet",
+          "snippet": "Bitcoin vs Gold Forecast: BTC regains $50,000, XAU eyes $3,800 ahead of Fed decision &nbsp;&nbsp; FXStreet",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbGNjZVN0dnRhMXp1Y2llOEk5RUQ5WUhRbWVOdHFJRXYyWVdPUVM1VklmdkxaaE9yY0M2QXE3OTJ0bGc4Y1RGa2FHTlJfckRXS3JJUVlIX3FfWjlxWXk1X3EydVpwbmtFQWU1X05nRHpvUmg0NGh0ZDdyRHlHUEllYVlTZ2FaRWlxUFZQMTl5RDFSMnJGQWEzRUhSVWp1R0J2X2tpeDBRam0wNmQ2RVhqWFBTUXdNYVRGLXllOUNrSlBiSnhDdUp1VnZlWmQweV9zbE5GbFg3MA?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "www.tmgm.com",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSXRWLTc5anB4WmpkX0V5aUxUckVIMlpYQUhTWEhKRlBLT1lsVGZ0enRidmdDSmpqcy1BUkF2LVhacW5XQnNDaDVnZFlqZXZJS1RDa2lyblZ4aU9GdER4c25sTFc2M0xKN3dQa0ZwaUxBYTljNnJVV2dSMERkNm0wbGVZT045cTZVbVN3R0RTYTB4N0NqcUplbUVFTVNTV3BnZEZQcHdqeGhzMVB2aGZ4d0JIenY4YlBtcUN0ZGRieHRIN0JMc3BTcTA2d2hPNW1JV1FneVl4N2RSd05BUUF6N1FESQ?oc=5"
+        },
+        {
+          "name": "FXStreet",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbGNjZVN0dnRhMXp1Y2llOEk5RUQ5WUhRbWVOdHFJRXYyWVdPUVM1VklmdkxaaE9yY0M2QXE3OTJ0bGc4Y1RGa2FHTlJfckRXS3JJUVlIX3FfWjlxWXk1X3EydVpwbmtFQWU1X05nRHpvUmg0NGh0ZDdyRHlHUEllYVlTZ2FaRWlxUFZQMTl5RDFSMnJGQWEzRUhSVWp1R0J2X2tpeDBRam0wNmQ2RVhqWFBTUXdNYVRGLXllOUNrSlBiSnhDdUp1VnZlWmQweV9zbE5GbFg3MA?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-2ff249bb1a9f",
+      "original_title": "Oil Tanker Shuttling Shifts Toward Oman as Fujairah Risks Mount",
+      "published_at": "2026-12-09T16:43:14Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Oil Tanker Shuttling Shifts Toward Oman as Fujairah Risks Mount",
+          "source": "Bloomberg",
+          "snippet": "Oil Tanker Shuttling Shifts Toward Oman as Fujairah Risks Mount &nbsp;&nbsp; Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWTZlZ1d0MHdldlRpaXZIY0F2WndSZ2lYUl90VV9pYV9IM1JvbE5OSGpmRUdoVGdvaFkwWldKcExicElpaDRKalc4SlQ4Y1BRQWQ1S1FNVFIwcXJ6ZTc0TVRRTTNQcUYtTWhJdmM3SmpyWWU2blJBOWYtQmp5bHNJc2otbUthWkYwSk92NHU0OXBiT21xRGJCUHFWc00tanRuMngwMHpYVTktMjJQejlBb0phQTI?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWTZlZ1d0MHdldlRpaXZIY0F2WndSZ2lYUl90VV9pYV9IM1JvbE5OSGpmRUdoVGdvaFkwWldKcExicElpaDRKalc4SlQ4Y1BRQWQ1S1FNVFIwcXJ6ZTc0TVRRTTNQcUYtTWhJdmM3SmpyWWU2blJBOWYtQmp5bHNJc2otbUthWkYwSk92NHU0OXBiT21xRGJCUHFWc00tanRuMngwMHpYVTktMjJQejlBb0phQTI?oc=5"
+        }
+      ]
+    },
     {
       "stable_id": "2026-12-09-855ce124b903",
       "original_title": "Hackers behind summer water utility intrusions used automated, low-sophistication malware, cybersecurity firm says",
@@ -62,6 +1442,56 @@
       ]
     },
     {
+      "stable_id": "2026-12-09-539459eb609a",
+      "original_title": "Yemen’s Iran-backed Houthi rebels strike a second skyscraper in the Saudi capital",
+      "published_at": "2026-12-09T16:06:00Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Yemen’s Iran-backed Houthi rebels strike a second skyscraper in the Saudi capital",
+          "source": "AP News",
+          "snippet": "Yemen’s Iran-backed Houthi rebels strike a second skyscraper in the Saudi capital &nbsp;&nbsp; AP News",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS2ZxQ1dqcWtYTzQ1QUpIaXdCUVVzeDdlMTNLSzZIbTY0cmVDcG9ELXk4TnAycjk2OEF5Z2FmbGtRRWY4SkJxQ2dUYVQyZGVHN1B3SExGQ2lQQzNncWR5NWF5ejBjbThwOGVnU2g4azU2WUJ6d2FwbTZRMzF0VlllZV9yZVl1U2JSLXFvT0JWTm9GVmZEdGcya2liXzVUVERJTE4tVjVTeEZFdw?oc=5"
+        },
+        {
+          "headline": "Iran-backed Houthis strike iconic skyscraper in Saudi capital, injuring 13",
+          "source": "NBC News",
+          "snippet": "Iran-backed Houthis strike iconic skyscraper in Saudi capital, injuring 13 &nbsp;&nbsp; NBC News",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSHlpMF93NXV0Tl9YRW1BVVhoRlJ4OUVJc2lfU0toZEtQbEV5WnhqRnU4VTlzRkJkT2dQLTR6aTB5YjNqa3o5d3FpQ0QxQ2xKQ1g3MWZKQ0hOeEZ2Mkpadjh4RnpRcmRMc0NNYnBVNzR4QjJqRkY5ckJONDN6cEdMRXhPTnZzRVMySVp1M3FHZTlwVEJIeWtaalhNZmI5TG85clhNVXU3U2JUeU1vQ1QxTGtwOXB2Q09UNW4zQnZEdDVhdw?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS2ZxQ1dqcWtYTzQ1QUpIaXdCUVVzeDdlMTNLSzZIbTY0cmVDcG9ELXk4TnAycjk2OEF5Z2FmbGtRRWY4SkJxQ2dUYVQyZGVHN1B3SExGQ2lQQzNncWR5NWF5ejBjbThwOGVnU2g4azU2WUJ6d2FwbTZRMzF0VlllZV9yZVl1U2JSLXFvT0JWTm9GVmZEdGcya2liXzVUVERJTE4tVjVTeEZFdw?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSHlpMF93NXV0Tl9YRW1BVVhoRlJ4OUVJc2lfU0toZEtQbEV5WnhqRnU4VTlzRkJkT2dQLTR6aTB5YjNqa3o5d3FpQ0QxQ2xKQ1g3MWZKQ0hOeEZ2Mkpadjh4RnpRcmRMc0NNYnBVNzR4QjJqRkY5ckJONDN6cEdMRXhPTnZzRVMySVp1M3FHZTlwVEJIeWtaalhNZmI5TG85clhNVXU3U2JUeU1vQ1QxTGtwOXB2Q09UNW4zQnZEdDVhdw?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-c9fc2c3a08b6",
+      "original_title": "Ethereum Foundation targets early 2027 for quantum security upgrade",
+      "published_at": "2026-12-09T16:01:55Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Ethereum Foundation targets early 2027 for quantum security upgrade",
+          "source": "Reuters",
+          "snippet": "Ethereum Foundation targets early 2027 for quantum security upgrade &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMElCN2hWT204ZU5wWWJDMWtKMVA4WTQxMl9vMEM4NnJaQkFmMUV2bV9EbUtiVGJFQWZFaUhFYXMzalg1VUVwa3hvbXM0STlFXzdtZzFISTlBODlMRHYwTVNtTXNqd0tyZGxlelk5YzRzVmpFUGVOUnNPUGl6aVhCLUZlLXRLTXQyM3VUZG44TE1WZnJGdmY0SnBRclUxT3NTb1JEZzg4T0IyV0s3ekdB?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMElCN2hWT204ZU5wWWJDMWtKMVA4WTQxMl9vMEM4NnJaQkFmMUV2bV9EbUtiVGJFQWZFaUhFYXMzalg1VUVwa3hvbXM0STlFXzdtZzFISTlBODlMRHYwTVNtTXNqd0tyZGxlelk5YzRzVmpFUGVOUnNPUGl6aVhCLUZlLXRLTXQyM3VUZG44TE1WZnJGdmY0SnBRclUxT3NTb1JEZzg4T0IyV0s3ekdB?oc=5"
+        }
+      ]
+    },
+    {
       "stable_id": "2026-12-09-87ac1f56d43e",
       "original_title": "FinancialJuice: BoC's Gov. Macklem: We expect December CPI inflation to be a little bit lower because of sinking gas prices.",
       "published_at": "2026-12-09T15:56:47Z",
@@ -98,6 +1528,26 @@
         {
           "name": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9886953/EIA-Crude-Oil-Inventories-Actual-2360M-Forecast-15M-Previous-3288M.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-e10af4098058",
+      "original_title": "How Trump’s War Is Squeezing Iran’s Economy",
+      "published_at": "2026-12-09T15:30:00Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "How Trump’s War Is Squeezing Iran’s Economy",
+          "source": "Bloomberg",
+          "snippet": "How Trump’s War Is Squeezing Iran’s Economy &nbsp;&nbsp; Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNVpNWFlIZkFvODlUTnpyaEdIbFltS1l2ZlN4NXZhZjRHZjhONjJRVHlNTWwzbUZYUmVsWFFzWXhUbE9SYk5JemtKb2ZObE5neGJyN0tERW1ZeXd0QWE0R1RtYTE0OHZSOTg1M1pUQnhNMWZqZURqUzRhZ0o5akhGaVREQ1hpdmpfR0I5VjV2R0l4cmhoSHh1YzVqZzZ0T2lBUXRaVmdHa29Mb1VmSFJBQzlDZmdvRFhjclFuRGdHZm8?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNVpNWFlIZkFvODlUTnpyaEdIbFltS1l2ZlN4NXZhZjRHZjhONjJRVHlNTWwzbUZYUmVsWFFzWXhUbE9SYk5JemtKb2ZObE5neGJyN0tERW1ZeXd0QWE0R1RtYTE0OHZSOTg1M1pUQnhNMWZqZURqUzRhZ0o5akhGaVREQ1hpdmpfR0I5VjV2R0l4cmhoSHh1YzVqZzZ0T2lBUXRaVmdHa29Mb1VmSFJBQzlDZmdvRFhjclFuRGdHZm8?oc=5"
         }
       ]
     },
@@ -744,7 +2194,7 @@
     {
       "stable_id": "2026-12-09-c15b34553e85",
       "original_title": "With U.S. rate increase priced in, crypto markets brace for Fed’s 2027 outlook",
-      "published_at": "2026-12-09T12:18:10Z",
+      "published_at": "2026-12-09T12:19:25Z",
       "discovery_source": "news",
       "evidence": [
         {
@@ -768,6 +2218,26 @@
         {
           "name": "CoinDesk",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNclVnM1FoRkhETktMakRwMVNSRk96SDl5TU1xOWFETHFJWEFQZ2hWaWlMWlRuVi1hOWNuVF9HZjJGWUJfRXRSLUhqS2o3Z3ZYZURkdGlHNVJSbkJxZm1YdkthaE9PVUpZLWtsU0dfbU9Ia09IX1dyalVpVUxPeFMteEpaQ0FEc1BXeHdhX0R3Z013NDZsSEpuY3NvVTl4a3l5ZWlmRlBSbjBqeWhGcExBRXZBY0FpMW9jS2VDXw?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-09-3bf6c4204c84",
+      "original_title": "Iran’s sanctions-busting oil trader is off death row and back in business in London",
+      "published_at": "2026-12-09T12:04:42Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Iran’s sanctions-busting oil trader is off death row and back in business in London",
+          "source": "Reuters",
+          "snippet": "Iran’s sanctions-busting oil trader is off death row and back in business in London &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdTNrWkN4d2RTYUs2N25UUUxsaTBIbUdBempzeTUzaEdtb0ZXdEc5LXI0bzRzN0ZfSXlHaTVJd2haWE56YXpzRldhall3VVkxRGp6M0NLTUdqN1p1Y0x6TW56RVNKdFQ0NmRWcE53dGIyd0RJaW14aWJ3dDJBbGxiSG91RnZ1RjZzNEdzQmQ4QkNOdGw5MEZtTEYtOW5pc1R6UWdTcERkNlVaOGRQbUdkYUdDVlh2TkU0VVM1OEZiRFM?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdTNrWkN4d2RTYUs2N25UUUxsaTBIbUdBempzeTUzaEdtb0ZXdEc5LXI0bzRzN0ZfSXlHaTVJd2haWE56YXpzRldhall3VVkxRGp6M0NLTUdqN1p1Y0x6TW56RVNKdFQ0NmRWcE53dGIyd0RJaW14aWJ3dDJBbGxiSG91RnZ1RjZzNEdzQmQ4QkNOdGw5MEZtTEYtOW5pc1R6UWdTcERkNlVaOGRQbUdkYUdDVlh2TkU0VVM1OEZiRFM?oc=5"
         }
       ]
     },
@@ -812,1432 +2282,22 @@
       ]
     },
     {
-      "stable_id": "2026-12-09-6356926f0257",
-      "original_title": "Bitcoin BTC (BTC-USD) Live Price, News, Chart and Price History",
-      "published_at": "2026-12-09T11:38:36Z",
+      "stable_id": "2026-12-09-66672ab6ebcd",
+      "original_title": "US Invites Oil Traders to Talks About Boosting Mideast Flows",
+      "published_at": "2026-12-09T11:44:34Z",
       "discovery_source": "news",
       "evidence": [
         {
-          "headline": "Bitcoin BTC (BTC-USD) Live Price, News, Chart and Price History",
-          "source": "Yahoo Finance Australia",
-          "snippet": "Bitcoin BTC (BTC-USD) Live Price, News, Chart and Price History &nbsp;&nbsp; Yahoo Finance Australia",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vY3UycVZqZEJIblcwdHR4dFFWTkl0YTNSZUNDdXl5bk9zdjVockJaMVJUZlEzYmFDLWlTSUJyX0FHdmVnOFFodWhUZE9MMjRXYmlBVlJB?oc=5"
-        },
-        {
-          "headline": "Bitcoin BTC (BTC-USD) Live Price, News, Chart & Price History",
-          "source": "Yahoo! Finance Canada",
-          "snippet": "Bitcoin BTC (BTC-USD) Live Price, News, Chart & Price History &nbsp;&nbsp; Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HSGlGRjBhSUlQdXZtSXRJWmhTcWlLMmt2WEM2WFk0LV9Bd3BzOGNZQzJmQXJycTBZcmpSNWZiWHMzMDdzY3cyQzlKYXNYSk0tUF9MVzdB?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Yahoo Finance Australia",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vY3UycVZqZEJIblcwdHR4dFFWTkl0YTNSZUNDdXl5bk9zdjVockJaMVJUZlEzYmFDLWlTSUJyX0FHdmVnOFFodWhUZE9MMjRXYmlBVlJB?oc=5"
-        },
-        {
-          "name": "Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HSGlGRjBhSUlQdXZtSXRJWmhTcWlLMmt2WEM2WFk0LV9Bd3BzOGNZQzJmQXJycTBZcmpSNWZiWHMzMDdzY3cyQzlKYXNYSk0tUF9MVzdB?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-1738f3fb2689",
-      "original_title": "FinancialJuice: ECB's Nagel: ECB may need another rate hike -Wirtschaftswoche reports",
-      "published_at": "2026-12-09T11:17:18Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: ECB's Nagel: ECB may need another rate hike -Wirtschaftswoche reports",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9886560/ECBs-Nagel-ECB-may-need-another-rate-hike--Wirtschaftswoche-reports.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9886560/ECBs-Nagel-ECB-may-need-another-rate-hike--Wirtschaftswoche-reports.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-7a7881cf0154",
-      "original_title": "Oil Steadies But Middle East Tanker Attacks Keep Market on Edge",
-      "published_at": "2026-12-09T10:47:36Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Oil Steadies But Middle East Tanker Attacks Keep Market on Edge",
-          "source": "Bloomberg.com",
-          "snippet": "Oil Steadies But Middle East Tanker Attacks Keep Market on Edge &nbsp;&nbsp; Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVlRqdU1rbkRvemZ3OU5BQjE5dS0xQzBFTGlkM0tpNjFwM1J3YU81NEJBbDVrNVRjeXhGYjlIeklEOUhYd1ZtUEJ0QUtsTTNyaFRtZWExZlF2OG5UWlVvSHRqc2FqN1g3MTlBWWtXcm1NZkFjcmNaVTd3YmRZd3hHMmFoUEdtLUpyN1pwVnQ0S2l3WXNmbUlWZHhhVF8?oc=5"
-        },
-        {
-          "headline": "Oil Steadies But Middle East Tanker Attacks Keep Market on Edge",
-          "source": "Energy Connects",
-          "snippet": "Oil Steadies But Middle East Tanker Attacks Keep Market on Edge &nbsp;&nbsp; Energy Connects",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMkFwSVoxbGVzUWZQMUVOUDZEeXBNNndVY2tEcmtJbmFENFZ2eFR3OWlwR1MyNXE0UUNEZFI3RHRVdnpGcG5wY0ttSzdYM0x1OFo2b3R1RExCbkRXOExLbWZSaGlRM2RLUjVKOUtRYkJBTjA1OHlQd2JTLWNLTFRpTVkxeFF6Sjkwcy1SSHVnanZHckw5dVhkci1uTjdxT0tOZXpORE9WLVFILXd5YXlRckdkN0c3RFozTnc?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVlRqdU1rbkRvemZ3OU5BQjE5dS0xQzBFTGlkM0tpNjFwM1J3YU81NEJBbDVrNVRjeXhGYjlIeklEOUhYd1ZtUEJ0QUtsTTNyaFRtZWExZlF2OG5UWlVvSHRqc2FqN1g3MTlBWWtXcm1NZkFjcmNaVTd3YmRZd3hHMmFoUEdtLUpyN1pwVnQ0S2l3WXNmbUlWZHhhVF8?oc=5"
-        },
-        {
-          "name": "Energy Connects",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMkFwSVoxbGVzUWZQMUVOUDZEeXBNNndVY2tEcmtJbmFENFZ2eFR3OWlwR1MyNXE0UUNEZFI3RHRVdnpGcG5wY0ttSzdYM0x1OFo2b3R1RExCbkRXOExLbWZSaGlRM2RLUjVKOUtRYkJBTjA1OHlQd2JTLWNLTFRpTVkxeFF6Sjkwcy1SSHVnanZHckw5dVhkci1uTjdxT0tOZXpORE9WLVFILXd5YXlRckdkN0c3RFozTnc?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-29bcf8fafe52",
-      "original_title": "FinancialJuice: Mexico extends tariffs on cold-rolled steel sheets from China",
-      "published_at": "2026-12-09T10:13:38Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Mexico extends tariffs on cold-rolled steel sheets from China",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9886499/Mexico-extends-tariffs-on-cold-rolled-steel-sheets-from-China.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9886499/Mexico-extends-tariffs-on-cold-rolled-steel-sheets-from-China.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-d8f52916aa2e",
-      "original_title": "FinancialJuice: Trump administration is looking to hire cybersecurity software engineers who can use AI to protect critical federal systems",
-      "published_at": "2026-12-09T10:07:10Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Trump administration is looking to hire cybersecurity software engineers who can use AI to protect critical federal systems",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9886495/Trump-administration-is-looking-to-hire-cybersecurity-software-engineers-who-can-use-AI-to-protect-critical-federal-systems---Axios.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9886495/Trump-administration-is-looking-to-hire-cybersecurity-software-engineers-who-can-use-AI-to-protect-critical-federal-systems---Axios.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-fa0ab1fce7ed",
-      "original_title": "Rising attacks outside Hormuz heap pressure on Gulf oil and gas",
-      "published_at": "2026-12-09T10:00:00Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Rising attacks outside Hormuz heap pressure on Gulf oil and gas",
-          "source": "Jefferson City News Tribune",
-          "snippet": "Rising attacks outside Hormuz heap pressure on Gulf oil and gas &nbsp;&nbsp; Jefferson City News Tribune",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOUNMRlUzdUtqdmQtaWhjOGI2TVF0TlJEWmN5aWt0cy00UDltMHZWNkpUSHEyLXp6Mmp4RktSNTc1dG1zdVBuN1NYZU5TNnVsZHBTaTNEczVKVXdvMGFQUDYxdkhmMDNUNWh6Z0dqQVlYUkJSRVNFeWs4YV9vTEpGOTNzZGRIazlfM1dzSUZOOE5rMEc0RTI4?oc=5"
-        },
-        {
-          "headline": "Rising attacks outside Hormuz heap pressure on Gulf oil and gas",
-          "source": "The Guam Daily Post",
-          "snippet": "Rising attacks outside Hormuz heap pressure on Gulf oil and gas &nbsp;&nbsp; The Guam Daily Post",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYl9HZ3lXYW1ybG5LLWJJYi16dF9MWGhVMEw2YV8weGFONEVOdUFNTmxFUTZDUjRoYnNlQ1RVWXJ6YnJMalZmaTNIUVNtTVBVd1V2cGs4UTZ2VmpfV1J0dDUzczZxOU1pMm45d3V6U0d2YTM0WFZqcENRRElIV25ublQzSGhVR2U4aEFILTRWN0ZGRDdtOThNc3h1cUNSc1o4eUg2MFBlYVVtd2tTT2RiYWVhcktlVG4zU19ubTg2WlgxYU9TcTRXSW5EcExWVTFBaldDT0hSOFdVd05xTUpVbW9saw?oc=5"
-        },
-        {
-          "headline": "Rising Attacks Outside Hormuz Heap Pressure on Gulf Oil and Gas",
-          "source": "Bloomberg.com",
-          "snippet": "Rising Attacks Outside Hormuz Heap Pressure on Gulf Oil and Gas &nbsp;&nbsp; Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3h6R0VBdDJ6c09BQWNmWWhIN0VQTkl3cmhkY1dBcmVhVDZ6MEVrR1VTT0FNNDF2T3B0bXVUV21venZIV3o5cWdCNXVlbzRYZGpPVURmbk9nVDU1ckxnRkFzUjVkNWFMekhGbjE1bG9VVk1NOFB3Y0R1NlU5NHEwa1IxYnJxSHZmSGVxcHBvUlozclo3WXo4dnhhbm5FMVNYMDRHeHhISVppbllzeWtBZHVMdkY?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Jefferson City News Tribune",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOUNMRlUzdUtqdmQtaWhjOGI2TVF0TlJEWmN5aWt0cy00UDltMHZWNkpUSHEyLXp6Mmp4RktSNTc1dG1zdVBuN1NYZU5TNnVsZHBTaTNEczVKVXdvMGFQUDYxdkhmMDNUNWh6Z0dqQVlYUkJSRVNFeWs4YV9vTEpGOTNzZGRIazlfM1dzSUZOOE5rMEc0RTI4?oc=5"
-        },
-        {
-          "name": "The Guam Daily Post",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYl9HZ3lXYW1ybG5LLWJJYi16dF9MWGhVMEw2YV8weGFONEVOdUFNTmxFUTZDUjRoYnNlQ1RVWXJ6YnJMalZmaTNIUVNtTVBVd1V2cGs4UTZ2VmpfV1J0dDUzczZxOU1pMm45d3V6U0d2YTM0WFZqcENRRElIV25ublQzSGhVR2U4aEFILTRWN0ZGRDdtOThNc3h1cUNSc1o4eUg2MFBlYVVtd2tTT2RiYWVhcktlVG4zU19ubTg2WlgxYU9TcTRXSW5EcExWVTFBaldDT0hSOFdVd05xTUpVbW9saw?oc=5"
-        },
-        {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3h6R0VBdDJ6c09BQWNmWWhIN0VQTkl3cmhkY1dBcmVhVDZ6MEVrR1VTT0FNNDF2T3B0bXVUV21venZIV3o5cWdCNXVlbzRYZGpPVURmbk9nVDU1ckxnRkFzUjVkNWFMekhGbjE1bG9VVk1NOFB3Y0R1NlU5NHEwa1IxYnJxSHZmSGVxcHBvUlozclo3WXo4dnhhbm5FMVNYMDRHeHhISVppbllzeWtBZHVMdkY?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-77ecd9d1cc6b",
-      "original_title": "FinancialJuice: Europe Sentiment: FOMC Looms, Renewed Iran Sanctions",
-      "published_at": "2026-12-09T09:32:43Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Europe Sentiment: FOMC Looms, Renewed Iran Sanctions",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9886457/Europe-Sentiment-FOMC-Looms-Renewed-Iran-Sanctions---FJElite.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9886457/Europe-Sentiment-FOMC-Looms-Renewed-Iran-Sanctions---FJElite.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-0812241f0185",
-      "original_title": "Cboe Teams Up With Ondo Finance to Explore Tokenization Push",
-      "published_at": "2026-12-09T08:00:00Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Cboe Teams Up With Ondo Finance to Explore Tokenization Push",
+          "headline": "US Invites Oil Traders to Talks About Boosting Mideast Flows",
           "source": "Bloomberg",
-          "snippet": "Cboe Teams Up With Ondo Finance to Explore Tokenization Push &nbsp;&nbsp; Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcl9JZVB4b2x6OFJMLVVDbFppWENQWkZrRlBaVElSQXJhOGRBakl4cjhKdW14cUNrb3QySmZDalJ2MFNsVmFpdmx4SEFiSTJBNVM2UDcyZFZzeXF2aUJ1eWtPck9hZFhJbDQ3Wnh4VDE3LUhwUE8wYU9nVlMtSUMzMmdBM01teFVrWUFBX243YWVubHUyZlF0TVJOVEZXamZnRU16eXlONDRpcmJkb2JaRTAtb2JwY1d6WWlCcGtpZUZndFFWOVc3SkJXTHp6V2M?oc=5"
+          "snippet": "US Invites Oil Traders to Talks About Boosting Mideast Flows &nbsp;&nbsp; Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWE9wUnNvbFc2Nk80QlRzcHVHMk9Fc1JuTVhRMmM3VVpqYzN6UWhmQ3BQOG9BeWJKVjhPdXBJQkVCWG53b2JXR0Q0dUJKVGd0OFpSSjRpeGZZWUk5Q3pGbk9GbUc2NXdFRmxyamhQUk1rOHlvYUVlampqd3AxQXdtZ19mNGdYVHF4NnVvY2FTMVk4ejdGeFM2Wlp5eVp2Mjdzb3lHN1M1SWN0MU5HZ2tuMDBtQkU?oc=5"
         }
       ],
       "sources": [
         {
           "name": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcl9JZVB4b2x6OFJMLVVDbFppWENQWkZrRlBaVElSQXJhOGRBakl4cjhKdW14cUNrb3QySmZDalJ2MFNsVmFpdmx4SEFiSTJBNVM2UDcyZFZzeXF2aUJ1eWtPck9hZFhJbDQ3Wnh4VDE3LUhwUE8wYU9nVlMtSUMzMmdBM01teFVrWUFBX243YWVubHUyZlF0TVJOVEZXamZnRU16eXlONDRpcmJkb2JaRTAtb2JwY1d6WWlCcGtpZUZndFFWOVc3SkJXTHp6V2M?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-957c543c5e5d",
-      "original_title": "Watch Horizons Middle East & Africa 12/9/2026",
-      "published_at": "2026-12-09T07:34:09Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Watch Horizons Middle East & Africa 12/9/2026",
-          "source": "Bloomberg",
-          "snippet": "Watch Horizons Middle East & Africa 12/9/2026 &nbsp;&nbsp; Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdzU0VDFtLVYyZ2VCMk5qN1NaWVJoQ3hhRG1xU0Jfb3ZuRlY5UXFMN3k1RXJ3UFpfTlNnVUpxZ0swODhuX1NmajdFNzdkS2F4UUFZd1phc195Qy1KenhhYnJockFITmZpcmxNNTNGbWxGUm1TWFpLRjNCUUl6UVpVaXhCNXcwMlRtVExnR2ZYSlVyQ0E3UDZueFVMakpqa1g1c2dRYzZXTTFscGJpZGc?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdzU0VDFtLVYyZ2VCMk5qN1NaWVJoQ3hhRG1xU0Jfb3ZuRlY5UXFMN3k1RXJ3UFpfTlNnVUpxZ0swODhuX1NmajdFNzdkS2F4UUFZd1phc195Qy1KenhhYnJockFITmZpcmxNNTNGbWxGUm1TWFpLRjNCUUl6UVpVaXhCNXcwMlRtVExnR2ZYSlVyQ0E3UDZueFVMakpqa1g1c2dRYzZXTTFscGJpZGc?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-f9dc1f952c59",
-      "original_title": "TRON Deploys java-tron v4.8.3 on Nile Testnet Before Mainnet Release",
-      "published_at": "2026-12-09T06:19:38Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "TRON Deploys java-tron v4.8.3 on Nile Testnet Before Mainnet Release",
-          "source": "TOKENPOST",
-          "snippet": "TRON Deploys java-tron v4.8.3 on Nile Testnet Before Mainnet Release &nbsp;&nbsp; TOKENPOST",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTc211NDA1RjlWVU5Mb3p5R3pkS3QxdU1wYUkyVDNhcHRzLUtmcXJQR1ZmY29iUkZ2eWpXT3hFYW85VFc1UVhiRnVfZ1BPd2M2dHlLR0ptbmstUlU?oc=5"
-        },
-        {
-          "headline": "TRON Deploys Java-Tron V4.8.3 on Nile Testnet, Mainnet Release Expected in Late December",
-          "source": "TradingView",
-          "snippet": "TRON Deploys Java-Tron V4.8.3 on Nile Testnet, Mainnet Release Expected in Late December &nbsp;&nbsp; TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPLV9VNUpSWmZ4eE5mblZoMktSUmJnU2liY1psU3ZOYV8zeTdqUGp4aVFQYTY0VDJ0Z294YWFYRHgtTE5KaU9rYkdtblYzLWN6cWNFLXdUbjd4MXNBajdTUm9vamJXLU9IUU15SUc2eEhQdHBtV0tCUk1vYVJMZHR3R2MtcDV6TGlLV3lkazJLZndKWHZIY25PbktaYWhsMkRkOENjcWdOcVMxVnAwY2hodGpBUzJzR3VPMkhmek5TTFY2cjlrcW1IUHB2dnhKbFZhVjI5SHFNcWV0a2E3RzNraDEyT0s?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "TOKENPOST",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTc211NDA1RjlWVU5Mb3p5R3pkS3QxdU1wYUkyVDNhcHRzLUtmcXJQR1ZmY29iUkZ2eWpXT3hFYW85VFc1UVhiRnVfZ1BPd2M2dHlLR0ptbmstUlU?oc=5"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPLV9VNUpSWmZ4eE5mblZoMktSUmJnU2liY1psU3ZOYV8zeTdqUGp4aVFQYTY0VDJ0Z294YWFYRHgtTE5KaU9rYkdtblYzLWN6cWNFLXdUbjd4MXNBajdTUm9vamJXLU9IUU15SUc2eEhQdHBtV0tCUk1vYVJMZHR3R2MtcDV6TGlLV3lkazJLZndKWHZIY25PbktaYWhsMkRkOENjcWdOcVMxVnAwY2hodGpBUzJzR3VPMkhmek5TTFY2cjlrcW1IUHB2dnhKbFZhVjI5SHFNcWV0a2E3RzNraDEyT0s?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-eba186c76fbd",
-      "original_title": "Trump Demands No Rate Hike as Odds Hit 100% on Decision Day",
-      "published_at": "2026-12-09T06:03:12Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Trump Demands No Rate Hike as Odds Hit 100% on Decision Day",
-          "source": "BeInCrypto",
-          "snippet": "Trump Demands No Rate Hike as Odds Hit 100% on Decision Day &nbsp;&nbsp; BeInCrypto",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55VW4xbnlZbWpwenJjeWF0ZHN5eXVJdjZudnY2WHY3Nzk3R3k3d2ZPTnVrbWMxR0dmLXl1OHFlWHBTNW9JbXdNZlVYVGhiV3EzaE5hR2JOdlQtZ0N5VFRTZw?oc=5"
-        },
-        {
-          "headline": "Trump Demands No Rate Hike as Odds Hit 100% on Decision Day",
-          "source": "CryptoRank",
-          "snippet": "Trump Demands No Rate Hike as Odds Hit 100% on Decision Day &nbsp;&nbsp; CryptoRank",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BNjl3STN2UkQwOUtDUlZBMnk1NVZ5VVhtMlpLeFFURVhQYlBXa0h5R1JrZ2p3dEFwYnR4QjlWQWx5V3NnRGJSTnFycDlMVk1EZ2lPMWh3U2lIVDMxa3EySVk5UE9HNE1aSkVrSnMzc2xXV1k?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "BeInCrypto",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55VW4xbnlZbWpwenJjeWF0ZHN5eXVJdjZudnY2WHY3Nzk3R3k3d2ZPTnVrbWMxR0dmLXl1OHFlWHBTNW9JbXdNZlVYVGhiV3EzaE5hR2JOdlQtZ0N5VFRTZw?oc=5"
-        },
-        {
-          "name": "CryptoRank",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BNjl3STN2UkQwOUtDUlZBMnk1NVZ5VVhtMlpLeFFURVhQYlBXa0h5R1JrZ2p3dEFwYnR4QjlWQWx5V3NnRGJSTnFycDlMVk1EZ2lPMWh3U2lIVDMxa3EySVk5UE9HNE1aSkVrSnMzc2xXV1k?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-355bea91e436",
-      "original_title": "Trump’s Crypto and Truth Social Bets Shed $3.3 Billion in 2026",
-      "published_at": "2026-12-09T03:55:16Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Trump’s Crypto and Truth Social Bets Shed $3.3 Billion in 2026",
-          "source": "CryptoRank",
-          "snippet": "Trump’s Crypto and Truth Social Bets Shed $3.3 Billion in 2026 &nbsp;&nbsp; CryptoRank",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9jemE2SUNpUGhRdXNodUo0MU0yNjFQekw3SjNSd3lwdEdwRXZteE1faGVRZklHdDktTHQyRlFtUVhEZDRDTDFEUllSUGtnZndjMWNkNHJVaVJISnZna1FNM0RkdFRVS0dwblZka3NRYVZUX0tKZjBxWFVB?oc=5"
-        },
-        {
-          "headline": "Trump’s Crypto and Truth Social Bets Shed $3.3 Billion in 2026",
-          "source": "NewsBTC",
-          "snippet": "Trump’s Crypto and Truth Social Bets Shed $3.3 Billion in 2026 &nbsp;&nbsp; NewsBTC",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxQU9YUk1QU3BydGVlNzAwYnk4Sm9QRVhXZ1RyUlUxNVZnSVYtaXpxaFEzUHBWdnJPYl9FdXJvRmcwRTFVR3BWbG4xYmFHRDc1NG1RLUJ1dlNqaUVTWXBNRWFOc2t0VUdkVFd5VHlzbWotWnVlcGFmVktn0gF_QVVfeXFMT1pVM3pDYjVCQWtWUGJyR2VxTVdpdGJadVFvVHktMXRaYWxmdkJKdmJnT3ZfbndTV2VXQVoxbXVWUjVWaDBZbmFKYjBlV00xZkt4UWpvOXk3Q0pOWUEtakZ1NGtDcDNGWUVydFNkaVpuQVVpOXdmaWxEd1FxMF9SUQ?oc=5"
-        },
-        {
-          "headline": "Trump’s Crypto and Truth Social Bets Shed $3.3 Billion in 2026",
-          "source": "TradingView",
-          "snippet": "Trump’s Crypto and Truth Social Bets Shed $3.3 Billion in 2026 &nbsp;&nbsp; TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLU4yckh6aFI4YXpKdlN6XzZPZ0R1MDJCeE1nT1VhZXlIemhsTS1wSlBMN1VQc1RhTTVLcmdlc1pvWkdPSEp6cDY4bVo2M3FBOWt5WC12U3hZMHRHbGluTENjUTRLQzFqcnFlVjJPZVdiOExqT1FRZS1TcTdHVFpaQXZ4VTJhd2JRRTd4QUd3U01Ib3RjRmJqRXhMTUFfOGtObk9VcFRNR1ROd1lfelhBeDRYMUV0cjNlOUJJ?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "CryptoRank",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9jemE2SUNpUGhRdXNodUo0MU0yNjFQekw3SjNSd3lwdEdwRXZteE1faGVRZklHdDktTHQyRlFtUVhEZDRDTDFEUllSUGtnZndjMWNkNHJVaVJISnZna1FNM0RkdFRVS0dwblZka3NRYVZUX0tKZjBxWFVB?oc=5"
-        },
-        {
-          "name": "NewsBTC",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxQU9YUk1QU3BydGVlNzAwYnk4Sm9QRVhXZ1RyUlUxNVZnSVYtaXpxaFEzUHBWdnJPYl9FdXJvRmcwRTFVR3BWbG4xYmFHRDc1NG1RLUJ1dlNqaUVTWXBNRWFOc2t0VUdkVFd5VHlzbWotWnVlcGFmVktn0gF_QVVfeXFMT1pVM3pDYjVCQWtWUGJyR2VxTVdpdGJadVFvVHktMXRaYWxmdkJKdmJnT3ZfbndTV2VXQVoxbXVWUjVWaDBZbmFKYjBlV00xZkt4UWpvOXk3Q0pOWUEtakZ1NGtDcDNGWUVydFNkaVpuQVVpOXdmaWxEd1FxMF9SUQ?oc=5"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLU4yckh6aFI4YXpKdlN6XzZPZ0R1MDJCeE1nT1VhZXlIemhsTS1wSlBMN1VQc1RhTTVLcmdlc1pvWkdPSEp6cDY4bVo2M3FBOWt5WC12U3hZMHRHbGluTENjUTRLQzFqcnFlVjJPZVdiOExqT1FRZS1TcTdHVFpaQXZ4VTJhd2JRRTd4QUd3U01Ib3RjRmJqRXhMTUFfOGtObk9VcFRNR1ROd1lfelhBeDRYMUV0cjNlOUJJ?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-5b756eb4d87d",
-      "original_title": "CNBC에 따르면, 트럼프 대통령과 그의 보좌관인 내털리 하프는 지난 주말 연방준비제도 이사들에게 이메일을 보내 ”금리 인하“를 요구했습니다.",
-      "published_at": "2026-12-09T03:17:32Z",
-      "discovery_source": "telegram",
-      "evidence": [
-        {
-          "headline": "CNBC에 따르면, 트럼프 대통령과 그의 보좌관인 내털리 하프는 지난 주말 연방준비제도 이사들에게 이메일을 보내 ”금리 인하“를 요구했습니다.",
-          "source": "Telegram @goddessTTF",
-          "snippet": "CNBC에 따르면, 트럼프 대통령과 그의 보좌관인 내털리 하프는 지난 주말 연방준비제도 이사들에게 이메일을 보내 ”금리 인하“를 요구했습니다.",
-          "url": "https://t.me/goddessTTF/87978"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Telegram @goddessTTF",
-          "url": "https://t.me/goddessTTF/87978"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-46f1cd6bc0f0",
-      "original_title": "FinancialJuice: RBNZ's Conway: not starting an aggressive rate hike cycle, a measured rise",
-      "published_at": "2026-12-09T02:27:31Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: RBNZ's Conway: not starting an aggressive rate hike cycle, a measured rise",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9885985/RBNZs-Conway-not-starting-an-aggressive-rate-hike-cycle-a-measured-rise.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9885985/RBNZs-Conway-not-starting-an-aggressive-rate-hike-cycle-a-measured-rise.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-37e004090227",
-      "original_title": "FinancialJuice: RBNZ's Silk: several factors must align before considering intervention on NZ$",
-      "published_at": "2026-12-09T02:17:11Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: RBNZ's Silk: several factors must align before considering intervention on NZ$",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9885981/RBNZs-Silk-several-factors-must-align-before-considering-intervention-on-NZ.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9885981/RBNZs-Silk-several-factors-must-align-before-considering-intervention-on-NZ.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-2ac8c0e872bc",
-      "original_title": "FinancialJuice: RBNZ’s Silk: New Zealand dollar backing export industries",
-      "published_at": "2026-12-09T02:13:44Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: RBNZ’s Silk: New Zealand dollar backing export industries",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9885977/RBNZs-Silk-New-Zealand-dollar-backing-export-industries.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9885977/RBNZs-Silk-New-Zealand-dollar-backing-export-industries.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-f4c22c42d210",
-      "original_title": "FinancialJuice: RBNZ’s Silk: monitoring impact of weaker NZ$ on inflation",
-      "published_at": "2026-12-09T02:12:51Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: RBNZ’s Silk: monitoring impact of weaker NZ$ on inflation",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9885976/RBNZs-Silk-monitoring-impact-of-weaker-NZ-on-inflation.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9885976/RBNZs-Silk-monitoring-impact-of-weaker-NZ-on-inflation.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-2bd7483812f7",
-      "original_title": "Dollar near 21-month high ahead of Fed decision, kiwi jumps after RBNZ hike",
-      "published_at": "2026-12-09T01:42:38Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Dollar near 21-month high ahead of Fed decision, kiwi jumps after RBNZ hike",
-          "source": "Reuters",
-          "snippet": "Dollar near 21-month high ahead of Fed decision, kiwi jumps after RBNZ hike &nbsp;&nbsp; Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdDlwSVd3aVRlamIwZjlnU3ZZcktfRFR6UmZoeVdnbjVlSDN0Wndxd2tjYnpvYmUzX3NieUtPeGN1VGNVNnU3bzIxVFl2WU9leGhkYTl0VWNnaDlseS1RYzJNV2swNnVRR1BUVWFXWG4tMWxMNUZ1LWpsLU56Q0xTbVBKcFgxcTMxZG9WZm1LNG1rTkhSbmQ5Wjl1NjkwWF9lNDRJRzJ6NFBPdTlsanNVMmJGZWYyRG8?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdDlwSVd3aVRlamIwZjlnU3ZZcktfRFR6UmZoeVdnbjVlSDN0Wndxd2tjYnpvYmUzX3NieUtPeGN1VGNVNnU3bzIxVFl2WU9leGhkYTl0VWNnaDlseS1RYzJNV2swNnVRR1BUVWFXWG4tMWxMNUZ1LWpsLU56Q0xTbVBKcFgxcTMxZG9WZm1LNG1rTkhSbmQ5Wjl1NjkwWF9lNDRJRzJ6NFBPdTlsanNVMmJGZWYyRG8?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-2c01ebdf077a",
-      "original_title": "FinancialJuice: Japan chief cabinet secretary Kihara: up to BoJ to determine monetary policy details",
-      "published_at": "2026-12-09T01:38:45Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Japan chief cabinet secretary Kihara: up to BoJ to determine monetary policy details",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9885852/Japan-chief-cabinet-secretary-Kihara-up-to-BoJ-to-determine-monetary-policy-details.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9885852/Japan-chief-cabinet-secretary-Kihara-up-to-BoJ-to-determine-monetary-policy-details.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-a76102784549",
-      "original_title": "FinancialJuice: Japan chief cabinet secretary Kihara: will oversee forex market following Japan-US statement",
-      "published_at": "2026-12-09T01:36:43Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Japan chief cabinet secretary Kihara: will oversee forex market following Japan-US statement",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9885851/Japan-chief-cabinet-secretary-Kihara-will-oversee-forex-market-following-Japan-US-statement.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9885851/Japan-chief-cabinet-secretary-Kihara-will-oversee-forex-market-following-Japan-US-statement.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-c9fc2c3a08b6",
-      "original_title": "Ethereum Foundation targets early 2027 for quantum security upgrade",
-      "published_at": "2026-12-09T01:35:35Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Ethereum Foundation targets early 2027 for quantum security upgrade",
-          "source": "Reuters",
-          "snippet": "Ethereum Foundation targets early 2027 for quantum security upgrade &nbsp;&nbsp; Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMElCN2hWT204ZU5wWWJDMWtKMVA4WTQxMl9vMEM4NnJaQkFmMUV2bV9EbUtiVGJFQWZFaUhFYXMzalg1VUVwa3hvbXM0STlFXzdtZzFISTlBODlMRHYwTVNtTXNqd0tyZGxlelk5YzRzVmpFUGVOUnNPUGl6aVhCLUZlLXRLTXQyM3VUZG44TE1WZnJGdmY0SnBRclUxT3NTb1JEZzg4T0IyV0s3ekdB?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMElCN2hWT204ZU5wWWJDMWtKMVA4WTQxMl9vMEM4NnJaQkFmMUV2bV9EbUtiVGJFQWZFaUhFYXMzalg1VUVwa3hvbXM0STlFXzdtZzFISTlBODlMRHYwTVNtTXNqd0tyZGxlelk5YzRzVmpFUGVOUnNPUGl6aVhCLUZlLXRLTXQyM3VUZG44TE1WZnJGdmY0SnBRclUxT3NTb1JEZzg4T0IyV0s3ekdB?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-2663e9ca0e0d",
-      "original_title": "FinancialJuice: Japan chief cabinet secretary Kihara: expect BoJ to implement suitable monetary policy to sustainably, stably achieve 2% inflation target, collaborating closely with government",
-      "published_at": "2026-12-09T01:35:05Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Japan chief cabinet secretary Kihara: expect BoJ to implement suitable monetary policy to sustainably, stably achieve 2% inflation target, collaborating closely with government",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9885850/Japan-chief-cabinet-secretary-Kihara-expect-BoJ-to-implement-suitable-monetary-policy-to-sustainably-stably-achieve-2-inflation-target-collaborating-closely-with-government.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9885850/Japan-chief-cabinet-secretary-Kihara-expect-BoJ-to-implement-suitable-monetary-policy-to-sustainably-stably-achieve-2-inflation-target-collaborating-closely-with-government.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-27d2472dba92",
-      "original_title": "FinancialJuice: Japan chief cabinet secretary Kihara: closely monitoring forex moves with heightened urgency",
-      "published_at": "2026-12-09T01:34:22Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Japan chief cabinet secretary Kihara: closely monitoring forex moves with heightened urgency",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9885848/Japan-chief-cabinet-secretary-Kihara-closely-monitoring-forex-moves-with-heightened-urgency.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9885848/Japan-chief-cabinet-secretary-Kihara-closely-monitoring-forex-moves-with-heightened-urgency.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-ddba4eb3db1a",
-      "original_title": "FinancialJuice: Japan chief cabinet secretary Kihara: will not comment on currency fluctuations",
-      "published_at": "2026-12-09T01:34:09Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Japan chief cabinet secretary Kihara: will not comment on currency fluctuations",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9885847/Japan-chief-cabinet-secretary-Kihara-will-not-comment-on-currency-fluctuations.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9885847/Japan-chief-cabinet-secretary-Kihara-will-not-comment-on-currency-fluctuations.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-b7c7ee45ca65",
-      "original_title": "FinancialJuice: RBNZ minutes: inflation forecast to return within target band by mid-2027",
-      "published_at": "2026-12-09T01:04:13Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: RBNZ minutes: inflation forecast to return within target band by mid-2027",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9885803/RBNZ-minutes-inflation-forecast-to-return-within-target-band-by-mid-2027.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9885803/RBNZ-minutes-inflation-forecast-to-return-within-target-band-by-mid-2027.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-d156c817aa97",
-      "original_title": "FinancialJuice: RBNZ minutes: judged financial stability concerns did not limit this monetary policy decision",
-      "published_at": "2026-12-09T01:03:29Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: RBNZ minutes: judged financial stability concerns did not limit this monetary policy decision",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9885800/RBNZ-minutes-judged-financial-stability-concerns-did-not-limit-this-monetary-policy-decision.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9885800/RBNZ-minutes-judged-financial-stability-concerns-did-not-limit-this-monetary-policy-decision.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-5707e6d69ef7",
-      "original_title": "FinancialJuice: RBNZ minutes: further hikes likely if inflation pressures develop as expected",
-      "published_at": "2026-12-09T01:03:17Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: RBNZ minutes: further hikes likely if inflation pressures develop as expected",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9885799/RBNZ-minutes-further-hikes-likely-if-inflation-pressures-develop-as-expected.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9885799/RBNZ-minutes-further-hikes-likely-if-inflation-pressures-develop-as-expected.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-aa97963ede80",
-      "original_title": "FinancialJuice: RBNZ: labour market weak with high unemployment and modest wage growth limiting inflation pressure",
-      "published_at": "2026-12-09T01:02:11Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: RBNZ: labour market weak with high unemployment and modest wage growth limiting inflation pressure",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9885780/RBNZ-labour-market-weak-with-high-unemployment-and-modest-wage-growth-limiting-inflation-pressure.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9885780/RBNZ-labour-market-weak-with-high-unemployment-and-modest-wage-growth-limiting-inflation-pressure.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-b80c26bfef86",
-      "original_title": "FinancialJuice: RBNZ: inflation expectations at longer horizons stay near 2%, wage growth remains contained",
-      "published_at": "2026-12-09T01:02:06Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: RBNZ: inflation expectations at longer horizons stay near 2%, wage growth remains contained",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9885779/RBNZ-inflation-expectations-at-longer-horizons-stay-near-2-wage-growth-remains-contained.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9885779/RBNZ-inflation-expectations-at-longer-horizons-stay-near-2-wage-growth-remains-contained.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-e009146af453",
-      "original_title": "FinancialJuice: RBNZ: inflation forecast to hit 4.3% in December quarter before easing into target range by mid-2027",
-      "published_at": "2026-12-09T01:01:46Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: RBNZ: inflation forecast to hit 4.3% in December quarter before easing into target range by mid-2027",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9885777/RBNZ-inflation-forecast-to-hit-43-in-December-quarter-before-easing-into-target-range-by-mid-2027.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9885777/RBNZ-inflation-forecast-to-hit-43-in-December-quarter-before-easing-into-target-range-by-mid-2027.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-21d45a4f014c",
-      "original_title": "FinancialJuice: RBNZ: Committee judges 25 basis point OCR hike at this meeting appropriate to guard against higher near-term inflation risk",
-      "published_at": "2026-12-09T01:01:28Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: RBNZ: Committee judges 25 basis point OCR hike at this meeting appropriate to guard against higher near-term inflation risk",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9885774/RBNZ-Committee-judges-25-basis-point-OCR-hike-at-this-meeting-appropriate-to-guard-against-higher-near-term-inflation-risk.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9885774/RBNZ-Committee-judges-25-basis-point-OCR-hike-at-this-meeting-appropriate-to-guard-against-higher-near-term-inflation-risk.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-27856a2ab03c",
-      "original_title": "FinancialJuice: rbnz: future hikes depend on medium-term inflation outlook",
-      "published_at": "2026-12-09T01:01:24Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: rbnz: future hikes depend on medium-term inflation outlook",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9885771/rbnz-future-hikes-depend-on-medium-term-inflation-outlook.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9885771/rbnz-future-hikes-depend-on-medium-term-inflation-outlook.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-871588605b67",
-      "original_title": "FinancialJuice: monetary policy committee today agrees to lift official cash rate by 25 basis points to 3 percent",
-      "published_at": "2026-12-09T01:01:19Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: monetary policy committee today agrees to lift official cash rate by 25 basis points to 3 percent",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9885766/monetary-policy-committee-today-agrees-to-lift-official-cash-rate-by-25-basis-points-to-3-percent.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9885766/monetary-policy-committee-today-agrees-to-lift-official-cash-rate-by-25-basis-points-to-3-percent.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-b3e87e2a2d00",
-      "original_title": "FY27 국방수권법 타협안에는 대통령 재량으로 장교(O-4 이상) 최대 5%, 그 밖의 장병 최대 6%까지 기본급을 올릴 수 있는 조항이 담겼다. 자율전투사령부 신설 권한과 2027년 4월 1일까지 이란 작전 전체 비용을 의회에 보고하라는 조항도 포함됐다.",
-      "published_at": "2026-12-09T00:39:32Z",
-      "discovery_source": "telegram",
-      "evidence": [
-        {
-          "headline": "FY27 국방수권법 타협안에는 대통령 재량으로 장교(O-4 이상) 최대 5%, 그 밖의 장병 최대 6%까지 기본급을 올릴 수 있는 조항이 담겼다. 자율전투사령부 신설 권한과 2027년 4월 1일까지 이란 작전 전체 비용을 의회에 보고하라는 조항도 포함됐다.",
-          "source": "Telegram @goddessTTF",
-          "snippet": "FY27 국방수권법 타협안에는 대통령 재량으로 장교(O-4 이상) 최대 5%, 그 밖의 장병 최대 6%까지 기본급을 올릴 수 있는 조항이 담겼다. 자율전투사령부 신설 권한과 2027년 4월 1일까지 이란 작전 전체 비용을 의회에 보고하라는 조항도 포함됐다.",
-          "url": "https://t.me/goddessTTF/87973"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Telegram @goddessTTF",
-          "url": "https://t.me/goddessTTF/87973"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-713b9babe645",
-      "original_title": "연방준비제도 이사회 위원들에게: 이 수치들은 미합중국이 감당할 수 있는 수준이 아닙니다. 미국보다 훨씬 낮은 금리를 지불하는 모든 국가들에게 성공을 허락하고 보장해 주는 나라가 바로 우리 미국입니다. 이는 터무니없고 매우 불공정한 일입니다! 제가 펜 한 번만 휘두르면 그들은 모두 문을 닫게 될 것입니다. 그들의 흑자도 순식간에 사라질 것입니다. 과거에 그랬던 것처럼, 미국은 전 세계 그 어떤",
-      "published_at": "2026-12-09T00:30:32Z",
-      "discovery_source": "telegram",
-      "evidence": [
-        {
-          "headline": "연방준비제도 이사회 위원들에게: 이 수치들은 미합중국이 감당할 수 있는 수준이 아닙니다. 미국보다 훨씬 낮은 금리를 지불하는 모든 국가들에게 성공을 허락하고 보장해 주는 나라가 바로 우리 미국입니다. 이는 터무니없고 매우 불공정한 일입니다! 제가 펜 한 번만 휘두르면 그들은 모두 문을 닫게 될 것입니다. 그들의 흑자도 순식간에 사라질 것입니다. 과거에 그랬던 것처럼, 미국은 전 세계 그 어떤",
-          "source": "Telegram @goddessTTF",
-          "snippet": "연방준비제도 이사회 위원들에게: 이 수치들은 미합중국이 감당할 수 있는 수준이 아닙니다. 미국보다 훨씬 낮은 금리를 지불하는 모든 국가들에게 성공을 허락하고 보장해 주는 나라가 바로 우리 미국입니다. 이는 터무니없고 매우 불공정한 일입니다! 제가 펜 한 번만 휘두르면 그들은 모두 문을 닫게 될 것입니다. 그들의 흑자도 순식간에 사라질 것입니다. 과거에 그랬던 것처럼, 미국은 전 세계 그 어떤 나라보다 가장 낮은 금리를 지불해야 합니다. 우리가 좋은 경제 지표를 발표하고 부를 창출할 때마다, 금리 인상으로 그 부를 즉시 빼앗기고 있습니다. 정반대가 되어야 합니다. 우리가 잘해낼수록 우리의 신용도는 더 높아지므로 금리는 올라가는 것이 아니라 내려가야 합니다. 그 조치만으로도 우리는 막대한 흑자를 낼 수 있으며, 이를 통해 40조 달러에 달하는 국가 부채를 신속하게 상환할 수 있을 것입니다. 현재의 통화 정책 아래에서는 우리의 성공이 즉시 무효화됩니다. 인플레이션은 없으며, 설령 있다 하더라도 우리의 성장을 억눌러서는 안 됩니다. 4.3%의 GDP 성장률은 많은 이들에게는 좋은 수치일지 모르나, 저에게는 성에 차지 않습니다. 우리는 20%, 심지어 25%의 GDP 성장률을 달성해야 하며, 저금리가 이를 가능하게 해줄 것입니다. 우리는 다시 한번 세계의 금융 기적이 될 것이며, 그것이 바로 우리가 추구해야 할 목표입니다. 금리 1%포인트당 6,600억 달러의 비용이 발생하므로, 금리 2, 3, 또는 4%포인트의 차이는 유동성과 재앙을 가르는 차이입니다 — 그리고 재앙은 결코 선택지가 되어서는 안 됩니다. 이 사안에 관심을 가져주셔서 감사합니다! 도널드 J. 트럼프 대통령",
-          "url": "https://t.me/goddessTTF/87972"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Telegram @goddessTTF",
-          "url": "https://t.me/goddessTTF/87972"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-2437cc0f209a",
-      "original_title": "FinancialJuice: China PBOC set yuan midpoint at 6.6698 per dollar: estimate",
-      "published_at": "2026-12-09T00:22:32Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: China PBOC set yuan midpoint at 6.6698 per dollar: estimate",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9885730/China-PBOC-set-yuan-midpoint-at-66698-per-dollar-estimate.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9885730/China-PBOC-set-yuan-midpoint-at-66698-per-dollar-estimate.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-09-e47d945e12f8",
-      "original_title": "2027회계연도 국방수권법(NDAA) 타협안이 공개됐다. 4,110쪽 분량에 총액은 약 1조 1,410억 달러로, 전쟁부 예산 1조 997억 달러와 에너지부 핵무기 예산 414억 달러가 포함됐다. 12월 11일 셧다운 시한을 사흘 앞두고 나온 이 법안에는 마이크 로저스 하원 군사위원장의 이름이 붙었다.",
-      "published_at": "2026-12-09T00:03:55Z",
-      "discovery_source": "telegram",
-      "evidence": [
-        {
-          "headline": "2027회계연도 국방수권법(NDAA) 타협안이 공개됐다. 4,110쪽 분량에 총액은 약 1조 1,410억 달러로, 전쟁부 예산 1조 997억 달러와 에너지부 핵무기 예산 414억 달러가 포함됐다. 12월 11일 셧다운 시한을 사흘 앞두고 나온 이 법안에는 마이크 로저스 하원 군사위원장의 이름이 붙었다.",
-          "source": "Telegram @goddessTTF",
-          "snippet": "2027회계연도 국방수권법(NDAA) 타협안이 공개됐다. 4,110쪽 분량에 총액은 약 1조 1,410억 달러로, 전쟁부 예산 1조 997억 달러와 에너지부 핵무기 예산 414억 달러가 포함됐다. 12월 11일 셧다운 시한을 사흘 앞두고 나온 이 법안에는 마이크 로저스 하원 군사위원장의 이름이 붙었다.",
-          "url": "https://t.me/goddessTTF/87970"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Telegram @goddessTTF",
-          "url": "https://t.me/goddessTTF/87970"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-08-9e72c615208a",
-      "original_title": "FinancialJuice: Venezuela's interim president Delcy Rodriguez appoints Ricardo Gomez as new electricity minister",
-      "published_at": "2026-12-08T23:48:36Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Venezuela's interim president Delcy Rodriguez appoints Ricardo Gomez as new electricity minister",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9885710/Venezuelas-interim-president-Delcy-Rodriguez-appoints-Ricardo-Gomez-as-new-electricity-minister.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9885710/Venezuelas-interim-president-Delcy-Rodriguez-appoints-Ricardo-Gomez-as-new-electricity-minister.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-08-de1ad00ca046",
-      "original_title": "뉴욕타임스는 앤트로픽의 AI가 양자컴퓨터 없이도 비트코인과 은행, 보안 메신저에 쓰이는 암호를 공격할 방법을 찾아냈다고 보도했다.",
-      "published_at": "2026-12-08T23:43:35Z",
-      "discovery_source": "telegram",
-      "evidence": [
-        {
-          "headline": "뉴욕타임스는 앤트로픽의 AI가 양자컴퓨터 없이도 비트코인과 은행, 보안 메신저에 쓰이는 암호를 공격할 방법을 찾아냈다고 보도했다.",
-          "source": "Telegram @goddessTTF",
-          "snippet": "뉴욕타임스는 앤트로픽의 AI가 양자컴퓨터 없이도 비트코인과 은행, 보안 메신저에 쓰이는 암호를 공격할 방법을 찾아냈다고 보도했다.",
-          "url": "https://t.me/goddessTTF/87967"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Telegram @goddessTTF",
-          "url": "https://t.me/goddessTTF/87967"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-08-3d211c3cf83d",
-      "original_title": "FinancialJuice: Trump's al task force to hold cybersecurity and critical infrastructure roundtable at White House on Wednesday: Politico, citing administration officials",
-      "published_at": "2026-12-08T22:55:43Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Trump's al task force to hold cybersecurity and critical infrastructure roundtable at White House on Wednesday: Politico, citing administration officials",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9885648/Trumps-al-task-force-to-hold-cybersecurity-and-critical-infrastructure-roundtable-at-White-House-on-Wednesday-Politico-citing-administration-officials.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9885648/Trumps-al-task-force-to-hold-cybersecurity-and-critical-infrastructure-roundtable-at-White-House-on-Wednesday-Politico-citing-administration-officials.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-08-1fe8194cb720",
-      "original_title": "FinancialJuice: Reserve Bank of NZ: governor attended and led all monetary policy committee meetings",
-      "published_at": "2026-12-08T22:33:57Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Reserve Bank of NZ: governor attended and led all monetary policy committee meetings",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9885637/Reserve-Bank-of-NZ-governor-attended-and-led-all-monetary-policy-committee-meetings.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9885637/Reserve-Bank-of-NZ-governor-attended-and-led-all-monetary-policy-committee-meetings.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-08-86de4054f4e4",
-      "original_title": "Stocks rise along with tech shares; US dollar up before Fed decision",
-      "published_at": "2026-12-08T22:24:33Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Stocks rise along with tech shares; US dollar up before Fed decision",
-          "source": "Reuters",
-          "snippet": "Stocks rise along with tech shares; US dollar up before Fed decision &nbsp;&nbsp; Reuters",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2hRWHhYbU0zWTZPeGxSVjZjR1hUeER5UGhjV1FzNjAxYkxCTWMydk1HVFhkRnctUzJJbUpMZVFjUEp0N2tEMjFFb1NjVHdtdmFfLVFNbjFsR1ZBWV90X1RuOWJvVld0OTJCWUtMUEpYdHVyNnJuYU9ScUFpeWRVOWkzQQ?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2hRWHhYbU0zWTZPeGxSVjZjR1hUeER5UGhjV1FzNjAxYkxCTWMydk1HVFhkRnctUzJJbUpMZVFjUEp0N2tEMjFFb1NjVHdtdmFfLVFNbjFsR1ZBWV90X1RuOWJvVld0OTJCWUtMUEpYdHVyNnJuYU9ScUFpeWRVOWkzQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-08-956fe991ce86",
-      "original_title": "US Finalizes Rule Allowing Bitcoin and Crypto in 401(k) Retirement Plans",
-      "published_at": "2026-12-08T21:08:04Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "US Finalizes Rule Allowing Bitcoin and Crypto in 401(k) Retirement Plans",
-          "source": "Coinpaper",
-          "snippet": "US Finalizes Rule Allowing Bitcoin and Crypto in 401(k) Retirement Plans &nbsp;&nbsp; Coinpaper",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUXRQT2t0NHl6cHhRM3hlVlg3UUpoTFZ1SkJOSjV6UThpemliWnU5WmQ3QW8zQ2dnUUU2ZzNWY01Ja1FXNUw4LXZBVmdRNWtVTGxhdGJWRDZWbTRXWU5YS1RWMDRIaUVmLXVneGxobkhQdVlDcW1PWTNWeXNNZlc5elF6OXA4NEVjdmhXRWNOSDl4TFZNRWF0aVJZbnFHQVBf?oc=5"
-        },
-        {
-          "headline": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides",
-          "source": "CoinDesk",
-          "snippet": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides &nbsp;&nbsp; CoinDesk",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYW1vOTBleW5nTTVwckgwN2hCQ2NsZHRPNEF0YVY1RDUwRGxEeFVOLUFrQzB3QmxKanJvd09mdVNtOHFMQ2NxbDQ3VWVNSDNaWDFfUEYzTDBKd254Z3dfRXdrdUhBNzNsU2xzdXpBVWtQdkc5SGZRdmhHcnAwelVQdEVlS0VOd0ZRUlJZYTlQb2kta0NiY2FfTHNKYVNrTnFWckJjTXBYMV9YWGlVTFQ1X2ZWN3RjdEF0T0lHUnNJUVpZbW8?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Coinpaper",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUXRQT2t0NHl6cHhRM3hlVlg3UUpoTFZ1SkJOSjV6UThpemliWnU5WmQ3QW8zQ2dnUUU2ZzNWY01Ja1FXNUw4LXZBVmdRNWtVTGxhdGJWRDZWbTRXWU5YS1RWMDRIaUVmLXVneGxobkhQdVlDcW1PWTNWeXNNZlc5elF6OXA4NEVjdmhXRWNOSDl4TFZNRWF0aVJZbnFHQVBf?oc=5"
-        },
-        {
-          "name": "CoinDesk",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYW1vOTBleW5nTTVwckgwN2hCQ2NsZHRPNEF0YVY1RDUwRGxEeFVOLUFrQzB3QmxKanJvd09mdVNtOHFMQ2NxbDQ3VWVNSDNaWDFfUEYzTDBKd254Z3dfRXdrdUhBNzNsU2xzdXpBVWtQdkc5SGZRdmhHcnAwelVQdEVlS0VOd0ZRUlJZYTlQb2kta0NiY2FfTHNKYVNrTnFWckJjTXBYMV9YWGlVTFQ1X2ZWN3RjdEF0T0lHUnNJUVpZbW8?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-08-ad11411a3e86",
-      "original_title": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport",
-      "published_at": "2026-12-08T20:54:29Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport",
-          "source": "Reuters",
-          "snippet": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport &nbsp;&nbsp; Reuters",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-08-38bd176a34a2",
-      "original_title": "Oil prices rise as Middle East supply concerns offset demand fears",
-      "published_at": "2026-12-08T20:43:27Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Oil prices rise as Middle East supply concerns offset demand fears",
-          "source": "Reuters",
-          "snippet": "Oil prices rise as Middle East supply concerns offset demand fears &nbsp;&nbsp; Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-08-c0ef58ea39e0",
-      "original_title": "Dollar holds near 21-month peak as markets brace for Fed hike",
-      "published_at": "2026-12-08T20:33:48Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Dollar holds near 21-month peak as markets brace for Fed hike",
-          "source": "Reuters",
-          "snippet": "Dollar holds near 21-month peak as markets brace for Fed hike &nbsp;&nbsp; Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONjdNV25jVGVlRlBVeWwxVnNwN2dsdGU0WENZRHBYTmpPMl9ueUtKUC1Ob0xKaTNDemlzYW9RRnJ6cEI0YlFJMUp4TGZWS3ZBTHoxMVktaEVmcDhKWXE4TzFrY3lZZExqenJac09mYmtsUjcxeDhWeF96Umtaekppdl9adnl3S0dXT1M4eHJzNHJiay1iT3E5VjJhUk1obV9Ja2NVajZGNDc?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONjdNV25jVGVlRlBVeWwxVnNwN2dsdGU0WENZRHBYTmpPMl9ueUtKUC1Ob0xKaTNDemlzYW9RRnJ6cEI0YlFJMUp4TGZWS3ZBTHoxMVktaEVmcDhKWXE4TzFrY3lZZExqenJac09mYmtsUjcxeDhWeF96Umtaekppdl9adnl3S0dXT1M4eHJzNHJiay1iT3E5VjJhUk1obV9Ja2NVajZGNDc?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-08-e4b21dcaa1c1",
-      "original_title": "Canadian dollar steadies ahead of BoC rate decision, as trade surplus narrows",
-      "published_at": "2026-12-08T20:27:43Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Canadian dollar steadies ahead of BoC rate decision, as trade surplus narrows",
-          "source": "Reuters",
-          "snippet": "Canadian dollar steadies ahead of BoC rate decision, as trade surplus narrows &nbsp;&nbsp; Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSHRPck5wS000b1NZSmFiM3pzZmtiUWJyemhuVTBhTUM1VUVyeHJvTllwUk03RXVTNVUwZGxxSnZJdEVza3A0di16aFhfQVZXRldqN2tXTWxLdElsakcteDhtUW85UkUwei1pV1pHT0RISUpwQ2MxVUpneUZEeDBTVWtONFlwcVJsdFEwNUR0UFdqbHhQME9GRVhRcFpsNlZfMEFPVVVjbnFQTG1Bc2hzQzB4RTNZUTc4?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSHRPck5wS000b1NZSmFiM3pzZmtiUWJyemhuVTBhTUM1VUVyeHJvTllwUk03RXVTNVUwZGxxSnZJdEVza3A0di16aFhfQVZXRldqN2tXTWxLdElsakcteDhtUW85UkUwei1pV1pHT0RISUpwQ2MxVUpneUZEeDBTVWtONFlwcVJsdFEwNUR0UFdqbHhQME9GRVhRcFpsNlZfMEFPVVVjbnFQTG1Bc2hzQzB4RTNZUTc4?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-08-3a2f98653d7f",
-      "original_title": "트럼프 대통령, 플로리다서 23일 체류…임기 중 최장, G20 정상회의 주재 후 팜비치서 연말연시 [공부의여신 네트워크] 트럼프 대통령이 오는 토요일(12일) 백악관을 떠나 플로리다주 팜비치의 마러라고로 향한다고 월스트리트저널(WSJ)이 8일(현지시간) 행정부 관리들을 인용해 보도했다. 트럼프 대통령은 3주 넘게 워싱턴으로 돌아오지 않을 예정이다. 이번 23일 일정은 트럼프 대통령의 1·2기",
-      "published_at": "2026-12-08T20:18:43Z",
-      "discovery_source": "telegram",
-      "evidence": [
-        {
-          "headline": "트럼프 대통령, 플로리다서 23일 체류…임기 중 최장, G20 정상회의 주재 후 팜비치서 연말연시 [공부의여신 네트워크] 트럼프 대통령이 오는 토요일(12일) 백악관을 떠나 플로리다주 팜비치의 마러라고로 향한다고 월스트리트저널(WSJ)이 8일(현지시간) 행정부 관리들을 인용해 보도했다. 트럼프 대통령은 3주 넘게 워싱턴으로 돌아오지 않을 예정이다. 이번 23일 일정은 트럼프 대통령의 1·2기",
-          "source": "Telegram @goddessTTF",
-          "snippet": "트럼프 대통령, 플로리다서 23일 체류…임기 중 최장, G20 정상회의 주재 후 팜비치서 연말연시 [공부의여신 네트워크] 트럼프 대통령이 오는 토요일(12일) 백악관을 떠나 플로리다주 팜비치의 마러라고로 향한다고 월스트리트저널(WSJ)이 8일(현지시간) 행정부 관리들을 인용해 보도했다. 트럼프 대통령은 3주 넘게 워싱턴으로 돌아오지 않을 예정이다. 이번 23일 일정은 트럼프 대통령의 1·2기 임기를 통틀어 플로리다에 가장 오래 머무는 일정이다. 행정부 관리들은 트럼프 대통령이 1월 초에야 워싱턴에 복귀할 것으로 보고 있다. 연방항공청(FAA)도 12월 12일부터 1월 3일까지 팜비치 인근에 VIP 이동이 있다는 경고를 냈다. 트럼프 대통령은 다음 주 초 마이애미 인근 자신의 골프 리조트에서 이틀간 열리는 주요 20개국(G20) 정상회의를 주재한다. 트럼프 대통령은 각국 정상들을 약 70마일(약 113km) 떨어진 팜비치로 데려가 마러라고에서 만찬을 열 계획이다. 이 때문에 고속도로 일부 구간이 통제되고 교통 혼잡이 예상되며, 정상회의 기간 현지 학교들은 문을 닫고 온라인 수업으로 전환한다. 백악관 대변인 베니 레이 하모니는 성명에서 \"대통령은 팜비치에서 연말연시를 보내며 매일 정책 회의와 기업인들과의 논의 등에 참석할 것\"이라고 밝혔다. 트럼프 대통령은 마러라고 연회장 위층에 개인 집무실을 두고 낮에는 업무와 참모 회의를 하며, 저녁에는 파티오에서 지인과 가족을 초대해 만찬을 함께하는 것으로 알려져 있다. 인근 웨스트팜비치 골프장에서 골프를 즐기기도 한다. 지난해 크리스마스에도 트럼프 대통령은 마러라고에서 15박을 보냈다. 당시 젤렌스키 우크라이나 대통령, 네타냐후 이스라엘 총리와 회담했고, 크리스마스이브에는 멜라니아 여사와 함께 미군 장병들에게 전화를 걸었다. 크리스마스 당일에는 나이지리아의 이슬람국가(IS) 목표물에 대한 군사 공격을 발표했으며, 워싱턴 복귀 전에는 베네수엘라의 니콜라스 마두로 체포로 이어진 작전을 개시하고 마러라고에서 기자회견을 열었다. 역대 대통령들도 백악관을 오래 비운 적이 있다. 오바마 전 대통령은 2016년 연말 하와이에서 17일을 보냈고, 조지 W. 부시 전 대통령은 2005년 8월 텍사스 크로퍼드 목장에서 29일을 지냈다. 트럼프 대통령은 팜비치에 머무는 동안 웨스트팜비치 골프장을 미래 대통령들을 위한 '캠프 데이비드' 같은 대통령 휴양지로 바꾸는 계획 등 각종 건설 사업도 챙길 예정이다. 트럼프 대통령은 지난 10월 기자들에게 \"공항에서 2분 거리라 주말을 보내는 휴양지처럼 쓸 수 있다. 일종의 캠프 데이비드 같은 곳\"이라며 \"이건 나를 위한 게 아니라 미래의 모든 대통령을 위한 것\"이라고 말했다.",
-          "url": "https://t.me/goddessTTF/87961"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Telegram @goddessTTF",
-          "url": "https://t.me/goddessTTF/87961"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-08-e777ad1d19a3",
-      "original_title": "니달 하산에게 살해당한 희생자들의 유가족 여러분께 기쁜 마음으로 알려드립니다. 수많은 이유와 많은 이들의 요청에 따라, 저는 본 성명을 통해 그의 폭력적이고 잔혹한 공격을 공식적으로 '테러 행위(Act of Terrorism)'로 선포하며, 향후 공식 사망자 수는 프란체스카 벨레즈의 아기를 포함해 총 14명으로 집계될 것임을 선언합니다. 이 사안에 관심을 가져주셔서 감사합니다. 도널드 J. ",
-      "published_at": "2026-12-08T20:08:51Z",
-      "discovery_source": "telegram",
-      "evidence": [
-        {
-          "headline": "니달 하산에게 살해당한 희생자들의 유가족 여러분께 기쁜 마음으로 알려드립니다. 수많은 이유와 많은 이들의 요청에 따라, 저는 본 성명을 통해 그의 폭력적이고 잔혹한 공격을 공식적으로 '테러 행위(Act of Terrorism)'로 선포하며, 향후 공식 사망자 수는 프란체스카 벨레즈의 아기를 포함해 총 14명으로 집계될 것임을 선언합니다. 이 사안에 관심을 가져주셔서 감사합니다. 도널드 J. ",
-          "source": "Telegram @goddessTTF",
-          "snippet": "니달 하산에게 살해당한 희생자들의 유가족 여러분께 기쁜 마음으로 알려드립니다. 수많은 이유와 많은 이들의 요청에 따라, 저는 본 성명을 통해 그의 폭력적이고 잔혹한 공격을 공식적으로 '테러 행위(Act of Terrorism)'로 선포하며, 향후 공식 사망자 수는 프란체스카 벨레즈의 아기를 포함해 총 14명으로 집계될 것임을 선언합니다. 이 사안에 관심을 가져주셔서 감사합니다. 도널드 J. 트럼프 대통령",
-          "url": "https://t.me/goddessTTF/87960"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Telegram @goddessTTF",
-          "url": "https://t.me/goddessTTF/87960"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-08-17c6fefe965d",
-      "original_title": "Ionic Digital Sells Remaining Bitcoin Holdings for $175 Million",
-      "published_at": "2026-12-08T19:23:00Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Ionic Digital Sells Remaining Bitcoin Holdings for $175 Million",
-          "source": "TradingView",
-          "snippet": "Ionic Digital Sells Remaining Bitcoin Holdings for $175 Million &nbsp;&nbsp; TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOTNlN0xKcTR3MWNJdXhMRHEzU2pFS2M3TmlSbVo2WGtQdGlxMklfMEU3OXk3Y3VmTFlnVTQ4TlVWbG1hOF8xanpVVGtGc0JVdUxIcWVXMXRPcml1QWUxdU9IWXFZQUVQTlk2b3lHYkMxNXlzWkpEZGNfQ0NpSG5xbkJNSllpMGxIb2hFWHhEdU5DR21lQ3dlSHJzeEJZekN3RlY0bmY4SzlrejQ0Q05rdlFMT0FUVHdJRlRXRkxYanFnQQ?oc=5"
-        },
-        {
-          "headline": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
-          "source": "The Block",
-          "snippet": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion &nbsp;&nbsp; The Block",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWnVYUE1naUdVSXpDMDBuUUpDQkRHbEFVM1RUMEp4RXFCYll2WEFxLWNtX0ZMem5xRzFCelRtUmt0eE5RSF8xR1hyLXhaTHFvbVdyVmlLQlJudW1FM0NPT016Z0Z4cndLcVFkWlFRb1ZDaGpKNnVNZDV6MlFXbU9HWFU3SmxoRExtZm1tZkJHRXZudnZnZ3pmUUhSLVhNcHFMbzJvemFlbWJoYXNoV3BjaF9oaUJaN0dwNTdsMi1PdHZIU0pVeVpTck1qNkw0T19hMHc?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOTNlN0xKcTR3MWNJdXhMRHEzU2pFS2M3TmlSbVo2WGtQdGlxMklfMEU3OXk3Y3VmTFlnVTQ4TlVWbG1hOF8xanpVVGtGc0JVdUxIcWVXMXRPcml1QWUxdU9IWXFZQUVQTlk2b3lHYkMxNXlzWkpEZGNfQ0NpSG5xbkJNSllpMGxIb2hFWHhEdU5DR21lQ3dlSHJzeEJZekN3RlY0bmY4SzlrejQ0Q05rdlFMT0FUVHdJRlRXRkxYanFnQQ?oc=5"
-        },
-        {
-          "name": "The Block",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWnVYUE1naUdVSXpDMDBuUUpDQkRHbEFVM1RUMEp4RXFCYll2WEFxLWNtX0ZMem5xRzFCelRtUmt0eE5RSF8xR1hyLXhaTHFvbVdyVmlLQlJudW1FM0NPT016Z0Z4cndLcVFkWlFRb1ZDaGpKNnVNZDV6MlFXbU9HWFU3SmxoRExtZm1tZkJHRXZudnZnZ3pmUUhSLVhNcHFMbzJvemFlbWJoYXNoV3BjaF9oaUJaN0dwNTdsMi1PdHZIU0pVeVpTck1qNkw0T19hMHc?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-08-89b7ceee3f31",
-      "original_title": "Bitcoin Developers Propose P-521 Wallets with SHRINCS Backup for Post-Quantum Recovery",
-      "published_at": "2026-12-08T18:46:16Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Bitcoin Developers Propose P-521 Wallets with SHRINCS Backup for Post-Quantum Recovery",
-          "source": "KuCoin",
-          "snippet": "Bitcoin Developers Propose P-521 Wallets with SHRINCS Backup for Post-Quantum Recovery &nbsp;&nbsp; KuCoin",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOHJVTDZQeGNwS3VFMDNFeVQ1akdmV1otR0EyaWM3MXVMZkVDcnF1WTd6d05mMmZES3NmcDFac3NLaFo4Z0pqRXNFdEo3STdnUDA3czJ6a2ZOLVlBeXFmNVFwTFdVZjdEWW1MYXZweUNCTG5JYzNGX2otdkV1Tmp5N1hYYi1vNlNMMllJZVlRQUQtUWdPMnlIVEZtS3RlMlNRWXFseEY5VTlndV9ORXh1SHUtRmJ0bVRucEFYWg?oc=5"
-        },
-        {
-          "headline": "Bitcoin post-quantum part 8-D: developers propose combining SHRINCS and P-521",
-          "source": "Observatorio Blockchain",
-          "snippet": "Bitcoin post-quantum part 8-D: developers propose combining SHRINCS and P-521 &nbsp;&nbsp; Observatorio Blockchain",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWjd6ejdsYlRqVktBNmVISnppOFFLcFdHRDJtMnpCNmJLSGw5SzN2UGVUQkNzZlg0MUZCazExV2lfSkRVeXdsM3NLVTNfbi16TTZkUENXSVUwb01QdndJRVhDeXZfNHctbGg5UTA3YkFucXphSVF2UERtcC15SmZEdU1EdUdVZ3cwRWY5QmE3SDdLTUdETFF3WF9ITWpmSEts?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "KuCoin",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOHJVTDZQeGNwS3VFMDNFeVQ1akdmV1otR0EyaWM3MXVMZkVDcnF1WTd6d05mMmZES3NmcDFac3NLaFo4Z0pqRXNFdEo3STdnUDA3czJ6a2ZOLVlBeXFmNVFwTFdVZjdEWW1MYXZweUNCTG5JYzNGX2otdkV1Tmp5N1hYYi1vNlNMMllJZVlRQUQtUWdPMnlIVEZtS3RlMlNRWXFseEY5VTlndV9ORXh1SHUtRmJ0bVRucEFYWg?oc=5"
-        },
-        {
-          "name": "Observatorio Blockchain",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWjd6ejdsYlRqVktBNmVISnppOFFLcFdHRDJtMnpCNmJLSGw5SzN2UGVUQkNzZlg0MUZCazExV2lfSkRVeXdsM3NLVTNfbi16TTZkUENXSVUwb01QdndJRVhDeXZfNHctbGg5UTA3YkFucXphSVF2UERtcC15SmZEdU1EdUdVZ3cwRWY5QmE3SDdLTUdETFF3WF9ITWpmSEts?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-08-6086e6a8ad20",
-      "original_title": "COMMENTARY: New Israeli leadership may temper Iran war, not its path",
-      "published_at": "2026-12-08T18:41:11Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "COMMENTARY: New Israeli leadership may temper Iran war, not its path",
-          "source": "Reuters",
-          "snippet": "COMMENTARY: New Israeli leadership may temper Iran war, not its path &nbsp;&nbsp; Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWmY4REdYNUNWMGo5Mk1YOVlTWUhQeHpld2RQd3IyT3JucUNTNXJPNmMxcUFBR21LelVFMmFMaGU0S1JCM3dvYVdzNWhZZ0N6em9YSmV0N2xaX0xlRHJUamxaRWdUZDgzQm1oY2x6Q2trLUhrVVdWQ19SanpuTVZNaTVJVG83SnozMTRtZTZCcnlza0gzS0x6OUgzOUtPM0tXandxRTBSVGFDMTdZa25uRV9iZGkxeHp1a2p0ODlqWk5yTk9JXzVuZi1WYw?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWmY4REdYNUNWMGo5Mk1YOVlTWUhQeHpld2RQd3IyT3JucUNTNXJPNmMxcUFBR21LelVFMmFMaGU0S1JCM3dvYVdzNWhZZ0N6em9YSmV0N2xaX0xlRHJUamxaRWdUZDgzQm1oY2x6Q2trLUhrVVdWQ19SanpuTVZNaTVJVG83SnozMTRtZTZCcnlza0gzS0x6OUgzOUtPM0tXandxRTBSVGFDMTdZa25uRV9iZGkxeHp1a2p0ODlqWk5yTk9JXzVuZi1WYw?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-08-6356926f0257",
-      "original_title": "Bitcoin BTC (BTC-USD) Live Price, News, Chart and Price History",
-      "published_at": "2026-12-08T18:20:45Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Bitcoin BTC (BTC-USD) Live Price, News, Chart and Price History",
-          "source": "Yahoo Finance Australia",
-          "snippet": "Bitcoin BTC (BTC-USD) Live Price, News, Chart and Price History &nbsp;&nbsp; Yahoo Finance Australia",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vY3UycVZqZEJIblcwdHR4dFFWTkl0YTNSZUNDdXl5bk9zdjVockJaMVJUZlEzYmFDLWlTSUJyX0FHdmVnOFFodWhUZE9MMjRXYmlBVlJB?oc=5"
-        },
-        {
-          "headline": "Bitcoin BTC (BTC-USD) Live Price, News, Chart & Price History",
-          "source": "Yahoo! Finance Canada",
-          "snippet": "Bitcoin BTC (BTC-USD) Live Price, News, Chart & Price History &nbsp;&nbsp; Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HSGlGRjBhSUlQdXZtSXRJWmhTcWlLMmt2WEM2WFk0LV9Bd3BzOGNZQzJmQXJycTBZcmpSNWZiWHMzMDdzY3cyQzlKYXNYSk0tUF9MVzdB?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Yahoo Finance Australia",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vY3UycVZqZEJIblcwdHR4dFFWTkl0YTNSZUNDdXl5bk9zdjVockJaMVJUZlEzYmFDLWlTSUJyX0FHdmVnOFFodWhUZE9MMjRXYmlBVlJB?oc=5"
-        },
-        {
-          "name": "Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HSGlGRjBhSUlQdXZtSXRJWmhTcWlLMmt2WEM2WFk0LV9Bd3BzOGNZQzJmQXJycTBZcmpSNWZiWHMzMDdzY3cyQzlKYXNYSk0tUF9MVzdB?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-08-cda11ffd699f",
-      "original_title": "EU proposes ban on crypto exchange KuCoin in Russia sanctions package, document shows",
-      "published_at": "2026-12-08T18:06:37Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "EU proposes ban on crypto exchange KuCoin in Russia sanctions package, document shows",
-          "source": "Reuters",
-          "snippet": "EU proposes ban on crypto exchange KuCoin in Russia sanctions package, document shows &nbsp;&nbsp; Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamdZTlM2NEJOQkNMOGp0a0xtWW1zSmhhVTZuY1dtZEZSSzVhUFUwaWxZSmhKbUxSaXBZV29qOWl3Nld5a0c0bWdFcDBWa0NHNnZxNTVnYklsRHMzRUV5V3QzVmRnYk05SFNaTW1JMkVoTnBXUGRsR2tEUEF5b3lXeE44UzYyTnBMU2x3WG9UQTBWR0FBTFJSTW9VckNjUGFkTV80dnFEMkpUUFVzU192VGdvYks?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamdZTlM2NEJOQkNMOGp0a0xtWW1zSmhhVTZuY1dtZEZSSzVhUFUwaWxZSmhKbUxSaXBZV29qOWl3Nld5a0c0bWdFcDBWa0NHNnZxNTVnYklsRHMzRUV5V3QzVmRnYk05SFNaTW1JMkVoTnBXUGRsR2tEUEF5b3lXeE44UzYyTnBMU2x3WG9UQTBWR0FBTFJSTW9VckNjUGFkTV80dnFEMkpUUFVzU192VGdvYks?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-08-c1beeca218ee",
-      "original_title": "US Bond Yields Return Above 5%: Stocks, Bitcoin & Gold Await Fed Decision",
-      "published_at": "2026-12-08T17:36:52Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "US Bond Yields Return Above 5%: Stocks, Bitcoin & Gold Await Fed Decision",
-          "source": "CryptoRank",
-          "snippet": "US Bond Yields Return Above 5%: Stocks, Bitcoin & Gold Await Fed Decision &nbsp;&nbsp; CryptoRank",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbGpFcUgyU0RJaUJReDdfT2VPTThsTXNGbDkwdXlQTXRxN1FvRlh5c1ZhaDlSYzIxNkxZalhjSm1TcnpWVk5kTnVsQ3l6WXBTOXBhZ2MxZDNla0JkOGxUMUU5bVVPeld4U1hOVWlzTzVJS1c0NlVsTjVtRUxwRFV5SVNvb3M5QTk3YnN1REpBc3IzSlNsNWZSRzhXdFh5WXJPR29WWWs3bnY2SnpuV0Nv?oc=5"
-        },
-        {
-          "headline": "US Bond Yields Return Above 5%: Stocks, Bitcoin & Gold Await Fed Decision",
-          "source": "Coinpaper",
-          "snippet": "US Bond Yields Return Above 5%: Stocks, Bitcoin & Gold Await Fed Decision &nbsp;&nbsp; Coinpaper",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTGpvVWxxcXo2ZVRyQWV1SHI4d1FWYlVHZWRlRFE5a2pOUE1ybVkzTi1BbXFiNGJ3V0dpVjkxS08zYkg0YXczekF1SExRaUQ1d3hZRW5NS2lvX2RQaDRFQ2RrcXlFUVR2blNqRThrMVU5bEFPQl95M3FYNTdfaU45QXlNTmxOOEM4VUN5M2xKc2xlX1ZfWmpZQTlpUlo4V200QWc?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "CryptoRank",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbGpFcUgyU0RJaUJReDdfT2VPTThsTXNGbDkwdXlQTXRxN1FvRlh5c1ZhaDlSYzIxNkxZalhjSm1TcnpWVk5kTnVsQ3l6WXBTOXBhZ2MxZDNla0JkOGxUMUU5bVVPeld4U1hOVWlzTzVJS1c0NlVsTjVtRUxwRFV5SVNvb3M5QTk3YnN1REpBc3IzSlNsNWZSRzhXdFh5WXJPR29WWWs3bnY2SnpuV0Nv?oc=5"
-        },
-        {
-          "name": "Coinpaper",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTGpvVWxxcXo2ZVRyQWV1SHI4d1FWYlVHZWRlRFE5a2pOUE1ybVkzTi1BbXFiNGJ3V0dpVjkxS08zYkg0YXczekF1SExRaUQ1d3hZRW5NS2lvX2RQaDRFQ2RrcXlFUVR2blNqRThrMVU5bEFPQl95M3FYNTdfaU45QXlNTmxOOEM4VUN5M2xKc2xlX1ZfWmpZQTlpUlo4V200QWc?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-08-fd6085c1706a",
-      "original_title": "Stocks inch higher in choppy trading; US dollar up before Fed decision",
-      "published_at": "2026-12-08T17:31:12Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Stocks inch higher in choppy trading; US dollar up before Fed decision",
-          "source": "Reuters",
-          "snippet": "Stocks inch higher in choppy trading; US dollar up before Fed decision &nbsp;&nbsp; Reuters",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2hRWHhYbU0zWTZPeGxSVjZjR1hUeER5UGhjV1FzNjAxYkxCTWMydk1HVFhkRnctUzJJbUpMZVFjUEp0N2tEMjFFb1NjVHdtdmFfLVFNbjFsR1ZBWV90X1RuOWJvVld0OTJCWUtMUEpYdHVyNnJuYU9ScUFpeWRVOWkzQQ?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2hRWHhYbU0zWTZPeGxSVjZjR1hUeER5UGhjV1FzNjAxYkxCTWMydk1HVFhkRnctUzJJbUpMZVFjUEp0N2tEMjFFb1NjVHdtdmFfLVFNbjFsR1ZBWV90X1RuOWJvVld0OTJCWUtMUEpYdHVyNnJuYU9ScUFpeWRVOWkzQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-08-013411e7cd5c",
-      "original_title": "Bitcoin steadies above near-3-year low, but worries over AI risks persist By Reuters",
-      "published_at": "2026-12-08T16:55:24Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Bitcoin steadies above near-3-year low, but worries over AI risks persist By Reuters",
-          "source": "Investing.com",
-          "snippet": "Bitcoin steadies above near-3-year low, but worries over AI risks persist By Reuters &nbsp;&nbsp; Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTmdfSV9pX0Z4b3JYUmNRbGxCV2I2Z1VRMnZaMGlIUURlcUJKYUdfVTAwR25lbEx2a1JUVFpqWVVUZTQtTC1EV1prY3FoZFRTRlY2UVdVVDFsd09xSnVkU2d6NzR2bTRtXzluek9lN3dobjh4bHlXXzAtZk9HeHRTN0RuQ2ZfWU9MNENzQ3ZrbW9yRlpZV0FqZHZxWVRhbGNDNWtPeWVnSGxNSzhhSVM1WVVqSDZtak1wWm5CMllMQXFhQzNOMlE?oc=5"
-        },
-        {
-          "headline": "Bitcoin steadies above near-3-year low, but worries over AI risks persist",
-          "source": "Reuters",
-          "snippet": "Bitcoin steadies above near-3-year low, but worries over AI risks persist &nbsp;&nbsp; Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1dYQlJkOVNtblhNVUxuT1FaTDU2NVBIaUpKRnFfUUtRbWgzeFZIZGlMMDVKVE5zeTdaS3VoVVdJajVVTzJ1aTJWR0p3V25wbXZteEx1WEFvQy1XQkFlNkJZeDlvdmNDbjNuSXRyRzlGV1YySEF1Yy1IZWNORlZWcXotRzBIbGdJVi1YQWFsS1g0SXhYN1RkcWNaTV9GcEJJMXM1V1FtZUFrSWtLMno3NXRGWQ?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTmdfSV9pX0Z4b3JYUmNRbGxCV2I2Z1VRMnZaMGlIUURlcUJKYUdfVTAwR25lbEx2a1JUVFpqWVVUZTQtTC1EV1prY3FoZFRTRlY2UVdVVDFsd09xSnVkU2d6NzR2bTRtXzluek9lN3dobjh4bHlXXzAtZk9HeHRTN0RuQ2ZfWU9MNENzQ3ZrbW9yRlpZV0FqZHZxWVRhbGNDNWtPeWVnSGxNSzhhSVM1WVVqSDZtak1wWm5CMllMQXFhQzNOMlE?oc=5"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1dYQlJkOVNtblhNVUxuT1FaTDU2NVBIaUpKRnFfUUtRbWgzeFZIZGlMMDVKVE5zeTdaS3VoVVdJajVVTzJ1aTJWR0p3V25wbXZteEx1WEFvQy1XQkFlNkJZeDlvdmNDbjNuSXRyRzlGV1YySEF1Yy1IZWNORlZWcXotRzBIbGdJVi1YQWFsS1g0SXhYN1RkcWNaTV9GcEJJMXM1V1FtZUFrSWtLMno3NXRGWQ?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-08-a1abfc48f1a2",
-      "original_title": "Watch Bessent Warns Iran of 'Devastating Response' If Tehran Attacks",
-      "published_at": "2026-12-08T16:45:44Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Watch Bessent Warns Iran of 'Devastating Response' If Tehran Attacks",
-          "source": "Bloomberg",
-          "snippet": "Watch Bessent Warns Iran of 'Devastating Response' If Tehran Attacks &nbsp;&nbsp; Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcUNYQ0s5em14cXZlNDVmalRma2szMTEwX3VfSk1hNVloY0JuVVVPZHNNRkh4dThUV1ZrMld6b1lNVUN1WmtqOXBBV3A5OFo4VE4wOVNMa0V3UlRpT2lPeFdLdFVkYVYyQ0gzRlFFcENlTm9Hd2dObXBrNnhMbGpuRWpVRXFQbU9XVzl4dGh2Z1ZOdkRpOFROX0tOM3h5em9lWWxmdVZaLUwxYUk5M1ZKZEYxelpLbEF1S1ZaSFphV2d4b3dNQ0tnX1BaMjJ4R3JfbVlnRw?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcUNYQ0s5em14cXZlNDVmalRma2szMTEwX3VfSk1hNVloY0JuVVVPZHNNRkh4dThUV1ZrMld6b1lNVUN1WmtqOXBBV3A5OFo4VE4wOVNMa0V3UlRpT2lPeFdLdFVkYVYyQ0gzRlFFcENlTm9Hd2dObXBrNnhMbGpuRWpVRXFQbU9XVzl4dGh2Z1ZOdkRpOFROX0tOM3h5em9lWWxmdVZaLUwxYUk5M1ZKZEYxelpLbEF1S1ZaSFphV2d4b3dNQ0tnX1BaMjJ4R3JfbVlnRw?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-08-7a8c9c75a796",
-      "original_title": "Iran Fills US Void at Doha Forum With a Show of Gulf Diplomacy",
-      "published_at": "2026-12-08T16:30:24Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Iran Fills US Void at Doha Forum With a Show of Gulf Diplomacy",
-          "source": "Bloomberg",
-          "snippet": "Iran Fills US Void at Doha Forum With a Show of Gulf Diplomacy &nbsp;&nbsp; Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeGM2R0FTbWNWcF9YbW85TEJiY28yNjhBZF9mZFNsMFBxa2JrOHlhd0JCM05LZ2Z4Nm1VRHk1Y0dsbWxQb1Y0VG9lWkpxRkpWc0ZpTENOWVJ4ZXRtbUpqN1VSeWoyanowdzJjb284cUZVQ3VNV2FURFpHMklKaURMOWdOczNzUnhjamFhU1hrV3pFYmhYNDZlSVhzTTBxUDNTT3pvYWJBWUlscEdIU09WbHBGMA?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeGM2R0FTbWNWcF9YbW85TEJiY28yNjhBZF9mZFNsMFBxa2JrOHlhd0JCM05LZ2Z4Nm1VRHk1Y0dsbWxQb1Y0VG9lWkpxRkpWc0ZpTENOWVJ4ZXRtbUpqN1VSeWoyanowdzJjb284cUZVQ3VNV2FURFpHMklKaURMOWdOczNzUnhjamFhU1hrV3pFYmhYNDZlSVhzTTBxUDNTT3pvYWJBWUlscEdIU09WbHBGMA?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-08-58c1e7a01ffd",
-      "original_title": "Bitcoin's defences hold 'for now' | Inside ETFs",
-      "published_at": "2026-12-08T16:21:45Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Bitcoin's defences hold 'for now' | Inside ETFs",
-          "source": "Reuters",
-          "snippet": "Bitcoin's defences hold 'for now' | Inside ETFs &nbsp;&nbsp; Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HckRFZE5OdHVVZFNKdHcxRmY2TzM3bkdxQTl0ejh1YnMzMmk0NGJqMS1hUFRZMERZbUxfRTBWVVZBenJtRUd0R2tJY2tHRUlhQ1FMSjZkd2p5YXZsX3JCajBpY3VfV2c?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HckRFZE5OdHVVZFNKdHcxRmY2TzM3bkdxQTl0ejh1YnMzMmk0NGJqMS1hUFRZMERZbUxfRTBWVVZBenJtRUd0R2tJY2tHRUlhQ1FMSjZkd2p5YXZsX3JCajBpY3VfV2c?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-08-28ed49e0f03c",
-      "original_title": "US SEC proposes changes to broker-dealer rules for crypto assets",
-      "published_at": "2026-12-08T16:07:18Z",
-      "discovery_source": "sec",
-      "evidence": [
-        {
-          "headline": "US SEC proposes changes to broker-dealer rules for crypto assets",
-          "source": "Reuters",
-          "snippet": "US SEC proposes changes to broker-dealer rules for crypto assets &nbsp;&nbsp; Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUnNGUWpLU0ZYOXFfVkE4V245Z3NSUDhTTVMtUzd3ZzE3ZC1ZbXNUcW43eEhaVEdBYXBsLURTSERwdlFINHhydXBmRERqWHk5Rks5MEdUYUg1alQyeHdxQmQxTzlyZm9mQ3RiSGpGdTFYN1N4a3c4S1kweEw2ckVVOWdtMU9RWGVKZjl1N3UwYkV3UktwZlVmS1BfcXZVRnM2LTEtQWtzMW9QejN5RUZv?oc=5"
-        },
-        {
-          "headline": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
-          "source": "SEC",
-          "snippet": "The Securities and Exchange Commission today proposed amendments to existing rules, as well as a new rule, to provide a comprehensive framework for the application of the broker-dealer financial responsibility requirements to tokenized securities and non…",
-          "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUnNGUWpLU0ZYOXFfVkE4V245Z3NSUDhTTVMtUzd3ZzE3ZC1ZbXNUcW43eEhaVEdBYXBsLURTSERwdlFINHhydXBmRERqWHk5Rks5MEdUYUg1alQyeHdxQmQxTzlyZm9mQ3RiSGpGdTFYN1N4a3c4S1kweEw2ckVVOWdtMU9RWGVKZjl1N3UwYkV3UktwZlVmS1BfcXZVRnM2LTEtQWtzMW9QejN5RUZv?oc=5"
-        },
-        {
-          "name": "SEC",
-          "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-08-6518a730f171",
-      "original_title": "FinancialJuice: Iran's Navy: Tanker on fire after hitting mine while on unauthorized route east of Hormuz Strait",
-      "published_at": "2026-12-08T16:06:12Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Iran's Navy: Tanker on fire after hitting mine while on unauthorized route east of Hormuz Strait",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9885169/Irans-Navy-Tanker-on-fire-after-hitting-mine-while-on-unauthorized-route-east-of-Hormuz-Strait---ISNA.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9885169/Irans-Navy-Tanker-on-fire-after-hitting-mine-while-on-unauthorized-route-east-of-Hormuz-Strait---ISNA.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-08-101a638563f1",
-      "original_title": "SEC Proposes Tweaks for Brokers to Custody More Cryptoassets",
-      "published_at": "2026-12-08T16:03:51Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "SEC Proposes Tweaks for Brokers to Custody More Cryptoassets",
-          "source": "Bloomberg",
-          "snippet": "SEC Proposes Tweaks for Brokers to Custody More Cryptoassets &nbsp;&nbsp; Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRnYyNUJJSW9iNU52RklDV0VINF83eWNyZFY5cng4eVJvbURuLWRJNkNqcDVnTkVwaTlYQi1MZzR0VVpCdHZjUmVPRmk1U2R6NzFQQm12QWZNRzhjRDVGcy1rSUJiTkp0QVY4eEVGLWZnUldCYmdmQjR0dDRCN055aDdTV2tjUUtRbkRlY21mQU01VUt5TjlMWUZFcGZXSWpXVjNTVEhtU19MZmcyVU9Ldw?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRnYyNUJJSW9iNU52RklDV0VINF83eWNyZFY5cng4eVJvbURuLWRJNkNqcDVnTkVwaTlYQi1MZzR0VVpCdHZjUmVPRmk1U2R6NzFQQm12QWZNRzhjRDVGcy1rSUJiTkp0QVY4eEVGLWZnUldCYmdmQjR0dDRCN055aDdTV2tjUUtRbkRlY21mQU01VUt5TjlMWUZFcGZXSWpXVjNTVEhtU19MZmcyVU9Ldw?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-08-099d35be4333",
-      "original_title": "FinancialJuice: Meta: Muse Ember is now better at business tasks; Muse Ember 1.1 priced at $0.07 per mln input tokens & $0.35 per mln output tokens. $META",
-      "published_at": "2026-12-08T16:00:29Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Meta: Muse Ember is now better at business tasks; Muse Ember 1.1 priced at $0.07 per mln input tokens & $0.35 per mln output tokens. $META",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9885156/Meta-Muse-Ember-is-now-better-at-business-tasks-Muse-Ember-11-priced-at-007-per-mln-input-tokens--035-per-mln-output-tokens-META.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9885156/Meta-Muse-Ember-is-now-better-at-business-tasks-Muse-Ember-11-priced-at-007-per-mln-input-tokens--035-per-mln-output-tokens-META.aspx?xy=rss"
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWE9wUnNvbFc2Nk80QlRzcHVHMk9Fc1JuTVhRMmM3VVpqYzN6UWhmQ3BQOG9BeWJKVjhPdXBJQkVCWG53b2JXR0Q0dUJKVGd0OFpSSjRpeGZZWUk5Q3pGbk9GbUc2NXdFRmxyamhQUk1rOHlvYUVlampqd3AxQXdtZ19mNGdYVHF4NnVvY2FTMVk4ejdGeFM2Wlp5eVp2Mjdzb3lHN1M1SWN0MU5HZ2tuMDBtQkU?oc=5"
         }
       ]
     }
