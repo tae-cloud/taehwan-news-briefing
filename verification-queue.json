@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-20T08:05:18+09:00",
+  "updated_at_kst": "2026-12-20T10:57:16+09:00",
   "items": [
     {
       "stable_id": "2026-12-19-4fb4e3b1f9fe",
@@ -48,6 +48,36 @@
         {
           "name": "Bitcoin News",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTlRfdWprV0t0bFYtQlpMMWdqUGU2UXZBNU9ZVm1LVDVmU3N1N0d5TmVBdW9neXQ3THF1REpXQ3I2U2ZsWHpsazBybG9kWnZfenJvc2pzcnU4Q0F0RnBoWTJZMXhNYWt0dWtoOHVxUDNMX29aclBrZktxdnlUSWUwNW1KckU4aFllWHJRMjFOdWhDcklYSmZ5SDZkcXJNbjY3?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-19-c11e8c662eca",
+      "original_title": "US Treasury Lifts Sanctions On Six Companies And Nine Tankers",
+      "published_at": "2026-12-19T18:55:49Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "US Treasury Lifts Sanctions On Six Companies And Nine Tankers",
+          "source": "gCaptain",
+          "snippet": "US Treasury Lifts Sanctions On Six Companies And Nine Tankers &nbsp;&nbsp; gCaptain",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaERIa1NReDI1QW5CUV9ZVzZlTXJfYmF0Q09Kd0kya21xYzB3Ym9WQThzVFBKYmQ5MHpQVFRRbGdPRzBTbkYySzFSRTE3ZDVKY3ExeHVadzZqWWhWaUZadXNGai1POTVEQnk1NjJHZmJfa0RnbVBLNHZsZElBTzZmZkJEaDY5RE9HV3VZ?oc=5"
+        },
+        {
+          "headline": "US Treasury lifts Iran-related sanctions on six companies, nine tankers",
+          "source": "The Jerusalem Post",
+          "snippet": "US Treasury lifts Iran-related sanctions on six companies, nine tankers &nbsp;&nbsp; The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SR1A1ejRDNVBaNW5peWtRS3FMd2pzMjBCTXFsNmhMWGxNRWVXTTFqN2hmOTFyeXNWbngydHpjY0xBcVFSU3UzSVVJeFR2OFdENzRydzBGRkZuZ1J6QWZaeXRQNGctQ1pMR2c?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "gCaptain",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaERIa1NReDI1QW5CUV9ZVzZlTXJfYmF0Q09Kd0kya21xYzB3Ym9WQThzVFBKYmQ5MHpQVFRRbGdPRzBTbkYySzFSRTE3ZDVKY3ExeHVadzZqWWhWaUZadXNGai1POTVEQnk1NjJHZmJfa0RnbVBLNHZsZElBTzZmZkJEaDY5RE9HV3VZ?oc=5"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SR1A1ejRDNVBaNW5peWtRS3FMd2pzMjBCTXFsNmhMWGxNRWVXTTFqN2hmOTFyeXNWbngydHpjY0xBcVFSU3UzSVVJeFR2OFdENzRydzBGRkZuZ1J6QWZaeXRQNGctQ1pMR2c?oc=5"
         }
       ]
     },
@@ -131,9 +161,9 @@
         },
         {
           "headline": "Four tankers on fire in Strait of Hormuz after explosions, Iran state media says",
-          "source": "BreakingNews.ie",
-          "snippet": "Four tankers on fire in Strait of Hormuz after explosions, Iran state media says &nbsp;&nbsp; BreakingNews.ie",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNGdoSkZjZlhIZ2NVeUNkT0FYUWNZd3NTUjc4S195N1hIT3p6bUJzcm1SN1A3TjlxSzR2NnRTVFAwZFd5MjBlbHFpVjdLd3RYUVBFMlZIZXYxeWtrVXJTTDlaSHNlaVByNVFpZDgxaU5FQ0IzbEN3WWVZMWpyUk5rNEVkM0hJeXN3Qkg1S1BibENwa0ZhNk9BNkF2b1ZLRDdhVVdiT3pYTEJVZUVjWVltRlhpUEp2a3lDZFVVTnNvcUFjb0cyWmp0Xw?oc=5"
+          "source": "Devdiscourse",
+          "snippet": "Four tankers on fire in Strait of Hormuz after explosions, Iran state media says &nbsp;&nbsp; Devdiscourse",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT2VIY1d2N25zTExXejZ3Q09LVkpFRTdVWE8yWjhxN3k4QmFNOG43UkN6RkQ1bEMyYzBMd1pkeTZjd0RhWjFIZm1lS2VWc3I2Q3NJSk9mVDBDNjh4ZFh2X19NZkNQX1lYTHdxUmFCdHdPUTlhR25jb2VnYVdXa2o5YWRlTG4zTFRUZVJBSmYtMHRPR0xQWk9ELVhTaEZJZk1YVkY4cFhaVEZCVkxTRVhWNXNrVU55aUdLWHhUZWRNb3VuOC1yOGR2TmZSdTY2Wmt3R0FUeNIB2gFBVV95cUxPZ0pzLWRCMGRsTEVMcVdkNUp2Ynp2VEpJcUJEdDZwbDZ0dXR1dGhWemhsck9UbEtnQU9FeHprMktsd05jM1BBTC1oQ0dCMDltb0poNDg3QmxJOXpaakZ0ekZKbUR4V1ktTlNqSGhZVUlCWndwQ1VuN2dDc0NnMkp5bUNlbEttR1NmZ1pZbDI1Yk5mY0RrOFFRNnh4Q21pdkdSLU11RGU1aS1LbkFILTY0b2NzRE1Xay1SN0JCVDdrS1Y4LWNPdXJDem42WEhtcGVTdXpvdnlqV2xvdw?oc=5"
         }
       ],
       "sources": [
@@ -146,8 +176,8 @@
           "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLVc0OHlrdW5TcGgxd2tNeVhkdzlJQWt6OTNlWmc1N0dNUXhfbzN0aVU3QjBpUUVOWXNsMFZKTndSUUtUaXRoUmtuMVhwUVFuenhyMl9jNHRPX0FYbVZScGl1d2d1dUViQy1FdFFLNkFKZW44Y2JlamRId09LZW1CZTNGM1cxQXZVS1Bud1NsTmNzWkxuTjNuYlc1ZjJJTGdHZmV2b0E2bTBWQmxCUVFjZTI4dDFDUlhXSzJWNnZrcWcwSW0yQm9MUzhZMFEyYTZZWUZV0gHYAUFVX3lxTE5rV3g4cjZHQTVmNXg0bnNmcGJ3OXNEb3VRSlFCR25VT3Y4aTJMZHRKblhtV2tlaVhrZnhYaVZtQ1hZNG50R3NwQmRRcEJNS2NLZEhxamsza3V4NDBJNXBESGdDN0JnU1J1emNRWVRkUDBFdU5YSlRMYWRSTUxnU1lBSE9EcENsSzhPWWh5U19kV0VOd3M3QVlOeHNUaFozWnR0YU15bWx2YmNLaG5EQm5Jcm51LVItTjB3R1ZHZ3BlMjdRV3RWRW1oTEZZN2x0TFN2TXpQbThqZQ?oc=5"
         },
         {
-          "name": "BreakingNews.ie",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNGdoSkZjZlhIZ2NVeUNkT0FYUWNZd3NTUjc4S195N1hIT3p6bUJzcm1SN1A3TjlxSzR2NnRTVFAwZFd5MjBlbHFpVjdLd3RYUVBFMlZIZXYxeWtrVXJTTDlaSHNlaVByNVFpZDgxaU5FQ0IzbEN3WWVZMWpyUk5rNEVkM0hJeXN3Qkg1S1BibENwa0ZhNk9BNkF2b1ZLRDdhVVdiT3pYTEJVZUVjWVltRlhpUEp2a3lDZFVVTnNvcUFjb0cyWmp0Xw?oc=5"
+          "name": "Devdiscourse",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT2VIY1d2N25zTExXejZ3Q09LVkpFRTdVWE8yWjhxN3k4QmFNOG43UkN6RkQ1bEMyYzBMd1pkeTZjd0RhWjFIZm1lS2VWc3I2Q3NJSk9mVDBDNjh4ZFh2X19NZkNQX1lYTHdxUmFCdHdPUTlhR25jb2VnYVdXa2o5YWRlTG4zTFRUZVJBSmYtMHRPR0xQWk9ELVhTaEZJZk1YVkY4cFhaVEZCVkxTRVhWNXNrVU55aUdLWHhUZWRNb3VuOC1yOGR2TmZSdTY2Wmt3R0FUeNIB2gFBVV95cUxPZ0pzLWRCMGRsTEVMcVdkNUp2Ynp2VEpJcUJEdDZwbDZ0dXR1dGhWemhsck9UbEtnQU9FeHprMktsd05jM1BBTC1oQ0dCMDltb0poNDg3QmxJOXpaakZ0ekZKbUR4V1ktTlNqSGhZVUlCWndwQ1VuN2dDc0NnMkp5bUNlbEttR1NmZ1pZbDI1Yk5mY0RrOFFRNnh4Q21pdkdSLU11RGU1aS1LbkFILTY0b2NzRE1Xay1SN0JCVDdrS1Y4LWNPdXJDem42WEhtcGVTdXpvdnlqV2xvdw?oc=5"
         }
       ]
     },
@@ -275,8 +305,8 @@
         },
         {
           "headline": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
-          "source": "Bloomberg.com",
-          "snippet": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics &nbsp;&nbsp; Bloomberg.com",
+          "source": "Bloomberg",
+          "snippet": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics &nbsp;&nbsp; Bloomberg",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaWtWWXlhRGNLNUkzWDREbnpoYWtnQVZBX3dod1BoZ01ZNExWbVk3RERRU01nMnUtMmNkV2M2NktTcFBKZWF1cFh4OHczZ3YwdkFyY1BrbnIxNmIzMEl5NWs2dkFwWVZkMkNYVTJPeHRBV0lwV0FCY013a2FxSVdSYS10TTg0SU1QWGRKN1pxeTM3dUJJa2wyUzJqbkpjUFZuZkNpVjJFVk12MVVoV3J3aA?oc=5"
         }
       ],
@@ -286,7 +316,7 @@
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORjZqZHgxNEFJWmxMZjdRaTlOYXhiTk5HTlFrNWYzZE5aMnB2d1RfM2hEWGhNN3E0enNWbk9LWTB2eWo4UlVNeFU3MERDRWhDLU5YV05lbll1bmh3SDhUTjhJTEJ5UExhekpWSFA0eHlFSFIxOTZaRmhRRC12dFBGcTM3NXNvTW1NMXZXN1VuUVRNUVo4cGhqQ2xIMA?oc=5"
         },
         {
-          "name": "Bloomberg.com",
+          "name": "Bloomberg",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaWtWWXlhRGNLNUkzWDREbnpoYWtnQVZBX3dod1BoZ01ZNExWbVk3RERRU01nMnUtMmNkV2M2NktTcFBKZWF1cFh4OHczZ3YwdkFyY1BrbnIxNmIzMEl5NWs2dkFwWVZkMkNYVTJPeHRBV0lwV0FCY013a2FxSVdSYS10TTg0SU1QWGRKN1pxeTM3dUJJa2wyUzJqbkpjUFZuZkNpVjJFVk12MVVoV3J3aA?oc=5"
         }
       ]
@@ -305,8 +335,8 @@
         },
         {
           "headline": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
-          "source": "Bloomberg.com",
-          "snippet": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour &nbsp;&nbsp; Bloomberg.com",
+          "source": "Bloomberg",
+          "snippet": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour &nbsp;&nbsp; Bloomberg",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3loRTJaMm9DQmlfV1VwLXRqZzVGb3FqdEFWTURHQ0dDaUZNUnNxNHpyM1pMblQ1ekVqanotZ3hsX0FBMVVfRlFDVHJtR0g0Yl9NVzQ3amowNUlIT0ZQeXFVX2x0TVpZeTZmdy10Zlpra2RINDNxMXVhRm5qT1JQTFFuaFZqWXRMcVpUWFZFMHNpVWozSXlVWDZRM3MwS1c3RmxzYlJrbEtpbVEycE9xdGZqeDc?oc=5"
         }
       ],
@@ -316,7 +346,7 @@
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNN1pNWDByTkRjODgyZGJkX05EbEtNY1FLSms3RWZiV0c5enVWSDFXcHlNdG5hRDA2TUtqaHh6MTVweHZvY21zSUwzc0hoZ1NXdzJISUgwM2FlZ1FpLTB4ck4zVnE3QkgyQ0E3QW5uTHBHamRPamNpTngtYkNjQjk3Ti0xWQ?oc=5"
         },
         {
-          "name": "Bloomberg.com",
+          "name": "Bloomberg",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3loRTJaMm9DQmlfV1VwLXRqZzVGb3FqdEFWTURHQ0dDaUZNUnNxNHpyM1pMblQ1ekVqanotZ3hsX0FBMVVfRlFDVHJtR0g0Yl9NVzQ3amowNUlIT0ZQeXFVX2x0TVpZeTZmdy10Zlpra2RINDNxMXVhRm5qT1JQTFFuaFZqWXRMcVpUWFZFMHNpVWozSXlVWDZRM3MwS1c3RmxzYlJrbEtpbVEycE9xdGZqeDc?oc=5"
         }
       ]
@@ -528,12 +558,6 @@
           "source": "United News of Bangladesh",
           "snippet": "Germany hosts talks with European, regional powers on maritime security &nbsp;&nbsp; United News of Bangladesh",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTWlKMF9pN0lqZjVGNXhyeFR3NHloSWtrM2oySjRXb0JXdFFTSkNFb1VkcHRhdEJRLV9Eb0l0SGF3TFZsR1REMkQybTJxalBmeGI5c2Q3NWZKeWN0T1ZvdGdZX3pBaUZjdXlSbHVuc19yLVhTUGdjc1Fyc0pIeDJGTU9BOXlRbF9veXotSEhqcHJtNGdvaDJRZWdaTnRnVVdVZ3FMMVlOSF9xbTFOTWc2Qg?oc=5"
-        },
-        {
-          "headline": "Germany hosts European and regional powers to discuss maritime security",
-          "source": "Stamford Advocate",
-          "snippet": "Germany hosts European and regional powers to discuss maritime security &nbsp;&nbsp; Stamford Advocate",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd0xXRkxaSUtybkVHMGNTZnRXWGxFNUUzQVZqN291ZF91MGdqdjZyRGRMRlNBc25zTk1hYXp0M0tSdk9CeUhDeVhETlBtSWFvbmtCS1dKUG5ObHlucVRES1RqSEJ5NWpyYzBxTUpCVnd0Ny1RQWhKaHB4Y1k5TV9TNzVQNVBHY29FTnVvZldXSUpiSWUxci10SUtfVXNGRlp2dzhMLVMtZkRWY1Ni?oc=5"
         }
       ],
       "sources": [
@@ -544,10 +568,6 @@
         {
           "name": "United News of Bangladesh",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTWlKMF9pN0lqZjVGNXhyeFR3NHloSWtrM2oySjRXb0JXdFFTSkNFb1VkcHRhdEJRLV9Eb0l0SGF3TFZsR1REMkQybTJxalBmeGI5c2Q3NWZKeWN0T1ZvdGdZX3pBaUZjdXlSbHVuc19yLVhTUGdjc1Fyc0pIeDJGTU9BOXlRbF9veXotSEhqcHJtNGdvaDJRZWdaTnRnVVdVZ3FMMVlOSF9xbTFOTWc2Qg?oc=5"
-        },
-        {
-          "name": "Stamford Advocate",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd0xXRkxaSUtybkVHMGNTZnRXWGxFNUUzQVZqN291ZF91MGdqdjZyRGRMRlNBc25zTk1hYXp0M0tSdk9CeUhDeVhETlBtSWFvbmtCS1dKUG5ObHlucVRES1RqSEJ5NWpyYzBxTUpCVnd0Ny1RQWhKaHB4Y1k5TV9TNzVQNVBHY29FTnVvZldXSUpiSWUxci10SUtfVXNGRlp2dzhMLVMtZkRWY1Ni?oc=5"
         }
       ]
     },
@@ -602,6 +622,26 @@
       ]
     },
     {
+      "stable_id": "2026-12-19-bbf41ed12123",
+      "original_title": "Iran's economy is under siege, but resisting collapse",
+      "published_at": "2026-12-19T05:36:01Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Iran's economy is under siege, but resisting collapse",
+          "source": "Reuters",
+          "snippet": "Iran's economy is under siege, but resisting collapse &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5"
+        }
+      ]
+    },
+    {
       "stable_id": "2026-12-19-2699148c470f",
       "original_title": "Bitcoin likely to remain subdued next year after a painful 2026, World News",
       "published_at": "2026-12-19T05:35:25Z",
@@ -652,36 +692,6 @@
       ]
     },
     {
-      "stable_id": "2026-12-19-983798c054f1",
-      "original_title": "The US Government Just Finalized a Rule Allowing Crypto in Retirement Plans. Here's What Crypto Investors Need to Know.",
-      "published_at": "2026-12-19T04:22:29Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "The US Government Just Finalized a Rule Allowing Crypto in Retirement Plans. Here's What Crypto Investors Need to Know.",
-          "source": "The Globe and Mail",
-          "snippet": "The US Government Just Finalized a Rule Allowing Crypto in Retirement Plans. Here's What Crypto Investors Need to Know. &nbsp;&nbsp; The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNQlUtTlVZQnhlc1Q4RTlmUVR0cFRwX19vUHFsY296Qm1YX2psY1JocE5EMExnVm1haGRmQVVjR3ZiRkZZWnllbHo5NThCQTBNU1NXMmVrenlmZ2c4ZXY0ZmltUUFYNlI1bm55UlpFNmFsOV9PVG8xV2kzZzlTOUFuYlBlUEk2ZXVkQkR4NWkzZXdpdENXY1ZBX1RwT0ppd25fYmNSX00taWgyYnMxRzJWWXFSeHBjLWdDOGJDYVF3NEprM1BKaGhNVV9aMjlCU2dDRkVjY3dhSlBfWFhjbWIzU1lXc3NfVmNQVlZDa0JtQWpXZ0xma1dMTnZuQWRzRnBoMzZFWENyWi11cmhaS2VMdDJmZ0xNckVZLWZzMXltbm9LTW9vR1NpOA?oc=5"
-        },
-        {
-          "headline": "The US Government Just Finalized a Rule Allowing Crypto in Retirement Plans. Here's What Crypto Investors Need to Know.",
-          "source": "Nasdaq",
-          "snippet": "The US Government Just Finalized a Rule Allowing Crypto in Retirement Plans. Here's What Crypto Investors Need to Know. &nbsp;&nbsp; Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVE5fTWlaOEQ3YklVaGVvNU14NVFCdnN1d05ld0pUbXlUa1JKZnA4cEtBWm9hbGxyMjJ5ak00SzEwWWIzd2NoN0xOMTZJREdZZ1pGR1c3ZHR0LVROR2RONVd4SWgxd0NvTXJUYzN0UWo2aEZNel84MTFTS0hjbUExUEJSb2Y1MGc1V2s1T1FfNnotVUFjN1hUQ1dwMC1LRWlSRktYeVd3WGxhczBqWXZPQ09RQ052QTg?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNQlUtTlVZQnhlc1Q4RTlmUVR0cFRwX19vUHFsY296Qm1YX2psY1JocE5EMExnVm1haGRmQVVjR3ZiRkZZWnllbHo5NThCQTBNU1NXMmVrenlmZ2c4ZXY0ZmltUUFYNlI1bm55UlpFNmFsOV9PVG8xV2kzZzlTOUFuYlBlUEk2ZXVkQkR4NWkzZXdpdENXY1ZBX1RwT0ppd25fYmNSX00taWgyYnMxRzJWWXFSeHBjLWdDOGJDYVF3NEprM1BKaGhNVV9aMjlCU2dDRkVjY3dhSlBfWFhjbWIzU1lXc3NfVmNQVlZDa0JtQWpXZ0xma1dMTnZuQWRzRnBoMzZFWENyWi11cmhaS2VMdDJmZ0xNckVZLWZzMXltbm9LTW9vR1NpOA?oc=5"
-        },
-        {
-          "name": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVE5fTWlaOEQ3YklVaGVvNU14NVFCdnN1d05ld0pUbXlUa1JKZnA4cEtBWm9hbGxyMjJ5ak00SzEwWWIzd2NoN0xOMTZJREdZZ1pGR1c3ZHR0LVROR2RONVd4SWgxd0NvTXJUYzN0UWo2aEZNel84MTFTS0hjbUExUEJSb2Y1MGc1V2s1T1FfNnotVUFjN1hUQ1dwMC1LRWlSRktYeVd3WGxhczBqWXZPQ09RQ052QTg?oc=5"
-        }
-      ]
-    },
-    {
       "stable_id": "2026-12-19-649ae8256a90",
       "original_title": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
       "published_at": "2026-12-19T04:09:00Z",
@@ -718,6 +728,36 @@
         {
           "name": "The Standard (HK)",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUklLNU9nUTdVUWw0OXVuaE5pcTB2Y1hVell2U3lYckpCMnhCenNobkh4TzdhN3RBeF9YT2R4b2pNXzVodFFzT08xa3dfczlRVG5ZYUtsdG1IMGhmb0FUbXBrQ0ZjNDFnbmo4ZS1aTHFsZm5qY3I4d1NveUlsVFN6b2hHQUl0RkxLdkx1ZkZMa090cmVGSkttRUNxSktnYkY3ZjVOUTNpN3BERFllQ1FtQXI2bnVoVVMtOXVGRzZn?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-19-983798c054f1",
+      "original_title": "The US Government Just Finalized a Rule Allowing Crypto in Retirement Plans. Here's What Crypto Investors Need to Know.",
+      "published_at": "2026-12-19T03:50:22Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "The US Government Just Finalized a Rule Allowing Crypto in Retirement Plans. Here's What Crypto Investors Need to Know.",
+          "source": "The Globe and Mail",
+          "snippet": "The US Government Just Finalized a Rule Allowing Crypto in Retirement Plans. Here's What Crypto Investors Need to Know. &nbsp;&nbsp; The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPRHNsUGZ0Uk5Bd3FMOFAzb0FMcTF0YllYTVRueHN4TWVQSmtjbHZ2aVZEb1pLTUZDbzA2YmxWM0JUTUY3Wm1hbXVRNm5XajZfWGN6U2dwZlVhZFlsUENGSzVfZmFrMUR2WVprRkJLS3MyVzVMbGJEamRUd2lZUEp3YVdnT1h3UWRNRHJSZ3V3SkNZTTVJWU1FRmhFd1FEYmZqb2dheE5FYVNrSTlmUUo2UFRSREN0MWlnbFlxU2ZZakhCS2YtSnh4QV9maHFKVmNsSlRXRHRTZV96YXJNc1BtcnktOEg2dVhCcHNfZ0tiTWxsMHZ0aGV6SDU3US1lTjR2aDVPV21KUDRJZzl2V1BQM3gwSEJRbU5EXzRpRWNpZ3FHUmFVd3IzOHBpZ3M?oc=5"
+        },
+        {
+          "headline": "The US Government Just Finalized a Rule Allowing Crypto in Retirement Plans. Here's What Crypto Investors Need to Know.",
+          "source": "Nasdaq",
+          "snippet": "The US Government Just Finalized a Rule Allowing Crypto in Retirement Plans. Here's What Crypto Investors Need to Know. &nbsp;&nbsp; Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVE5fTWlaOEQ3YklVaGVvNU14NVFCdnN1d05ld0pUbXlUa1JKZnA4cEtBWm9hbGxyMjJ5ak00SzEwWWIzd2NoN0xOMTZJREdZZ1pGR1c3ZHR0LVROR2RONVd4SWgxd0NvTXJUYzN0UWo2aEZNel84MTFTS0hjbUExUEJSb2Y1MGc1V2s1T1FfNnotVUFjN1hUQ1dwMC1LRWlSRktYeVd3WGxhczBqWXZPQ09RQ052QTg?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPRHNsUGZ0Uk5Bd3FMOFAzb0FMcTF0YllYTVRueHN4TWVQSmtjbHZ2aVZEb1pLTUZDbzA2YmxWM0JUTUY3Wm1hbXVRNm5XajZfWGN6U2dwZlVhZFlsUENGSzVfZmFrMUR2WVprRkJLS3MyVzVMbGJEamRUd2lZUEp3YVdnT1h3UWRNRHJSZ3V3SkNZTTVJWU1FRmhFd1FEYmZqb2dheE5FYVNrSTlmUUo2UFRSREN0MWlnbFlxU2ZZakhCS2YtSnh4QV9maHFKVmNsSlRXRHRTZV96YXJNc1BtcnktOEg2dVhCcHNfZ0tiTWxsMHZ0aGV6SDU3US1lTjR2aDVPV21KUDRJZzl2V1BQM3gwSEJRbU5EXzRpRWNpZ3FHUmFVd3IzOHBpZ3M?oc=5"
+        },
+        {
+          "name": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVE5fTWlaOEQ3YklVaGVvNU14NVFCdnN1d05ld0pUbXlUa1JKZnA4cEtBWm9hbGxyMjJ5ak00SzEwWWIzd2NoN0xOMTZJREdZZ1pGR1c3ZHR0LVROR2RONVd4SWgxd0NvTXJUYzN0UWo2aEZNel84MTFTS0hjbUExUEJSb2Y1MGc1V2s1T1FfNnotVUFjN1hUQ1dwMC1LRWlSRktYeVd3WGxhczBqWXZPQ09RQ052QTg?oc=5"
         }
       ]
     },
@@ -2418,46 +2458,6 @@
         {
           "name": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9900793/Feds-Williams-There-is-a-great-deal-of-uncertainty-around-AI-investment-outlook.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-18-4c60d6de73b9",
-      "original_title": "FinancialJuice: Fed's Williams: Monetary policy needs to be more restrictive to balance activity",
-      "published_at": "2026-12-18T13:38:03Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Fed's Williams: Monetary policy needs to be more restrictive to balance activity",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9900792/Feds-Williams-Monetary-policy-needs-to-be-more-restrictive-to-balance-activity---CNBC.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9900792/Feds-Williams-Monetary-policy-needs-to-be-more-restrictive-to-balance-activity---CNBC.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-18-8b6023cb2e60",
-      "original_title": "FinancialJuice: Fed's Williams: The 'new thing' for inflation is demand factors",
-      "published_at": "2026-12-18T13:36:58Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Fed's Williams: The 'new thing' for inflation is demand factors",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9900789/Feds-Williams-The-new-thing-for-inflation-is-demand-factors.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9900789/Feds-Williams-The-new-thing-for-inflation-is-demand-factors.aspx?xy=rss"
         }
       ]
     }
