@@ -1,10 +1,480 @@
 {
-  "updated_at_kst": "2026-12-21T14:35:14+09:00",
+  "updated_at_kst": "2026-12-22T00:10:26+09:00",
   "items": [
+    {
+      "stable_id": "2026-12-21-a2740cba044c",
+      "original_title": "[1편] 비트코인의 탄생, 어떻게 돈이 되었나? | 코인 지식 시리즈",
+      "published_at": "2026-12-21T14:38:01Z",
+      "discovery_source": "youtube",
+      "evidence": [
+        {
+          "headline": "[1편] 비트코인의 탄생, 어떻게 돈이 되었나? | 코인 지식 시리즈",
+          "source": "YouTube @새벽에온주호",
+          "snippet": "2009년 1월 3일, 비트코인이 세상에 처음 등장했습니다. 그런데 비트코인의 첫 번째 기록에는 당시 영국 은행의 구제금융에 관한 신문 기사 제목이 남겨져 있었습니다. 사토시 나카모토는 왜 하필 이 기사를 선택했을까요? 그리고 처음에는 시장 가격조차 존재하지 않았던 비트코인은 어떻게 전 세계인이 거래하는 금융 자산으로 성장할 수 있었을까요? 이번 시간에는 2008년 글로벌 금융위기부터 사토시가 공개한 아홉 쪽의 백서, 비트코인에 처음으로 가격이 형성된 과정과 창립자가 사라진 이후의 이야기까지 살펴봅니다. 00:00 비트코인의 첫 블록에 왜 은행 구제 기사가 실렸을까? 05:59 사진처럼 돈도 복사된다면? 이중 지불의 문제 10:34 사토시의 아홉 쪽짜리 백서와 전자서명 14:48 블록체인과 작업증명은 어떻게 장부를 지킬까? 19:50 채굴 보상과 2,100만 개의 발행 한도 24:48 피자 두 판에 비트코인 만 개를 쓴 날 28:51 사토시가 떠난 뒤 누가 비트코인의 규칙을 지킬까? 34:50 개인 간 전자 현금에서 디지털 금으로 #비트코인 #블록체인 #사토시나카모토 #비트코인의탄생 #비트코인역사 #비트코인백서 🔔 구독과 좋아요는 영상 제작에 큰 힘이 됩니다. ⚠️ [면책 조항 / Disclaimer] 본 채널의 모든 콘텐츠는 정보 제공 및 교육을 목적으로 제작되었으며, 투자를 유도하거나 특정 자산의 매수/매도를 권유하지 않습니다. 모든 투자의 판단과 책임은 투자자 본인에게 있음을 명시합니다.",
+          "url": "https://www.youtube.com/watch?v=HRawEizGAMM"
+        }
+      ],
+      "sources": [
+        {
+          "name": "YouTube @새벽에온주호",
+          "url": "https://www.youtube.com/watch?v=HRawEizGAMM"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-21-876209f8c70f",
+      "original_title": "FinancialJuice: Trump: Iran is losing badly and desperate to surrender, or make a deal",
+      "published_at": "2026-12-21T14:31:33Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: Trump: Iran is losing badly and desperate to surrender, or make a deal",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9903276/Trump-Iran-is-losing-badly-and-desperate-to-surrender-or-make-a-deal---Truth-Social.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9903276/Trump-Iran-is-losing-badly-and-desperate-to-surrender-or-make-a-deal---Truth-Social.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-21-806ff967708e",
+      "original_title": "Oil prices advance as Middle East attacks outweigh supply expectations",
+      "published_at": "2026-12-21T14:30:38Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Oil prices advance as Middle East attacks outweigh supply expectations",
+          "source": "Yahoo Finance",
+          "snippet": "Oil prices advance as Middle East attacks outweigh supply expectations &nbsp;&nbsp; Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMVNBSlZuNm42MU1YaVBFQTBDU2VuN3NWUjNocVNkY2lPdEpBOVZOM0hzUWMwWjlUQ3BIU2RjTnNEVEJlY19YNHdTNU1YZEFoNUZPYXZYSG9jOG1BU1RqRXBkNXpIWUVDdlJuRVpVRGVPZVFJZTBBeUQxTnE1aDN0T09TOUNsSTFqbEZLVTNnY3o?oc=5"
+        },
+        {
+          "headline": "Oil prices rise on supply worries stoked by Middle East attacks",
+          "source": "The Business Standard",
+          "snippet": "Oil prices rise on supply worries stoked by Middle East attacks &nbsp;&nbsp; The Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdWNuYnR4MF9ZTi04MXRiT2xPQm9KLTZZUDZmUktIeGh4cmo3bDRJN0xWVzB2dXRsME1PQnhydWlpRHBXZTM4NEkxQVp5Skxzcklta1p1dGdKMlM0bTZSUDZOcTRXYmRtQ3REMUtsZW43dDZ1aGluTDk1NV9GMnhJTjdOODZmd2VBZkdwd2F1SVJxWElnV0FXQzZObw?oc=5"
+        },
+        {
+          "headline": "Oil prices rise as Middle East attacks fuel supply disruption concerns",
+          "source": "NST Online",
+          "snippet": "Oil prices rise as Middle East attacks fuel supply disruption concerns &nbsp;&nbsp; NST Online",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORkdsS1JJLUI2bGh4NFZPS0FxRWNfdWU1M01ySGx2eUtUT1lXQ1Q3UFp5SXRHbWx6Y0NxZEMxYW1zd2lpY05iVzZ0aUNmU0wxQXJxTkg4UkI5SV82RXQ5cFo2WW5TdFlXb094YmFzNVVMYVFuM21URnRLX2NNRU5VWVJyaW44cTNtbTIzWF9VZEE5QmRQVWcwVXBXVlNCSUhGX3dHcENrYVE5X1N3ckJxM0kzRUpTOE3SAbwBQVVfeXFMT243MFNxQXcydGIwWGJBNUIwVDMybWRZVlFUanJHakJJbjhpeGoybFJSX3pBblI3ZG9pM1RMR1pJSFgyNlV3QVNjQ3R1ZTVXSUNTZ3lUTXBnRXdnM3hqUEVLczcwWF9SdXlEcW1BWkJiNnYzU1dpQkk1cWx3R2w2UGZRTlpMbFVWOF9rRGhrQWZ5bGZDb3lYMlRsNWJqekpUaWJ1OWdpVnFLdlNnZEJBTk1QMDgwdE5USk53N0U?oc=5"
+        },
+        {
+          "headline": "Oil prices up as Middle East attacks stoke supply uncertainty",
+          "source": "Fresno Bee",
+          "snippet": "Oil prices up as Middle East attacks stoke supply uncertainty &nbsp;&nbsp; Fresno Bee",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0ya3ZfQUxmR1hFRXdma2tTa0NXOEFSR2NWRmhjUTc2dDFId2xiMVRPcEpFYVliWUtLcXdCd3hnMWNZeGRSTEhrQmcydEt2VEF5THdJMWhuOW9pekpPVlFEdU1nNlJEV0ZWMXUza0xNNDVvc3BzSXVsSjVubW40WEU?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMVNBSlZuNm42MU1YaVBFQTBDU2VuN3NWUjNocVNkY2lPdEpBOVZOM0hzUWMwWjlUQ3BIU2RjTnNEVEJlY19YNHdTNU1YZEFoNUZPYXZYSG9jOG1BU1RqRXBkNXpIWUVDdlJuRVpVRGVPZVFJZTBBeUQxTnE1aDN0T09TOUNsSTFqbEZLVTNnY3o?oc=5"
+        },
+        {
+          "name": "The Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdWNuYnR4MF9ZTi04MXRiT2xPQm9KLTZZUDZmUktIeGh4cmo3bDRJN0xWVzB2dXRsME1PQnhydWlpRHBXZTM4NEkxQVp5Skxzcklta1p1dGdKMlM0bTZSUDZOcTRXYmRtQ3REMUtsZW43dDZ1aGluTDk1NV9GMnhJTjdOODZmd2VBZkdwd2F1SVJxWElnV0FXQzZObw?oc=5"
+        },
+        {
+          "name": "NST Online",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORkdsS1JJLUI2bGh4NFZPS0FxRWNfdWU1M01ySGx2eUtUT1lXQ1Q3UFp5SXRHbWx6Y0NxZEMxYW1zd2lpY05iVzZ0aUNmU0wxQXJxTkg4UkI5SV82RXQ5cFo2WW5TdFlXb094YmFzNVVMYVFuM21URnRLX2NNRU5VWVJyaW44cTNtbTIzWF9VZEE5QmRQVWcwVXBXVlNCSUhGX3dHcENrYVE5X1N3ckJxM0kzRUpTOE3SAbwBQVVfeXFMT243MFNxQXcydGIwWGJBNUIwVDMybWRZVlFUanJHakJJbjhpeGoybFJSX3pBblI3ZG9pM1RMR1pJSFgyNlV3QVNjQ3R1ZTVXSUNTZ3lUTXBnRXdnM3hqUEVLczcwWF9SdXlEcW1BWkJiNnYzU1dpQkk1cWx3R2w2UGZRTlpMbFVWOF9rRGhrQWZ5bGZDb3lYMlRsNWJqekpUaWJ1OWdpVnFLdlNnZEJBTk1QMDgwdE5USk53N0U?oc=5"
+        },
+        {
+          "name": "Fresno Bee",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0ya3ZfQUxmR1hFRXdma2tTa0NXOEFSR2NWRmhjUTc2dDFId2xiMVRPcEpFYVliWUtLcXdCd3hnMWNZeGRSTEhrQmcydEt2VEF5THdJMWhuOW9pekpPVlFEdU1nNlJEV0ZWMXUza0xNNDVvc3BzSXVsSjVubW40WEU?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-21-d5a6ad4e33f8",
+      "original_title": "Strategy buys 1,500 Bitcoin as holdings reach 855,000 BTC",
+      "published_at": "2026-12-21T14:26:21Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Strategy buys 1,500 Bitcoin as holdings reach 855,000 BTC",
+          "source": "Cryptonews.net",
+          "snippet": "Strategy buys 1,500 Bitcoin as holdings reach 855,000 BTC &nbsp;&nbsp; Cryptonews.net",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zRGhCZjIzaDJNcUtWemNfTms5ZVp1LVZTcmprcXNrb05VSHhBdi00UTAyNGxTcF9xQkJ3WWVnWE1fS1dXdVN0RDN0Zmg5WDZCdGw0VWdlMHk?oc=5"
+        },
+        {
+          "headline": "Strategy buys 1,500 Bitcoin as holdings reach 855,000 BTC",
+          "source": "Crypto Briefing",
+          "snippet": "Strategy buys 1,500 Bitcoin as holdings reach 855,000 BTC &nbsp;&nbsp; Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOZmg4cmlnRXBodEoyaWRfaldDUXdFdzhQejZueGhERmJhNURxUE0zN0hFaDh2S21rX2pYMTZjNEVEM3pUdXlQWjk5X2E5UWlLcl9abU9hMGZNU0wwdS1YV2JaM0c0MFlldVZ4My1R?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Cryptonews.net",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zRGhCZjIzaDJNcUtWemNfTms5ZVp1LVZTcmprcXNrb05VSHhBdi00UTAyNGxTcF9xQkJ3WWVnWE1fS1dXdVN0RDN0Zmg5WDZCdGw0VWdlMHk?oc=5"
+        },
+        {
+          "name": "Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOZmg4cmlnRXBodEoyaWRfaldDUXdFdzhQejZueGhERmJhNURxUE0zN0hFaDh2S21rX2pYMTZjNEVEM3pUdXlQWjk5X2E5UWlLcl9abU9hMGZNU0wwdS1YV2JaM0c0MFlldVZ4My1R?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-21-93eecbf7b39a",
+      "original_title": "FinancialJuice: Credit Agricole on USD",
+      "published_at": "2026-12-21T14:23:57Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: Credit Agricole on USD",
+          "source": "FinancialJuice",
+          "snippet": "The USD outperformed its G10 FX peers again last week. US stocks and rates/yields rose in unison in that period, whereas the USD had rather made the most of its inverted relationship to US equities prior to that. In this context, the expected Santa rally going into year-end may thus not necessarily force the USD to take a break, while the usually negative USD seasonality in December is yet to play out. Although FX market participants may still be willing to stick to positive carry positions over a fortnight that usually brings more subdued price action, profit taking on long USD positions may still emerge in the coming days. We may have seen the first glimpse of that in October, as last week’s TIC data showed that international investors were net sellers of US securities for the first time since January, with both Treasuries and equities experiencing net outflows. That coincided with the USD taking a breather that month following the steep rebound of September. The next report could thus be more closely scrutinised to see how foreign investors have reacted to the dip in equities, while Anthropic’s record IPO still likely attracted strong interest from overseas buyers. A strong USD and concerns over the AI cycle may nonetheless reduce somewhat the external appeal of US assets, as just a lasting slowdown in inflows could be enough to weigh on the USD in the coming months. Aside from keeping a very close eye on other asset classes, a very light US calendar for the week ahead should not offer much distraction to the USD, with the PCE report for November being the main highlight on Wednesday.",
+          "url": "https://www.financialjuice.com/News/9903272/Credit-Agricole-on-USD---FJElite.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9903272/Credit-Agricole-on-USD---FJElite.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-21-61f2931c2925",
+      "original_title": "FinancialJuice: MUFG: Yields still the top threat to AI sentiment",
+      "published_at": "2026-12-21T14:19:01Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: MUFG: Yields still the top threat to AI sentiment",
+          "source": "FinancialJuice",
+          "snippet": "The US dollar remains stronger against all other G10 currencies on a month-to-date basis with the FOMC rate hike in December and a signal of more to come keeping US Treasury bond yields elevated with the 10-year yield trading close to the 5.00% level. The positive close for US equities on Friday has helped extend the favourable risk sentiment to Asian trading today helped by positive news last week from Anthropic, Apple and Samsung Electronics. The pessimism has given way for now and even the news of the US Senate passing legislation that will tighten chip export controls has failed to alter the renewed positive sentiment. It has been described as the strongest package of export control measures of all time. The package, aimed at China, will be put to the House under a fast-track approach, requiring a two-thirds majority underlining the support for curtailing China’s access to Al-related technologies. Certain chip-related stocks in Asia fell on the news but it wasn’t enough to undermine overall confidence. The key though for sustained positive AI sentiment will be indications that financing flows are being maintained. That could certainly prove more challenging given the elevated level of rates.",
+          "url": "https://www.financialjuice.com/News/9903271/MUFG-Yields-still-the-top-threat-to-AI-sentiment---FJElite.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9903271/MUFG-Yields-still-the-top-threat-to-AI-sentiment---FJElite.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-21-eb54e1d5f2ae",
+      "original_title": "FinancialJuice: EU Commission Spokesperson: EU, UK agree to two-year flexibility for trade in EVs and batteries to avoid tariffs",
+      "published_at": "2026-12-21T14:16:43Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: EU Commission Spokesperson: EU, UK agree to two-year flexibility for trade in EVs and batteries to avoid tariffs",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9903260/EU-Commission-Spokesperson-EU-UK-agree-to-two-year-flexibility-for-trade-in-EVs-and-batteries-to-avoid-tariffs.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9903260/EU-Commission-Spokesperson-EU-UK-agree-to-two-year-flexibility-for-trade-in-EVs-and-batteries-to-avoid-tariffs.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-21-22ecc8b69a7b",
+      "original_title": "FinancialJuice: OpenAI: GPT-Ada meets critical threshold for cybersecurity, high thresholds for biological and chemical capabilities and AI self-improvement.",
+      "published_at": "2026-12-21T13:50:08Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: OpenAI: GPT-Ada meets critical threshold for cybersecurity, high thresholds for biological and chemical capabilities and AI self-improvement.",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9903239/OpenAI-GPT-Ada-meets-critical-threshold-for-cybersecurity-high-thresholds-for-biological-and-chemical-capabilities-and-AI-self-improvement.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9903239/OpenAI-GPT-Ada-meets-critical-threshold-for-cybersecurity-high-thresholds-for-biological-and-chemical-capabilities-and-AI-self-improvement.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-21-fffa90c952f8",
+      "original_title": "FinancialJuice: OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI",
+      "published_at": "2026-12-21T13:47:17Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9903221/OpenAI-Anthropic-float-multi-million-dollar-deals-for-unreleased-frontier-AI---Axios.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9903221/OpenAI-Anthropic-float-multi-million-dollar-deals-for-unreleased-frontier-AI---Axios.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-21-579d6c2f2ba2",
+      "original_title": "What Every Past Bitcoin Bear Market Says About the Next 12 Months",
+      "published_at": "2026-12-21T13:21:02Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "What Every Past Bitcoin Bear Market Says About the Next 12 Months",
+          "source": "The Globe and Mail",
+          "snippet": "What Every Past Bitcoin Bear Market Says About the Next 12 Months &nbsp;&nbsp; The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOM0JrV05SM21pclJxcnZmYnBfd2dNVWstXzhPM1g0NS12T1ZTUGRLaC1nVjZ0TktzR1JJcmM2VVdjNUxUNzQ2aWI4aHlhUHRIaDJBRzRJb1RyWFZOVElwRlBzZ0MzSTBPUjJHVWdMM21vcHM1a2JEVzhvLW4zVC1OQVJ3X1ZOems1UzdRMF9DUEdTQ2h4Rkk2cGlMT3B5eHBWZlVGWE50WURWZ1FIc3BFOTlqMWNGOW82OHR1ZTN6QUI5V1ZQd2Rld0czVlRKUlJOdXRpZ0Z4U2pRa1hCaEEycHVhWWk?oc=5"
+        },
+        {
+          "headline": "What Every Past Bitcoin Bear Market Says About the Next 12 Months",
+          "source": "24/7 Wall St.",
+          "snippet": "What Every Past Bitcoin Bear Market Says About the Next 12 Months &nbsp;&nbsp; 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSElZbnZYczhMTGZrZkpFQWFlb2lTZUxMeVpJbGQ3djFsajVDdnFRMmplYzRyNDlJWVhnUnBLc0tteUR2X3VHSE0yaFJOcUl1bVh6V0pZYlZ1Ml82N1VUeEQ1VFdGb21meUw1LVBXcUJfSWQwcEJudjY1Vk5EaWJEVWpkTXFTVGZVUFFFVDJPcUpXRlVPRjVFQjU3Y1lHdmFkNmlpSFk1RHR0bmpkUFE?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOM0JrV05SM21pclJxcnZmYnBfd2dNVWstXzhPM1g0NS12T1ZTUGRLaC1nVjZ0TktzR1JJcmM2VVdjNUxUNzQ2aWI4aHlhUHRIaDJBRzRJb1RyWFZOVElwRlBzZ0MzSTBPUjJHVWdMM21vcHM1a2JEVzhvLW4zVC1OQVJ3X1ZOems1UzdRMF9DUEdTQ2h4Rkk2cGlMT3B5eHBWZlVGWE50WURWZ1FIc3BFOTlqMWNGOW82OHR1ZTN6QUI5V1ZQd2Rld0czVlRKUlJOdXRpZ0Z4U2pRa1hCaEEycHVhWWk?oc=5"
+        },
+        {
+          "name": "24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSElZbnZYczhMTGZrZkpFQWFlb2lTZUxMeVpJbGQ3djFsajVDdnFRMmplYzRyNDlJWVhnUnBLc0tteUR2X3VHSE0yaFJOcUl1bVh6V0pZYlZ1Ml82N1VUeEQ1VFdGb21meUw1LVBXcUJfSWQwcEJudjY1Vk5EaWJEVWpkTXFTVGZVUFFFVDJPcUpXRlVPRjVFQjU3Y1lHdmFkNmlpSFk1RHR0bmpkUFE?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-21-9b936b64dac5",
+      "original_title": "Gold falls on hawkish Fed rate outlook ahead of US inflation data",
+      "published_at": "2026-12-21T13:18:25Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Gold falls on hawkish Fed rate outlook ahead of US inflation data",
+          "source": "Reuters",
+          "snippet": "Gold falls on hawkish Fed rate outlook ahead of US inflation data &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5"
+        },
+        {
+          "headline": "Gold slips on hawkish Fed rate outlook ahead of US inflation data",
+          "source": "Crypto Briefing",
+          "snippet": "Gold slips on hawkish Fed rate outlook ahead of US inflation data &nbsp;&nbsp; Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX0FVeWwzUEt4TUNFYmZtbjd3S2dTZHljOFpOY01KSDZUQXRNZzJWN0JQNUpvZDN2Ui0yeU5nNXhaY1podWN3ejlkNUNtOFhRcHNCY3F6QkxCR0FiSVNrZmNFbFZXbjJWQVFuVlFaN1BPQVVBbllTVVBCUlFqRkZTZzBKTkRpLWFGQ0tYcWVTVlNnRUNVbjNPWA?oc=5"
+        },
+        {
+          "headline": "Gold slips on hawkish Fed rate outlook ahead of US inflation data",
+          "source": "TradingView",
+          "snippet": "Gold slips on hawkish Fed rate outlook ahead of US inflation data &nbsp;&nbsp; TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMHZ3UTd2dmpONE5OR3dhenFDVHhvemxHV1p3U0lJd1pRUlFkR0Y3OENWX0tRZ3A2ZmVzZXVoUUJiRVgzX3Y4RnBTRjdtNHlfSE16ZEtWdWpLX1RVTkVndFVSNkdoa2tieWtIZ01FSmRQcHNBUVBOX2VzZkJneDFOQUlLQmVQU1ByMGp2clY2clpfb2F2dFVSSGZvUTZfaUpXNzNqUzkzNkN4VnVHVzJoOWNsTGg5V1NtOVk5UjFBUVF0WGFvVlZrc2x2V0RjU0xB?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5"
+        },
+        {
+          "name": "Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX0FVeWwzUEt4TUNFYmZtbjd3S2dTZHljOFpOY01KSDZUQXRNZzJWN0JQNUpvZDN2Ui0yeU5nNXhaY1podWN3ejlkNUNtOFhRcHNCY3F6QkxCR0FiSVNrZmNFbFZXbjJWQVFuVlFaN1BPQVVBbllTVVBCUlFqRkZTZzBKTkRpLWFGQ0tYcWVTVlNnRUNVbjNPWA?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMHZ3UTd2dmpONE5OR3dhenFDVHhvemxHV1p3U0lJd1pRUlFkR0Y3OENWX0tRZ3A2ZmVzZXVoUUJiRVgzX3Y4RnBTRjdtNHlfSE16ZEtWdWpLX1RVTkVndFVSNkdoa2tieWtIZ01FSmRQcHNBUVBOX2VzZkJneDFOQUlLQmVQU1ByMGp2clY2clpfb2F2dFVSSGZvUTZfaUpXNzNqUzkzNkN4VnVHVzJoOWNsTGg5V1NtOVk5UjFBUVF0WGFvVlZrc2x2V0RjU0xB?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-21-54630163f50b",
+      "original_title": "FinancialJuice: BitGo: Plans to introduce automated migration in Q1 2027 to help clients move bitcoin away from addresses with exposed public keys",
+      "published_at": "2026-12-21T13:04:01Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: BitGo: Plans to introduce automated migration in Q1 2027 to help clients move bitcoin away from addresses with exposed public keys",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9903176/BitGo-Plans-to-introduce-automated-migration-in-Q1-2027-to-help-clients-move-bitcoin-away-from-addresses-with-exposed-public-keys.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9903176/BitGo-Plans-to-introduce-automated-migration-in-Q1-2027-to-help-clients-move-bitcoin-away-from-addresses-with-exposed-public-keys.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-21-362930176178",
+      "original_title": "FinancialJuice: Strategy buys 1,500 bitcoin for aggregate purchase price $68.3m.",
+      "published_at": "2026-12-21T13:01:34Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: Strategy buys 1,500 bitcoin for aggregate purchase price $68.3m.",
+          "source": "FinancialJuice",
+          "snippet": "Average purchase price $45,551 December 14 to December 20",
+          "url": "https://www.financialjuice.com/News/9903166/Strategy-buys-1500-bitcoin-for-aggregate-purchase-price-683m.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9903166/Strategy-buys-1500-bitcoin-for-aggregate-purchase-price-683m.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-21-13049d0ff326",
+      "original_title": "FinancialJuice: Secured Overnight Financing Rate 4.18% December 18 vs 4.17% December 17.",
+      "published_at": "2026-12-21T12:59:49Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: Secured Overnight Financing Rate 4.18% December 18 vs 4.17% December 17.",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9903165/Secured-Overnight-Financing-Rate-418-December-18-vs-417-December-17.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9903165/Secured-Overnight-Financing-Rate-418-December-18-vs-417-December-17.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-21-77d3bb0027c9",
+      "original_title": "Refinery Attacks Force Russia to Cut Oil Output to 23-Year Low",
+      "published_at": "2026-12-21T12:57:48Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Refinery Attacks Force Russia to Cut Oil Output to 23-Year Low",
+          "source": "Bloomberg.com",
+          "snippet": "Refinery Attacks Force Russia to Cut Oil Output to 23-Year Low &nbsp;&nbsp; Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY3NWZ2lmZEdUemNWNWNXZzFZOHVVUzJaTVpFWTlpZnJmZndBMGp2cmptbjZHTWgzd3J4eTZ1bHJ4TVZYLWhsa21KdzZiNnZmdmZNd2VkbjJjeV9Rd0VqcDFYdmFSbGllX1lwdzR4VXRwVU8zbzNTLTlEdmdZbi0ycE41WVg5cHZTQzVwb1pMNkEyNG5ZR200T2cyNmJmSkRBVXh1cTdWQ3QybmhxQ1RQOEx5NA?oc=5"
+        },
+        {
+          "headline": "Ukraine refinery attacks reportedly cut Russian oil output to 23-year low",
+          "source": "Crypto Briefing",
+          "snippet": "Ukraine refinery attacks reportedly cut Russian oil output to 23-year low &nbsp;&nbsp; Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNWZxM3p0Mm4xRWNnMkpLNy1EUjBHbi1zbUs1NTRsSnQyQzhFM0JfV3BNTUE0QzRvbkpHdnByRFduMGJsa1UwenZwSVJDUG95cXJ5ZmtDRzdCXzVZME5HaDQ3NFFqREpady1JVF9sQUtGSkQ2dTdZUHBHOEtQMUtZU3NmcTduSW9va3ViZVFMQl82bVQ4RHRZZFRhNDRIVE5wQVVZ?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY3NWZ2lmZEdUemNWNWNXZzFZOHVVUzJaTVpFWTlpZnJmZndBMGp2cmptbjZHTWgzd3J4eTZ1bHJ4TVZYLWhsa21KdzZiNnZmdmZNd2VkbjJjeV9Rd0VqcDFYdmFSbGllX1lwdzR4VXRwVU8zbzNTLTlEdmdZbi0ycE41WVg5cHZTQzVwb1pMNkEyNG5ZR200T2cyNmJmSkRBVXh1cTdWQ3QybmhxQ1RQOEx5NA?oc=5"
+        },
+        {
+          "name": "Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNWZxM3p0Mm4xRWNnMkpLNy1EUjBHbi1zbUs1NTRsSnQyQzhFM0JfV3BNTUE0QzRvbkpHdnByRFduMGJsa1UwenZwSVJDUG95cXJ5ZmtDRzdCXzVZME5HaDQ3NFFqREpady1JVF9sQUtGSkQ2dTdZUHBHOEtQMUtZU3NmcTduSW9va3ViZVFMQl82bVQ4RHRZZFRhNDRIVE5wQVVZ?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-21-87139aa5a4f5",
+      "original_title": "3 Token Unlocks to Watch in the Fourth Week of December 2026",
+      "published_at": "2026-12-21T12:49:01Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "3 Token Unlocks to Watch in the Fourth Week of December 2026",
+          "source": "CryptoRank",
+          "snippet": "3 Token Unlocks to Watch in the Fourth Week of December 2026 &nbsp;&nbsp; CryptoRank",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMWVnc3Z6UmhsWlB0LTVCOFJ0ZEpieXF2UE1uc1h2WUgwSzlaVjRwVHNVbFY1eFdHZWFhZlE0N1p6UHdNTy1tcGR4Y2QweWNCbXQxVHJHOGVLcjVGNmFTZjlrN2huemtXV0VyRndTZHJoUmdnTjZsaFN5cnNkQWFwVVFaLXA2czQ?oc=5"
+        },
+        {
+          "headline": "3 Token Unlocks to Watch in the Fourth Week of December 2026",
+          "source": "BeInCrypto",
+          "snippet": "3 Token Unlocks to Watch in the Fourth Week of December 2026 &nbsp;&nbsp; BeInCrypto",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xXzdUOWZEaW5ubVVsUVBSLW1iSW1lU3ZNbEpURkJQTTVuWVlUT2NkTjI4NWRPUmd1NVBGb245b1NtS3ZleHlZV0NubVptdDg3VTBQcTQ1bHlQSjFYcTh5cWN6RGxNM3BsLUZoVDRNRXozRVRz?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "CryptoRank",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMWVnc3Z6UmhsWlB0LTVCOFJ0ZEpieXF2UE1uc1h2WUgwSzlaVjRwVHNVbFY1eFdHZWFhZlE0N1p6UHdNTy1tcGR4Y2QweWNCbXQxVHJHOGVLcjVGNmFTZjlrN2huemtXV0VyRndTZHJoUmdnTjZsaFN5cnNkQWFwVVFaLXA2czQ?oc=5"
+        },
+        {
+          "name": "BeInCrypto",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xXzdUOWZEaW5ubVVsUVBSLW1iSW1lU3ZNbEpURkJQTTVuWVlUT2NkTjI4NWRPUmd1NVBGb245b1NtS3ZleHlZV0NubVptdDg3VTBQcTQ1bHlQSjFYcTh5cWN6RGxNM3BsLUZoVDRNRXozRVRz?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-21-11900393e639",
+      "original_title": "Oil prices stable as caution remains over Middle East backdrop",
+      "published_at": "2026-12-21T12:22:28Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Oil prices stable as caution remains over Middle East backdrop",
+          "source": "Reuters",
+          "snippet": "Oil prices stable as caution remains over Middle East backdrop &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5"
+        },
+        {
+          "headline": "Oil stable as caution remains over Middle East backdrop",
+          "source": "Yahoo! Finance Canada",
+          "snippet": "Oil stable as caution remains over Middle East backdrop &nbsp;&nbsp; Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUl9RUjJ0RFRVNkhpTGtyUWpVM3dvMmFINTBSNG5hbEdfOWc4NWllQzNWYlA1SERPVi1Ga2pCRkFWaF95TzRWOTI0RFB6Z2t3QWFLX0RHc0J0eGx5VVhKdl9NZG9FbnYwOVNNOHpwc0ViUExmaHczU0JSN05TZk03X3dyTWxEaGM?oc=5"
+        },
+        {
+          "headline": "Oil stable as caution remains over Middle East backdrop - KELO-AM",
+          "source": "KELO-AM",
+          "snippet": "Oil stable as caution remains over Middle East backdrop &nbsp;&nbsp; KELO-AM",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUkpqazEydEMyRklQSDcyeTVOTTFOdF9Ka183Wm10TjNBUEhoSUFoUExWVVotbjNsSnVhNTdtRVdPa1A0WHcxUXh6QVBUVE9hQTJ3QnhKLVoxbEc3eWpkSlRjR2RadEtRTnB0YUViWGcyQ2QzcGItcllWVGNrTzdmVks1elBKX19lR3FTS3o0UWkwaHh2WVZN?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5"
+        },
+        {
+          "name": "Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUl9RUjJ0RFRVNkhpTGtyUWpVM3dvMmFINTBSNG5hbEdfOWc4NWllQzNWYlA1SERPVi1Ga2pCRkFWaF95TzRWOTI0RFB6Z2t3QWFLX0RHc0J0eGx5VVhKdl9NZG9FbnYwOVNNOHpwc0ViUExmaHczU0JSN05TZk03X3dyTWxEaGM?oc=5"
+        },
+        {
+          "name": "KELO-AM",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUkpqazEydEMyRklQSDcyeTVOTTFOdF9Ka183Wm10TjNBUEhoSUFoUExWVVotbjNsSnVhNTdtRVdPa1A0WHcxUXh6QVBUVE9hQTJ3QnhKLVoxbEc3eWpkSlRjR2RadEtRTnB0YUViWGcyQ2QzcGItcllWVGNrTzdmVks1elBKX19lR3FTS3o0UWkwaHh2WVZN?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-21-56694641154a",
+      "original_title": "ECB's Santos Pereira says inflation's second-round effects are contained",
+      "published_at": "2026-12-21T12:22:06Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "ECB's Santos Pereira says inflation's second-round effects are contained",
+          "source": "Reuters",
+          "snippet": "ECB's Santos Pereira says inflation's second-round effects are contained &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdTJzM21GZHJoRUdwMVZVYnpubkR5RWlZbUZ6TEdlRC1pU29qT3o5ekswYlVET21SVDYwS2lHc2xYaGRjTm1HSExHdnpHVWxaQjZweUZWS2hZSk5IM0ctY2ctUE0tdjNQRkdGSVV2U3FISl84V2JtWHVRMGViYm45N1pXaFVVcDRyQnRTOGdnVG9xT1k0UWg1S0tqUFgzclF4QVp6dFVEM25YWHRBa0ZHaTh3RDZ2QkRlUlBVMEJ3?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdTJzM21GZHJoRUdwMVZVYnpubkR5RWlZbUZ6TEdlRC1pU29qT3o5ekswYlVET21SVDYwS2lHc2xYaGRjTm1HSExHdnpHVWxaQjZweUZWS2hZSk5IM0ctY2ctUE0tdjNQRkdGSVV2U3FISl84V2JtWHVRMGViYm45N1pXaFVVcDRyQnRTOGdnVG9xT1k0UWg1S0tqUFgzclF4QVp6dFVEM25YWHRBa0ZHaTh3RDZ2QkRlUlBVMEJ3?oc=5"
+        }
+      ]
+    },
     {
       "stable_id": "2026-12-21-3fd9d207cded",
       "original_title": "Oil Extends Advance as Iran Steps Up Tanker Attacks in Mideast",
-      "published_at": "2026-12-21T05:24:00Z",
+      "published_at": "2026-12-21T11:52:46Z",
       "discovery_source": "news",
       "evidence": [
         {
@@ -28,6 +498,246 @@
         {
           "name": "The Business Times",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdlh2SFdwOHRVeEtyWEpqVUhadGhOVktsLVdkam01ZUdJZ0V3MWxhdlJ2NWJxdndaa0dnTS1KQXJUWERXRy0zZGJEZmxDMTlFM2xYSUQydVdqTTVCYnR2cE9vcmszX3ZpU2ktT2NicndRc1NVWm5aODlfT0JUYXJwWktOcDhSS183NWJiUjZ2SzdDdkFsLTBIdW9VRFNWMncxcjA1dEdNY3ZXTmxwN3ZxVEVPOTd1ODZzWXJEejBWcjA?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-21-21990b5ac8e4",
+      "original_title": "FinancialJuice: ECB's Pereira: Inflation has risen more than expected, although second-round effects remain contained.",
+      "published_at": "2026-12-21T11:49:39Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: ECB's Pereira: Inflation has risen more than expected, although second-round effects remain contained.",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9903101/ECBs-Pereira-Inflation-has-risen-more-than-expected-although-second-round-effects-remain-contained.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9903101/ECBs-Pereira-Inflation-has-risen-more-than-expected-although-second-round-effects-remain-contained.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-21-c3dbf7f9d75c",
+      "original_title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
+      "published_at": "2026-12-21T11:40:16Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
+          "source": "Reuters",
+          "snippet": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-21-abff4165b5d4",
+      "original_title": "FinancialJuice: Iran's IRGC: We will soon break US naval blockade",
+      "published_at": "2026-12-21T11:02:09Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: Iran's IRGC: We will soon break US naval blockade",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9903043/Irans-IRGC-We-will-soon-break-US-naval-blockade---Fars.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9903043/Irans-IRGC-We-will-soon-break-US-naval-blockade---Fars.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-21-d684c1af148e",
+      "original_title": "Three US Economic Events Could Move Bitcoin Before Christmas",
+      "published_at": "2026-12-21T10:29:18Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Three US Economic Events Could Move Bitcoin Before Christmas",
+          "source": "TradingView",
+          "snippet": "Three US Economic Events Could Move Bitcoin Before Christmas &nbsp;&nbsp; TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcTZ0eTdLcWYyWWRFblRSekF3VjdxV3JGQXVjZDNPa3ZucWRrbFFqbjVEY3NrWVhsSDVLZmJIZEFRU0VrdVBvZHhaSWVwdjhoTU90YVFpdDN0N3p4ZzNEVDBtR2tpWnI5WjlVZUwxY0NBNlU5SjNiendtbDFjRGpaUnRJVUE0eEt6cmJjWV9jOUdobDViaFlDbkw3MWpKWjgySXM5MmhPMnJPWXozYlR6WGxFdWQyeG5CUGF0bmtNTkg?oc=5"
+        },
+        {
+          "headline": "Christmas Week Economic Events That Could Move Bitcoin and Stocks",
+          "source": "Coinpedia",
+          "snippet": "Christmas Week Economic Events That Could Move Bitcoin and Stocks &nbsp;&nbsp; Coinpedia",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWkhuMHhKcmpxSUxOWXI2eTl1U3BTMmJmNVpTT0h1bjAtRU1qbDR2VTkwLWJNa3FGc0xKX3NieWtZenpPOUlod01hXzM4dVBFRFFheTEtdEI0bWdMSDFkOTFhdkh4TVQ5TE55TnR0SThWMjVyQ1lKLVJnc2JtaUt5ZW5GX3dDdXpPOEo5aThXbVk3dWY1NkNNZNIBngFBVV95cUxNeDUzZHQxVEFtaWN3RUJOa0JZS09USWdkOURzRnpMRnFVUGRyV0Zpd1BjZzV2YTM3dFVKS2R3dnlsSV9RTUI4MUJCM0lQSll6clZ2SmcxTVIyQWh0Wlk2Qk5kc0ZCbFJoZDBVb19UMU9hbV8ydFhaVnJHWDcxaXVtV2VET1o2V3hzREhpQTZGS1ZlOGFqZjVUMUkyTTFadw?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcTZ0eTdLcWYyWWRFblRSekF3VjdxV3JGQXVjZDNPa3ZucWRrbFFqbjVEY3NrWVhsSDVLZmJIZEFRU0VrdVBvZHhaSWVwdjhoTU90YVFpdDN0N3p4ZzNEVDBtR2tpWnI5WjlVZUwxY0NBNlU5SjNiendtbDFjRGpaUnRJVUE0eEt6cmJjWV9jOUdobDViaFlDbkw3MWpKWjgySXM5MmhPMnJPWXozYlR6WGxFdWQyeG5CUGF0bmtNTkg?oc=5"
+        },
+        {
+          "name": "Coinpedia",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWkhuMHhKcmpxSUxOWXI2eTl1U3BTMmJmNVpTT0h1bjAtRU1qbDR2VTkwLWJNa3FGc0xKX3NieWtZenpPOUlod01hXzM4dVBFRFFheTEtdEI0bWdMSDFkOTFhdkh4TVQ5TE55TnR0SThWMjVyQ1lKLVJnc2JtaUt5ZW5GX3dDdXpPOEo5aThXbVk3dWY1NkNNZNIBngFBVV95cUxNeDUzZHQxVEFtaWN3RUJOa0JZS09USWdkOURzRnpMRnFVUGRyV0Zpd1BjZzV2YTM3dFVKS2R3dnlsSV9RTUI4MUJCM0lQSll6clZ2SmcxTVIyQWh0Wlk2Qk5kc0ZCbFJoZDBVb19UMU9hbV8ydFhaVnJHWDcxaXVtV2VET1o2V3hzREhpQTZGS1ZlOGFqZjVUMUkyTTFadw?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-21-92caaf48f681",
+      "original_title": "FinancialJuice: Goldman Sachs: Germany",
+      "published_at": "2026-12-21T09:59:17Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: Goldman Sachs: Germany",
+          "source": "FinancialJuice",
+          "snippet": "Despite this year’s energy-driven inflation surge, German collective wage agreements show no acceleration. Settlements reached since March—covering more than 8 million employees, or roughly 20% of total employment—typically run for two years or more and have averaged 2.5% or less annualised, sitting at or below the lower bound consistent with 2% inflation. Multi-year contracts anchor negotiated pay next year, with over 60% of covered employees locked into active agreements through end-2027. After a modest pickup towards 3% in 2027H1, our wage tracker projects negotiated wage growth to ease to 2.2%yoy in 2027Q4 if upcoming deals match recent agreements—and to remain moderate at 2.6%yoy even if new settlements land 1pp higher, in line with recent Indeed posted wage growth. In contrast to slower negotiated pay, effective wage growth remained firm at 4.1%yoy in 2026Q3, pushing up wage drift—the gap between effective and negotiated pay growth—from 0.2pp in late 2025 to 1.7pp. Because wage drift typically rises when labour markets are tight, this pickup appears puzzling given loose labour conditions and a materially negative output gap. Evaluating four potential drivers, we find that firmer labour utilisation (stabilising hours per employee) and elevated severance payouts amid manufacturing downsizing each explain roughly one-third of recent wage drift, leaving one-third unexplained. By contrast, sectoral composition shifts and January’s 8% minimum wage hike show no material impact on aggregate drift. Because severance-led drift reflects downsizing rather than overheating, it is unlikely to prove inflationary and should subside as manufacturing stabilises and one-off payouts normalise. Combined with subdued negotiated pay growth from 2027H2, Germany’s labour market thus impli",
+          "url": "https://www.financialjuice.com/News/9902986/Goldman-Sachs-Germany---FJElite.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9902986/Goldman-Sachs-Germany---FJElite.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-21-492f43852b4a",
+      "original_title": "Two vessels hit by unknown projectiles in Strait of Hormuz, causing fires",
+      "published_at": "2026-12-21T06:34:14Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Two vessels hit by unknown projectiles in Strait of Hormuz, causing fires",
+          "source": "The Jerusalem Post",
+          "snippet": "Two vessels hit by unknown projectiles in Strait of Hormuz, causing fires &nbsp;&nbsp; The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1X3RqcDR4M3BUUmxJZ0taV0p0RmUyZDMyTnVfdk9wVnlsR2FROW13ZkYtWHVsTHlVNTROTnd5RS02bXk1a3pVWmxRS1dBQ29mMGpleHk2UENsQ2Jh?oc=5"
+        },
+        {
+          "headline": "What happened in the Strait of Hormuz? Two ships hit by projectiles, fires reported",
+          "source": "Nacionale",
+          "snippet": "What happened in the Strait of Hormuz? Two ships hit by projectiles, fires reported &nbsp;&nbsp; Nacionale",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMUJzZ2lpVTh3Y1BOMU9NbDdGUWNSOVJiUm10TF9feEhCelJ5ZGJ4elJKUXNzSHh2VDhESUE2VTB1emVtOWtxNmRJOFZtR1J2OUpqNFBrYjZBX2dFbWlSNml0UFZleF8ybURBTkRxTFNrMnU4a0cwYnNfSmdUSFNZOWlkeVZkZmZNRUxleXE4VXZKS1RwZDJIN0I4cUlWY1RUM2RaSA?oc=5"
+        },
+        {
+          "headline": "Two Vessels Struck By Projectiles In Strait Of Hormuz",
+          "source": "gCaptain",
+          "snippet": "Two Vessels Struck By Projectiles In Strait Of Hormuz &nbsp;&nbsp; gCaptain",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVVQ4WGRCMWVIUlJBc0VGS3VYbzBPQk5uSy1NOTBMRnY5bHBZWlpzYlZ5ZzR1WFNLMm9fTDc2ekFZUjVzblFHd3JIdjFlN1VGODM0azF2SjdPSkdJOEdUXzlwY0Fac2E3VTdWMWFUeTdRMzhuM0tVWnZFWVVXZWFEZw?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1X3RqcDR4M3BUUmxJZ0taV0p0RmUyZDMyTnVfdk9wVnlsR2FROW13ZkYtWHVsTHlVNTROTnd5RS02bXk1a3pVWmxRS1dBQ29mMGpleHk2UENsQ2Jh?oc=5"
+        },
+        {
+          "name": "Nacionale",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMUJzZ2lpVTh3Y1BOMU9NbDdGUWNSOVJiUm10TF9feEhCelJ5ZGJ4elJKUXNzSHh2VDhESUE2VTB1emVtOWtxNmRJOFZtR1J2OUpqNFBrYjZBX2dFbWlSNml0UFZleF8ybURBTkRxTFNrMnU4a0cwYnNfSmdUSFNZOWlkeVZkZmZNRUxleXE4VXZKS1RwZDJIN0I4cUlWY1RUM2RaSA?oc=5"
+        },
+        {
+          "name": "gCaptain",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVVQ4WGRCMWVIUlJBc0VGS3VYbzBPQk5uSy1NOTBMRnY5bHBZWlpzYlZ5ZzR1WFNLMm9fTDc2ekFZUjVzblFHd3JIdjFlN1VGODM0azF2SjdPSkdJOEdUXzlwY0Fac2E3VTdWMWFUeTdRMzhuM0tVWnZFWVVXZWFEZw?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-21-ccd009e4aea4",
+      "original_title": "FinancialJuice: SNB Interest Rate Probabilities",
+      "published_at": "2026-12-21T06:22:17Z",
+      "discovery_source": "financialjuice",
+      "evidence": [
+        {
+          "headline": "FinancialJuice: SNB Interest Rate Probabilities",
+          "source": "FinancialJuice",
+          "snippet": "",
+          "url": "https://www.financialjuice.com/News/9902799/SNB-Interest-Rate-Probabilities.aspx?xy=rss"
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9902799/SNB-Interest-Rate-Probabilities.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-21-b3dccadd9d3d",
+      "original_title": "Gold holds steady as markets await inflation data for Fed rate clues",
+      "published_at": "2026-12-21T06:16:00Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Gold holds steady as markets await inflation data for Fed rate clues",
+          "source": "TradingView",
+          "snippet": "Gold holds steady as markets await inflation data for Fed rate clues &nbsp;&nbsp; TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUkhDdUlaM1ZpLW1BRXVEQXdzTUFBMnJGWTFQeHdWNXpaUWtMYk5GbE8yVGctZDdUN3lYY2pzQmdHZ2N0UlpIRVJncHBwanp4Q1QtNzZoNkxyZDl0aTcyb3h4eE1YLTJkTl9qYlZUTUpMX2hVUC1rREpNeUprU29MTzQ2TXFIdmFpRjFRMVNqTnNpM09KZlloejhXOG02YklKc3M2d0FXVVA0ZEhvZWppTWtDTFVudXZGcnl4cWx3S0huNzl1TTR4Qk9SOG51TXI5U01sZg?oc=5"
+        },
+        {
+          "headline": "Gold muted as markets await inflation data for Fed rate clues",
+          "source": "The Edge Malaysia",
+          "snippet": "Gold muted as markets await inflation data for Fed rate clues &nbsp;&nbsp; The Edge Malaysia",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9PMkNEQkRLY2kwdDZpeVJYdExVQ0p5TU5kMzdmMWNqMEttcVVBUFJjV0pGS0M2UVBleVp3VTlrblhUbVZjTXJDb0I5dzQ3MmZv?oc=5"
+        },
+        {
+          "headline": "Gold holds steady as markets await inflation data for Fed rate clues",
+          "source": "The Business Times",
+          "snippet": "Gold holds steady as markets await inflation data for Fed rate clues &nbsp;&nbsp; The Business Times",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMVc1VTFPQ0pqczU1bGVpWHFjcnE2cUMtTVFySDlnclN3ZjhBbGxqQXlvN204UTVqd3BVd3BXYlhTQUtrQ0VfVklLOEgyWkY2bEZPcHFDSmFJRmRiTE9iVUh0Z0E3LVg2THZXM0lXZFg2QTYwODIxdEVycmRDbWEzeDNOR0xoUkZMVENTdjRrWUM4R1ozMk1oU3FzU0dYYlNvdFh0bTNTWjFQOUtXb1dFNV91R0gtWEszYmlva3U1OFNER3BEVnlvS3VyUQ?oc=5"
+        },
+        {
+          "headline": "Gold rises as markets await US inflation data for Fed rate clues",
+          "source": "NST Online",
+          "snippet": "Gold rises as markets await US inflation data for Fed rate clues &nbsp;&nbsp; NST Online",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVmcyS0FNYmM3SjNUTlh6WWY0c2JsUHhkYU1VcVhUTi0ya1lOZFVZdUZjOEFnZk5MMnFCLXk4WGJha3RKT05ZY3JpVXJoZml2dmRJV2FjOW83VHZFZnN4dkduM2VxMXZiNUZYOVRnbldRZ295NG04OE9RSDRfRW9XT1V1OXRGSlYydEVMLVJwNmd6Ym9POXc0b29LamxuZTNuODc5dkl0cTYzRFJlX19xSGRNeS01Z9IBuwFBVV95cUxPb1o2RUpqS1lhY0dVQWNYUEJ5cXRsYVR0WjRJajB2NXBOZHJYbUlZTmJsWHQzSXI1MUI1dzhMMGFtZ0dSVHQzNmVtLXZTZFg4eURzT3ZfMkhWdnZUMTFzdnNlaEV4Wi1RTVpKUG56SlFjamNmalJac3dsM3FmMnpEcm1VREFSY0ZFT09QdzljajA5THdDNjllajdIWXFIblhIcE5Rc012cVF1b3h6YVd0ZkYwZkFuM192bW5J?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUkhDdUlaM1ZpLW1BRXVEQXdzTUFBMnJGWTFQeHdWNXpaUWtMYk5GbE8yVGctZDdUN3lYY2pzQmdHZ2N0UlpIRVJncHBwanp4Q1QtNzZoNkxyZDl0aTcyb3h4eE1YLTJkTl9qYlZUTUpMX2hVUC1rREpNeUprU29MTzQ2TXFIdmFpRjFRMVNqTnNpM09KZlloejhXOG02YklKc3M2d0FXVVA0ZEhvZWppTWtDTFVudXZGcnl4cWx3S0huNzl1TTR4Qk9SOG51TXI5U01sZg?oc=5"
+        },
+        {
+          "name": "The Edge Malaysia",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9PMkNEQkRLY2kwdDZpeVJYdExVQ0p5TU5kMzdmMWNqMEttcVVBUFJjV0pGS0M2UVBleVp3VTlrblhUbVZjTXJDb0I5dzQ3MmZv?oc=5"
+        },
+        {
+          "name": "The Business Times",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMVc1VTFPQ0pqczU1bGVpWHFjcnE2cUMtTVFySDlnclN3ZjhBbGxqQXlvN204UTVqd3BVd3BXYlhTQUtrQ0VfVklLOEgyWkY2bEZPcHFDSmFJRmRiTE9iVUh0Z0E3LVg2THZXM0lXZFg2QTYwODIxdEVycmRDbWEzeDNOR0xoUkZMVENTdjRrWUM4R1ozMk1oU3FzU0dYYlNvdFh0bTNTWjFQOUtXb1dFNV91R0gtWEszYmlva3U1OFNER3BEVnlvS3VyUQ?oc=5"
+        },
+        {
+          "name": "NST Online",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVmcyS0FNYmM3SjNUTlh6WWY0c2JsUHhkYU1VcVhUTi0ya1lOZFVZdUZjOEFnZk5MMnFCLXk4WGJha3RKT05ZY3JpVXJoZml2dmRJV2FjOW83VHZFZnN4dkduM2VxMXZiNUZYOVRnbldRZ295NG04OE9RSDRfRW9XT1V1OXRGSlYydEVMLVJwNmd6Ym9POXc0b29LamxuZTNuODc5dkl0cTYzRFJlX19xSGRNeS01Z9IBuwFBVV95cUxPb1o2RUpqS1lhY0dVQWNYUEJ5cXRsYVR0WjRJajB2NXBOZHJYbUlZTmJsWHQzSXI1MUI1dzhMMGFtZ0dSVHQzNmVtLXZTZFg4eURzT3ZfMkhWdnZUMTFzdnNlaEV4Wi1RTVpKUG56SlFjamNmalJac3dsM3FmMnpEcm1VREFSY0ZFT09QdzljajA5THdDNjllajdIWXFIblhIcE5Rc012cVF1b3h6YVd0ZkYwZkFuM192bW5J?oc=5"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-21-04ef5f46a9af",
+      "original_title": "WEEKAHEAD Indian rupee may stumble on upbeat dollar, bonds seen falling amid oil surge",
+      "published_at": "2026-12-21T05:59:21Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "WEEKAHEAD Indian rupee may stumble on upbeat dollar, bonds seen falling amid oil surge",
+          "source": "Reuters",
+          "snippet": "WEEKAHEAD Indian rupee may stumble on upbeat dollar, bonds seen falling amid oil surge &nbsp;&nbsp; Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWU05aURJakJNbmZGR0tBaW1kdjNFdEMybDd1QlltVXJYVUp5U1JDNE11cUpJcncyVHMwTkxKQi13YlkyUmZuWWdHODliUmRQeU0zTEpPRjVBMGl5eS0wN1VSal8zQmtFNUFlT1kzckFmS2M1TlBMYnlTeEVTVTRMZm9WVXdrODV3bjh3LXdlWkVEQXQwWEp2REVkYmlwdmVGaWVFVlRQZnJ6VGJTY0NRa0s4WEl0T3FCTzUxM3d4YmVPQQ?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWU05aURJakJNbmZGR0tBaW1kdjNFdEMybDd1QlltVXJYVUp5U1JDNE11cUpJcncyVHMwTkxKQi13YlkyUmZuWWdHODliUmRQeU0zTEpPRjVBMGl5eS0wN1VSal8zQmtFNUFlT1kzckFmS2M1TlBMYnlTeEVTVTRMZm9WVXdrODV3bjh3LXdlWkVEQXQwWEp2REVkYmlwdmVGaWVFVlRQZnJ6VGJTY0NRa0s4WEl0T3FCTzUxM3d4YmVPQQ?oc=5"
         }
       ]
     },
@@ -61,13 +771,13 @@
           "headline": "FinancialJuice: Japan plans over 150 trillion yen budget for next fiscal year, combined with this year's supplementary budget: TBS reports",
           "source": "FinancialJuice",
           "snippet": "",
-          "url": "https://www.financialjuice.com/News/9902683/Japan-plans-over-150-trillion-yen-budget-for-next-fiscal-year-combined-with-this-years-supplementary-budget-TBS-reports.aspx"
+          "url": "https://www.financialjuice.com/News/9902683/Japan-plans-over-150-trillion-yen-budget-for-next-fiscal-year-combined-with-this-years-supplementary-budget-TBS-reports.aspx?xy=rss"
         }
       ],
       "sources": [
         {
           "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9902683/Japan-plans-over-150-trillion-yen-budget-for-next-fiscal-year-combined-with-this-years-supplementary-budget-TBS-reports.aspx"
+          "url": "https://www.financialjuice.com/News/9902683/Japan-plans-over-150-trillion-yen-budget-for-next-fiscal-year-combined-with-this-years-supplementary-budget-TBS-reports.aspx?xy=rss"
         }
       ]
     },
@@ -262,6 +972,36 @@
       ]
     },
     {
+      "stable_id": "2026-12-21-a85e387e9695",
+      "original_title": "Dollar retreats from highs as traders prepare to stand down for holidays",
+      "published_at": "2026-12-21T02:58:05Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Dollar retreats from highs as traders prepare to stand down for holidays",
+          "source": "Business Recorder",
+          "snippet": "Dollar retreats from highs as traders prepare to stand down for holidays &nbsp;&nbsp; Business Recorder",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zQ2xVeWZwaTNxWkR0cHU3enlBQ1o3NGpLRFBENEdMcUlPZEdwOHRTNG5fdU11VnV3dXlyQ3ZYVm52ZkVTRGZKbThpN212ZnpMYVN2Y01R0gFWQVVfeXFMTjNDbFV5ZnBpM3FaRHRwdTd6eUFDWjc0aktEUEQ0R0xxSU9kR3A4dFM0bl91TXVWdXd1eXJDdlhWbnZmRVNEZkptOGk3bXZmekxhU3ZjTVE?oc=5"
+        },
+        {
+          "headline": "Dollar off highs but supported as traders prepare to stand down for holidays",
+          "source": "NewsBreak: Local News & Alerts",
+          "snippet": "Dollar off highs but supported as traders prepare to stand down for holidays &nbsp;&nbsp; NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQal9tX0R4dXpwMUNVc0ExalpHZlozYUVMUWRqYm5OWWxEaHZoemtpbC1MSWVGSjB6QlQ4VHpYX2wwUXlXV2VqVEZFdkhFeDZCcDNFem1JbVdWZkQ2RS1yd3B2czZmSmVJbEpUaGZKcFlJM1M4RDQ1QkZrVW9uYkstOUpuZVgxa19Ta29ISm1fVUQwOUdJSVJKdXo0UkpRLUJmbHFjV3l6RXlxREdta0RDbUhzbFYwdHFFVG9FRUtWdzVWbnZta09xU3Z1TQ?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zQ2xVeWZwaTNxWkR0cHU3enlBQ1o3NGpLRFBENEdMcUlPZEdwOHRTNG5fdU11VnV3dXlyQ3ZYVm52ZkVTRGZKbThpN212ZnpMYVN2Y01R0gFWQVVfeXFMTjNDbFV5ZnBpM3FaRHRwdTd6eUFDWjc0aktEUEQ0R0xxSU9kR3A4dFM0bl91TXVWdXd1eXJDdlhWbnZmRVNEZkptOGk3bXZmekxhU3ZjTVE?oc=5"
+        },
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQal9tX0R4dXpwMUNVc0ExalpHZlozYUVMUWRqYm5OWWxEaHZoemtpbC1MSWVGSjB6QlQ4VHpYX2wwUXlXV2VqVEZFdkhFeDZCcDNFem1JbVdWZkQ2RS1yd3B2czZmSmVJbEpUaGZKcFlJM1M4RDQ1QkZrVW9uYkstOUpuZVgxa19Ta29ISm1fVUQwOUdJSVJKdXo0UkpRLUJmbHFjV3l6RXlxREdta0RDbUhzbFYwdHFFVG9FRUtWdzVWbnZta09xU3Z1TQ?oc=5"
+        }
+      ]
+    },
+    {
       "stable_id": "2026-12-21-c93478492401",
       "original_title": "GLOBAL MARKETS-Shares Rise in Asia, Inflation and Nvidia Remain a Risk",
       "published_at": "2026-12-21T01:42:00Z",
@@ -338,12 +1078,6 @@
           "source": "Internazionale",
           "snippet": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says &nbsp;&nbsp; Internazionale",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVVBMZEItYTd0MmlYVjZlcjIzbExkS3dqYkVPNWRoLWE4d3JyOXpHT05Sak9nc0Z0djBtcFNlU3I2QllNalQ2anU4NDNkV0RjM0NRMEV3SDZJcl9QaVB4aUdpaWtSZ1dvMGFVdTQwaUY1RG92M3d4eWZ3MTNmZWFRUlhjeWFGTzdURlFOM1RHenQwNVpDQzY0bEdTbDMxdlZIQlY5ZHU0bVE0cE93N0UzTG1ycllEM3dnYVRiYWF4YUNaaHkxUUpN?oc=5"
-        },
-        {
-          "headline": "Two tankers struck in Strait of Hormuz, one catches fire, UKMTO says",
-          "source": "Digg",
-          "snippet": "Two tankers struck in Strait of Hormuz, one catches fire, UKMTO says &nbsp;&nbsp; Digg",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qcVhicVdRNWotYTkzcDRHcUZVNThBRGRoeTNEZUR2UWw0cUQ2TXlrVmJjenFZZWYwUU5FOFBDTjRBajh4RU1EeS01VjZucnlnOFE?oc=5"
         }
       ],
       "sources": [
@@ -354,10 +1088,6 @@
         {
           "name": "Internazionale",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVVBMZEItYTd0MmlYVjZlcjIzbExkS3dqYkVPNWRoLWE4d3JyOXpHT05Sak9nc0Z0djBtcFNlU3I2QllNalQ2anU4NDNkV0RjM0NRMEV3SDZJcl9QaVB4aUdpaWtSZ1dvMGFVdTQwaUY1RG92M3d4eWZ3MTNmZWFRUlhjeWFGTzdURlFOM1RHenQwNVpDQzY0bEdTbDMxdlZIQlY5ZHU0bVE0cE93N0UzTG1ycllEM3dnYVRiYWF4YUNaaHkxUUpN?oc=5"
-        },
-        {
-          "name": "Digg",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qcVhicVdRNWotYTkzcDRHcUZVNThBRGRoeTNEZUR2UWw0cUQ2TXlrVmJjenFZZWYwUU5FOFBDTjRBajh4RU1EeS01VjZucnlnOFE?oc=5"
         }
       ]
     },
@@ -371,13 +1101,43 @@
           "headline": "FinancialJuice: PBoC Interest Rate 5 Yr Actual 3.50% (Forecast 3.5%, Previous 3.50%)",
           "source": "FinancialJuice",
           "snippet": "",
-          "url": "https://www.financialjuice.com/News/9902519/PBoC-Interest-Rate-5-Yr-Actual-350-Forecast-35-Previous-350.aspx"
+          "url": "https://www.financialjuice.com/News/9902519/PBoC-Interest-Rate-5-Yr-Actual-350-Forecast-35-Previous-350.aspx?xy=rss"
         }
       ],
       "sources": [
         {
           "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9902519/PBoC-Interest-Rate-5-Yr-Actual-350-Forecast-35-Previous-350.aspx"
+          "url": "https://www.financialjuice.com/News/9902519/PBoC-Interest-Rate-5-Yr-Actual-350-Forecast-35-Previous-350.aspx?xy=rss"
+        }
+      ]
+    },
+    {
+      "stable_id": "2026-12-21-96a6e37b7c44",
+      "original_title": "Softer US Dollar lifts gold above $3,650 as traders await key US inflation data",
+      "published_at": "2026-12-21T00:58:55Z",
+      "discovery_source": "news",
+      "evidence": [
+        {
+          "headline": "Softer US Dollar lifts gold above $3,650 as traders await key US inflation data",
+          "source": "www.tmgm.com",
+          "snippet": "Softer US Dollar lifts gold above $3,650 as traders await key US inflation data &nbsp;&nbsp; www.tmgm.com",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMjV6YURMQVVBaThiRnFsSXZGOW9MQlhEb2dMYXBPdlNfMER4ZFllME5tNldlVzVvbG1Vb3EyMVY5QWhjZDYxYmhqOXEzTTQ4SWF4azNmbm1ENTdMam40ZTJyellINlVTSnlQUjRYejN2cUt4cnhheExIWGRERVlwbG1QckJaNVdzS2Q1SVRYUi1DdC1SaGptU2xIMGxEQWVqUTdzTW1jZ2dFYldDU0dCRThsMTFrcU95S1RRN0J0NURnTzRHeE9xd2p3TzROMm5mQ2NtZFZKdVVWZ3h2ZkpfYw?oc=5"
+        },
+        {
+          "headline": "Gold rises above $3,650 on softer US Dollar, traders await key US inflation data",
+          "source": "FXStreet",
+          "snippet": "Gold rises above $3,650 on softer US Dollar, traders await key US inflation data &nbsp;&nbsp; FXStreet",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR0hBZW9ELWJPbWw1aUhuQjNhWkY3WmlZVHZBOGtsbmhJdGcyUjFjcGw4WFlkdUNTcndwdl9JaXE5MEdCNG8tdUQ0Rl95bDBnNk40UElURk1XQ1V0dVN0UHV2a2dfNHlIbGYwWGp5WnU4YXFhYWowUjdpbERQZ2x2bTJkaWFUZEYyeng3ZEhjMU9veWZaUTlyZ3FSOWFGek1OMEJrV2VuSzhMWllRUHN0ZWpHVUJSOTdWb2lLbzVR?oc=5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "www.tmgm.com",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMjV6YURMQVVBaThiRnFsSXZGOW9MQlhEb2dMYXBPdlNfMER4ZFllME5tNldlVzVvbG1Vb3EyMVY5QWhjZDYxYmhqOXEzTTQ4SWF4azNmbm1ENTdMam40ZTJyellINlVTSnlQUjRYejN2cUt4cnhheExIWGRERVlwbG1QckJaNVdzS2Q1SVRYUi1DdC1SaGptU2xIMGxEQWVqUTdzTW1jZ2dFYldDU0dCRThsMTFrcU95S1RRN0J0NURnTzRHeE9xd2p3TzROMm5mQ2NtZFZKdVVWZ3h2ZkpfYw?oc=5"
+        },
+        {
+          "name": "FXStreet",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR0hBZW9ELWJPbWw1aUhuQjNhWkY3WmlZVHZBOGtsbmhJdGcyUjFjcGw4WFlkdUNTcndwdl9JaXE5MEdCNG8tdUQ0Rl95bDBnNk40UElURk1XQ1V0dVN0UHV2a2dfNHlIbGYwWGp5WnU4YXFhYWowUjdpbERQZ2x2bTJkaWFUZEYyeng3ZEhjMU9veWZaUTlyZ3FSOWFGek1OMEJrV2VuSzhMWllRUHN0ZWpHVUJSOTdWb2lLbzVR?oc=5"
         }
       ]
     },
@@ -411,13 +1171,13 @@
           "headline": "FinancialJuice: Australian Private Sector Credit Actual 0.6% (Forecast 0.4%, Previous 0.4%)",
           "source": "FinancialJuice",
           "snippet": "",
-          "url": "https://www.financialjuice.com/News/9902498/Australian-Private-Sector-Credit-Actual-06-Forecast-04-Previous-04.aspx"
+          "url": "https://www.financialjuice.com/News/9902498/Australian-Private-Sector-Credit-Actual-06-Forecast-04-Previous-04.aspx?xy=rss"
         }
       ],
       "sources": [
         {
           "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9902498/Australian-Private-Sector-Credit-Actual-06-Forecast-04-Previous-04.aspx"
+          "url": "https://www.financialjuice.com/News/9902498/Australian-Private-Sector-Credit-Actual-06-Forecast-04-Previous-04.aspx?xy=rss"
         }
       ]
     },
@@ -431,13 +1191,13 @@
           "headline": "FinancialJuice: Australia November private-sector credit rises 0.6% m/m, seasonally adjusted: central bank",
           "source": "FinancialJuice",
           "snippet": "",
-          "url": "https://www.financialjuice.com/News/9902496/Australia-November-private-sector-credit-rises-06-mm-seasonally-adjusted-central-bank.aspx"
+          "url": "https://www.financialjuice.com/News/9902496/Australia-November-private-sector-credit-rises-06-mm-seasonally-adjusted-central-bank.aspx?xy=rss"
         }
       ],
       "sources": [
         {
           "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9902496/Australia-November-private-sector-credit-rises-06-mm-seasonally-adjusted-central-bank.aspx"
+          "url": "https://www.financialjuice.com/News/9902496/Australia-November-private-sector-credit-rises-06-mm-seasonally-adjusted-central-bank.aspx?xy=rss"
         }
       ]
     },
@@ -451,13 +1211,13 @@
           "headline": "FinancialJuice: China PBOC likely to set yuan midpoint at 6.7104 per dollar: estimate",
           "source": "FinancialJuice",
           "snippet": "",
-          "url": "https://www.financialjuice.com/News/9902492/China-PBOC-likely-to-set-yuan-midpoint-at-67104-per-dollar-estimate.aspx"
+          "url": "https://www.financialjuice.com/News/9902492/China-PBOC-likely-to-set-yuan-midpoint-at-67104-per-dollar-estimate.aspx?xy=rss"
         }
       ],
       "sources": [
         {
           "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9902492/China-PBOC-likely-to-set-yuan-midpoint-at-67104-per-dollar-estimate.aspx"
+          "url": "https://www.financialjuice.com/News/9902492/China-PBOC-likely-to-set-yuan-midpoint-at-67104-per-dollar-estimate.aspx?xy=rss"
         }
       ]
     },
@@ -1828,756 +2588,6 @@
         {
           "name": "Bloomberg",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaWtWWXlhRGNLNUkzWDREbnpoYWtnQVZBX3dod1BoZ01ZNExWbVk3RERRU01nMnUtMmNkV2M2NktTcFBKZWF1cFh4OHczZ3YwdkFyY1BrbnIxNmIzMEl5NWs2dkFwWVZkMkNYVTJPeHRBV0lwV0FCY013a2FxSVdSYS10TTg0SU1QWGRKN1pxeTM3dUJJa2wyUzJqbkpjUFZuZkNpVjJFVk12MVVoV3J3aA?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-19-f36d96d8a498",
-      "original_title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
-      "published_at": "2026-12-19T14:56:56Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
-          "source": "Bloomberg",
-          "snippet": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour &nbsp;&nbsp; Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3loRTJaMm9DQmlfV1VwLXRqZzVGb3FqdEFWTURHQ0dDaUZNUnNxNHpyM1pMblQ1ekVqanotZ3hsX0FBMVVfRlFDVHJtR0g0Yl9NVzQ3amowNUlIT0ZQeXFVX2x0TVpZeTZmdy10Zlpra2RINDNxMXVhRm5qT1JQTFFuaFZqWXRMcVpUWFZFMHNpVWozSXlVWDZRM3MwS1c3RmxzYlJrbEtpbVEycE9xdGZqeDc?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3loRTJaMm9DQmlfV1VwLXRqZzVGb3FqdEFWTURHQ0dDaUZNUnNxNHpyM1pMblQ1ekVqanotZ3hsX0FBMVVfRlFDVHJtR0g0Yl9NVzQ3amowNUlIT0ZQeXFVX2x0TVpZeTZmdy10Zlpra2RINDNxMXVhRm5qT1JQTFFuaFZqWXRMcVpUWFZFMHNpVWozSXlVWDZRM3MwS1c3RmxzYlJrbEtpbVEycE9xdGZqeDc?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-19-e59eeb38fb0d",
-      "original_title": "FinancialJuice: Iran blocks vessel traffic in Strait of Hormuz until Sunday morning due to high winds and rough seas: state media",
-      "published_at": "2026-12-19T14:40:29Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Iran blocks vessel traffic in Strait of Hormuz until Sunday morning due to high winds and rough seas: state media",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9901886/Iran-blocks-vessel-traffic-in-Strait-of-Hormuz-until-Sunday-morning-due-to-high-winds-and-rough-seas-state-media.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9901886/Iran-blocks-vessel-traffic-in-Strait-of-Hormuz-until-Sunday-morning-due-to-high-winds-and-rough-seas-state-media.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-19-bf77f114a0d7",
-      "original_title": "Can Bitcoin Get Back Above $58,000 Before Year-End? Gemini Responds to Fidelity’s Jurrien Timmer",
-      "published_at": "2026-12-19T14:33:40Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Can Bitcoin Get Back Above $58,000 Before Year-End? Gemini Responds to Fidelity’s Jurrien Timmer",
-          "source": "The Globe and Mail",
-          "snippet": "Can Bitcoin Get Back Above $58,000 Before Year-End? Gemini Responds to Fidelity’s Jurrien Timmer &nbsp;&nbsp; The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxORVFNbmtFeU1iTnlhdEFqMVYtNU44Vk9fYmcxal9iOEotaW9iYmdaaVNlTmNueWVtaDdKVnRQNlpwNG1RNkZzOHJEQ1dseDNFX1IzVG1NYWQ5eVdFNmlXMlYwWUFiU3llXzJuMmJHQ0ZtNHJ3TXlaNU5Rc1FvX3FSVzUwVTZOZlFqc19KWTliLXZMdTNTdFpuR052TjA4dFNjQkZsdE9DTWM3cDRzZnlic25idHhfQ2oxOGlnbkc1dG5Bdlh4d1FhNDVzM3ZuVE5kbjF4ZHF4RDFHbXpYRWZiSlNYNC1pamlMajBqRUk4Y1NFUUxXMmdPUXUtYjZ1WkY2QVZYT0NhdDNBZw?oc=5"
-        },
-        {
-          "headline": "Can Bitcoin Get Back Above $58,000 Before Year-End? Gemini Responds to Fidelity's Jurrien Timmer",
-          "source": "24/7 Wall St.",
-          "snippet": "Can Bitcoin Get Back Above $58,000 Before Year-End? Gemini Responds to Fidelity's Jurrien Timmer &nbsp;&nbsp; 24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRjVEdDJhY1dHOXVwN3dFWTZxZEVmMENMNmNJUmNVV0dFdGl6MU5VTnNoNlNiZ2g3N3FqaF9NY2RaekZldWIydTZaTE82U3ZIbU9uaTBtb1FxRC1jbm5KSVMxZm1YU1d3Z2w2QXVBeXVlT2xLM2lDdWFwWlZVcW81dUZwQUowQ1EyWEFHUmNNMVJwSm10YXNuTnhoZUNHeVI2TXRYb1dkdS0wT29FTXBLd0RLZEdtTVVTdVlQNVZIaFhSSkdfdXhjRVJ0VFFucnZWOGxXQ0xDUlJFZVNFckRDWVkxYk9oZw?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxORVFNbmtFeU1iTnlhdEFqMVYtNU44Vk9fYmcxal9iOEotaW9iYmdaaVNlTmNueWVtaDdKVnRQNlpwNG1RNkZzOHJEQ1dseDNFX1IzVG1NYWQ5eVdFNmlXMlYwWUFiU3llXzJuMmJHQ0ZtNHJ3TXlaNU5Rc1FvX3FSVzUwVTZOZlFqc19KWTliLXZMdTNTdFpuR052TjA4dFNjQkZsdE9DTWM3cDRzZnlic25idHhfQ2oxOGlnbkc1dG5Bdlh4d1FhNDVzM3ZuVE5kbjF4ZHF4RDFHbXpYRWZiSlNYNC1pamlMajBqRUk4Y1NFUUxXMmdPUXUtYjZ1WkY2QVZYT0NhdDNBZw?oc=5"
-        },
-        {
-          "name": "24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRjVEdDJhY1dHOXVwN3dFWTZxZEVmMENMNmNJUmNVV0dFdGl6MU5VTnNoNlNiZ2g3N3FqaF9NY2RaekZldWIydTZaTE82U3ZIbU9uaTBtb1FxRC1jbm5KSVMxZm1YU1d3Z2w2QXVBeXVlT2xLM2lDdWFwWlZVcW81dUZwQUowQ1EyWEFHUmNNMVJwSm10YXNuTnhoZUNHeVI2TXRYb1dkdS0wT29FTXBLd0RLZEdtTVVTdVlQNVZIaFhSSkdfdXhjRVJ0VFFucnZWOGxXQ0xDUlJFZVNFckRDWVkxYk9oZw?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-19-62a60407bb98",
-      "original_title": "FinancialJuice: Yemen's Houthis: hit al Madaya power station in Saudi Arabia's Jazan region for second time; no Saudi confirmation",
-      "published_at": "2026-12-19T13:57:57Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Yemen's Houthis: hit al Madaya power station in Saudi Arabia's Jazan region for second time; no Saudi confirmation",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9901871/Yemens-Houthis-hit-al-Madaya-power-station-in-Saudi-Arabias-Jazan-region-for-second-time-no-Saudi-confirmation.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9901871/Yemens-Houthis-hit-al-Madaya-power-station-in-Saudi-Arabias-Jazan-region-for-second-time-no-Saudi-confirmation.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-19-67d05f6e2379",
-      "original_title": "FinancialJuice: Ukrainian military hits Ilsky oil refinery in Russia's Krasnodar region: Ukrainian general staff",
-      "published_at": "2026-12-19T13:25:09Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Ukrainian military hits Ilsky oil refinery in Russia's Krasnodar region: Ukrainian general staff",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9901858/Ukrainian-military-hits-Ilsky-oil-refinery-in-Russias-Krasnodar-region-Ukrainian-general-staff.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9901858/Ukrainian-military-hits-Ilsky-oil-refinery-in-Russias-Krasnodar-region-Ukrainian-general-staff.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-19-51ce624e97f9",
-      "original_title": "FinancialJuice: Senior US lawmaker Chris Coons: hearing on Iran war origins expected early in new Congress",
-      "published_at": "2026-12-19T11:00:03Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Senior US lawmaker Chris Coons: hearing on Iran war origins expected early in new Congress",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9901801/Senior-US-lawmaker-Chris-Coons-hearing-on-Iran-war-origins-expected-early-in-new-Congress.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9901801/Senior-US-lawmaker-Chris-Coons-hearing-on-Iran-war-origins-expected-early-in-new-Congress.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-19-70f3f809e74d",
-      "original_title": "Bitcoin Is a Tough Sell When There’s a Risk-Free, 5% Alternative",
-      "published_at": "2026-12-19T10:43:15Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Bitcoin Is a Tough Sell When There’s a Risk-Free, 5% Alternative",
-          "source": "Bloomberg",
-          "snippet": "Bitcoin Is a Tough Sell When There’s a Risk-Free, 5% Alternative &nbsp;&nbsp; Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaDh0NUhGeFdRazNFbDBmZDRZV0VOeVliTzFNNGpMTFZOU1Q0MFpUY0FzeXBXZjRoNWhWNmdXSWJBRVdiQ2xERGlkRnhlSFE3S2dpX3Bkdm5nMnFGeG80MnhITHd5R1JteWhEdzJmUnVlS0VtS1lJYjFVbFBCLXl6VXZJODQydDF4ZS10UW9HX0hLdWh6SDhYVldrRW9VcEJwcHhiNF9VMmxXVldWTFFoU1RfNWpmYkk?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaDh0NUhGeFdRazNFbDBmZDRZV0VOeVliTzFNNGpMTFZOU1Q0MFpUY0FzeXBXZjRoNWhWNmdXSWJBRVdiQ2xERGlkRnhlSFE3S2dpX3Bkdm5nMnFGeG80MnhITHd5R1JteWhEdzJmUnVlS0VtS1lJYjFVbFBCLXl6VXZJODQydDF4ZS10UW9HX0hLdWh6SDhYVldrRW9VcEJwcHhiNF9VMmxXVldWTFFoU1RfNWpmYkk?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-19-036536bbdc68",
-      "original_title": "Bitcoin Would Need an 89% Gain in 2027 Just to Erase Its 2026 Loss",
-      "published_at": "2026-12-19T10:20:22Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Bitcoin Would Need an 89% Gain in 2027 Just to Erase Its 2026 Loss",
-          "source": "The Globe and Mail",
-          "snippet": "Bitcoin Would Need an 89% Gain in 2027 Just to Erase Its 2026 Loss &nbsp;&nbsp; The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZy1nT0FFbDBDMi1yQkNibnJUY0NRaWl1UDZxQTg4bXdxTUJKaHdRaVRkVzNBTG9INVNZNW5UbDQtaWpBNjdEOEhOSENNMEo4VXlZVDNHNElYaDBMX2NFQ3k4cktEbWJuSDVEdG56WU9YQ29TT1dDNkJuaHZqaTFGTnRNUnhkQ1czam1jSE1NNk5ZdzRfWTBTXzY1cFpSeTdkZXZ5enlFVVpVMTVldWI1N1RJd0M1TzY5eVZjRHpKbUhsenNQcHJrQ1dSYVJ3a0ZNSnRNa1VrZk1ESTdaLV95cmVNT0NuUQ?oc=5"
-        },
-        {
-          "headline": "Bitcoin Would Need an 89% Gain in 2027 Just to Erase Its 2026 Loss",
-          "source": "Yahoo Finance",
-          "snippet": "Bitcoin Would Need an 89% Gain in 2027 Just to Erase Its 2026 Loss &nbsp;&nbsp; Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUWNjeWw1QmdUZ1NnR1R4Xzc3OHF1b2pCdV9UYzdpakRlTUljY2d4T1FpV2VjRWZydzN5Nkh2bHBGYTNRTU5Za2tlMC0yaVRVUmtxbHhTRWJfRE9iay1rTzVUMUFUQ1ZUUVM0WnNsU2hGYkVCOTVaZXExX0JIcUwxNGQ2bTVYZi1aRGdQZGR4ejlXcHdR?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZy1nT0FFbDBDMi1yQkNibnJUY0NRaWl1UDZxQTg4bXdxTUJKaHdRaVRkVzNBTG9INVNZNW5UbDQtaWpBNjdEOEhOSENNMEo4VXlZVDNHNElYaDBMX2NFQ3k4cktEbWJuSDVEdG56WU9YQ29TT1dDNkJuaHZqaTFGTnRNUnhkQ1czam1jSE1NNk5ZdzRfWTBTXzY1cFpSeTdkZXZ5enlFVVpVMTVldWI1N1RJd0M1TzY5eVZjRHpKbUhsenNQcHJrQ1dSYVJ3a0ZNSnRNa1VrZk1ESTdaLV95cmVNT0NuUQ?oc=5"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUWNjeWw1QmdUZ1NnR1R4Xzc3OHF1b2pCdV9UYzdpakRlTUljY2d4T1FpV2VjRWZydzN5Nkh2bHBGYTNRTU5Za2tlMC0yaVRVUmtxbHhTRWJfRE9iay1rTzVUMUFUQ1ZUUVM0WnNsU2hGYkVCOTVaZXExX0JIcUwxNGQ2bTVYZi1aRGdQZGR4ejlXcHdR?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-19-934a91bcdb5e",
-      "original_title": "US consumer sentiment improves in December, but inflation concerns remain - Hawaii Tribune-Herald",
-      "published_at": "2026-12-19T10:05:00Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "US consumer sentiment improves in December, but inflation concerns remain - Hawaii Tribune-Herald",
-          "source": "Hawaii Tribune-Herald",
-          "snippet": "US consumer sentiment improves in December, but inflation concerns remain &nbsp;&nbsp; Hawaii Tribune-Herald",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVkdiWnhmcTRGNmZqSm1Ua01PU3BTUG5ReWZsVUVadDVhb1YtajRqN0dWVDdJVmk1QlkycHd5R2R4b0twclEtcHNZVlpvRkQyNEdRaTRwaERUNDBBVGU5TkhiR1J3VkZfRy1mUEVyTmI0QjRDejRiQ1prdlJxempKTFItQlBuV25pdXgyZXJtbl9hZnNyNjZKMTZSeFVqbWNUZXdma2lzQ3RNX1VJbXRtSnZPVngtak04OThQV1hrakxHSU85LUhmazJzSDJmcmY5eGFmVHlR?oc=5"
-        },
-        {
-          "headline": "US consumer sentiment improves in December, but inflation concerns remain",
-          "source": "The Business Times",
-          "snippet": "US consumer sentiment improves in December, but inflation concerns remain &nbsp;&nbsp; The Business Times",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVGtvT2RfNFJWM1UzVERFdzdxZlVfZDMyMWdGbGRNUjZKSm1NZ3BibTRiNzF2ZXd4R1VDLUJxMWZYVUR6M0Zrc1dtU2g2ZHpvUF9pWEowdjh6X1pZSXFwdkVIUU1IazFCZXpmT0c4dFlOcXVJc1E4ZlVEUjZEcFhmOV8xY0lha2xUZEZoN3ZKSk5jX3VnZVRkYldPcHF0aGtzN3RZT19xMXJoZ1ZfLVpMVG13?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Hawaii Tribune-Herald",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVkdiWnhmcTRGNmZqSm1Ua01PU3BTUG5ReWZsVUVadDVhb1YtajRqN0dWVDdJVmk1QlkycHd5R2R4b0twclEtcHNZVlpvRkQyNEdRaTRwaERUNDBBVGU5TkhiR1J3VkZfRy1mUEVyTmI0QjRDejRiQ1prdlJxempKTFItQlBuV25pdXgyZXJtbl9hZnNyNjZKMTZSeFVqbWNUZXdma2lzQ3RNX1VJbXRtSnZPVngtak04OThQV1hrakxHSU85LUhmazJzSDJmcmY5eGFmVHlR?oc=5"
-        },
-        {
-          "name": "The Business Times",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVGtvT2RfNFJWM1UzVERFdzdxZlVfZDMyMWdGbGRNUjZKSm1NZ3BibTRiNzF2ZXd4R1VDLUJxMWZYVUR6M0Zrc1dtU2g2ZHpvUF9pWEowdjh6X1pZSXFwdkVIUU1IazFCZXpmT0c4dFlOcXVJc1E4ZlVEUjZEcFhmOV8xY0lha2xUZEZoN3ZKSk5jX3VnZVRkYldPcHF0aGtzN3RZT19xMXJoZ1ZfLVpMVG13?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-19-9b26c847bf23",
-      "original_title": "Germany hosts European and regional powers to discuss maritime security",
-      "published_at": "2026-12-19T09:45:58Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Germany hosts European and regional powers to discuss maritime security",
-          "source": "The Globe and Mail",
-          "snippet": "Germany hosts European and regional powers to discuss maritime security &nbsp;&nbsp; The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUXVqd3ZsX3JuOTRFOXRGZjNQQV9JNk5vdHdFTlhxUG5IczZ1NzFzUjc5VkoxOGt4MjBGWEI3M212T01MN2hsTUdjLVRYdmZuYnV2a1FOUEQ4eHJyUnVxN0ctUXRkck8yYS1nVkRhT2FUREVDYVJDN2xOMjJMWkF4a1FNNURuTDVIV21pRmRWX1VkVGVhZjVacXFRS0pSdGFlOEljcVI5UkNUaGlKTkJvSkhJUHJXWU8xcTlFZ0NtcXV2Szk4R2FZN0JsVzZycXZIaVZnOGRnTmFVcEEzV2xiY0lRMkxxUUtuaEhPYg?oc=5"
-        },
-        {
-          "headline": "Germany hosts talks with European, regional powers on maritime security",
-          "source": "United News of Bangladesh",
-          "snippet": "Germany hosts talks with European, regional powers on maritime security &nbsp;&nbsp; United News of Bangladesh",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTWlKMF9pN0lqZjVGNXhyeFR3NHloSWtrM2oySjRXb0JXdFFTSkNFb1VkcHRhdEJRLV9Eb0l0SGF3TFZsR1REMkQybTJxalBmeGI5c2Q3NWZKeWN0T1ZvdGdZX3pBaUZjdXlSbHVuc19yLVhTUGdjc1Fyc0pIeDJGTU9BOXlRbF9veXotSEhqcHJtNGdvaDJRZWdaTnRnVVdVZ3FMMVlOSF9xbTFOTWc2Qg?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUXVqd3ZsX3JuOTRFOXRGZjNQQV9JNk5vdHdFTlhxUG5IczZ1NzFzUjc5VkoxOGt4MjBGWEI3M212T01MN2hsTUdjLVRYdmZuYnV2a1FOUEQ4eHJyUnVxN0ctUXRkck8yYS1nVkRhT2FUREVDYVJDN2xOMjJMWkF4a1FNNURuTDVIV21pRmRWX1VkVGVhZjVacXFRS0pSdGFlOEljcVI5UkNUaGlKTkJvSkhJUHJXWU8xcTlFZ0NtcXV2Szk4R2FZN0JsVzZycXZIaVZnOGRnTmFVcEEzV2xiY0lRMkxxUUtuaEhPYg?oc=5"
-        },
-        {
-          "name": "United News of Bangladesh",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTWlKMF9pN0lqZjVGNXhyeFR3NHloSWtrM2oySjRXb0JXdFFTSkNFb1VkcHRhdEJRLV9Eb0l0SGF3TFZsR1REMkQybTJxalBmeGI5c2Q3NWZKeWN0T1ZvdGdZX3pBaUZjdXlSbHVuc19yLVhTUGdjc1Fyc0pIeDJGTU9BOXlRbF9veXotSEhqcHJtNGdvaDJRZWdaTnRnVVdVZ3FMMVlOSF9xbTFOTWc2Qg?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-19-299c649881ba",
-      "original_title": "Michael Saylor Said ‘Bitcoin’s Days Are Numbered’ 13 Years Ago — Did That Prediction Come Back To Bite Strategy?",
-      "published_at": "2026-12-19T08:41:02Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Michael Saylor Said ‘Bitcoin’s Days Are Numbered’ 13 Years Ago — Did That Prediction Come Back To Bite Strategy?",
-          "source": "TradingView",
-          "snippet": "Michael Saylor Said ‘Bitcoin’s Days Are Numbered’ 13 Years Ago — Did That Prediction Come Back To Bite Strategy? &nbsp;&nbsp; TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRWpYc2pMUEhwcHVpc2o0NG9QQVdlT0NVa2xnallkeHF3cVdyaFJROTljX2hzMUxjZVpHcWNLa1FudkxOSExiRG9qdGlQWVJhX2ZrUGhFU09iSFIxa3UwQ1Jua00xVkM0Tjg0RmpxZTQ0T2M5MkMyeXN6NWdYWEhuRVN2WHJXbFlSeTUtUlBQbENmbHdGLVB1by1EM0JxZkFHNURxX3A2S3QyY2JSQlZxMVJNY0hjWlhBZ1puUFVRakZHMUoycExseXJoak4wNUl3cnpTQU5OUFp2al9hMUFIR3pMbFhDVTluUFNJLVlHQlF6cUlEMDNCWDNCV3Q?oc=5"
-        },
-        {
-          "headline": "Michael Saylor Said ‘Bitcoin’s Days Are Numbered’ 13 Years Ago — Did That Prediction Come Back To Bite Strategy?",
-          "source": "Yahoo Finance",
-          "snippet": "Michael Saylor Said ‘Bitcoin’s Days Are Numbered’ 13 Years Ago — Did That Prediction Come Back To Bite Strategy? &nbsp;&nbsp; Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc2ptUWEtQnZ5NDcyOGxidDY2VG1WWnpWUDZObXZBalc4SFRReVBrODRZUUxsVkhha1YwRkJ1c21iM0U4djhKMFF3MWIzTUlDQWd0S3BrcTZoc2JydnF4dm4wMkVUQmJZNHRkckwzZS1TbU0yRmNESnVMaHQyRnNWVTVmMFI4ZXd2cGpuWGxyR1k5N0w5NWFzWVRORTA2QQ?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRWpYc2pMUEhwcHVpc2o0NG9QQVdlT0NVa2xnallkeHF3cVdyaFJROTljX2hzMUxjZVpHcWNLa1FudkxOSExiRG9qdGlQWVJhX2ZrUGhFU09iSFIxa3UwQ1Jua00xVkM0Tjg0RmpxZTQ0T2M5MkMyeXN6NWdYWEhuRVN2WHJXbFlSeTUtUlBQbENmbHdGLVB1by1EM0JxZkFHNURxX3A2S3QyY2JSQlZxMVJNY0hjWlhBZ1puUFVRakZHMUoycExseXJoak4wNUl3cnpTQU5OUFp2al9hMUFIR3pMbFhDVTluUFNJLVlHQlF6cUlEMDNCWDNCV3Q?oc=5"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc2ptUWEtQnZ5NDcyOGxidDY2VG1WWnpWUDZObXZBalc4SFRReVBrODRZUUxsVkhha1YwRkJ1c21iM0U4djhKMFF3MWIzTUlDQWd0S3BrcTZoc2JydnF4dm4wMkVUQmJZNHRkckwzZS1TbU0yRmNESnVMaHQyRnNWVTVmMFI4ZXd2cGpuWGxyR1k5N0w5NWFzWVRORTA2QQ?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-19-03923807f577",
-      "original_title": "미국 국무부가 이스라엘에 약 70억 달러 규모의 무기 판매를 의회에 공식 통보했다. 2,000파운드급 폭탄 4만 발과 벙커 관통 탄두 2만 개, 약 10억 달러어치 요격 미사일 등이 포함됐으며, 국무부는 의회와 충분히 협의했다고 밝혔다. 민주당 의원들이 보류해 온 판매를 연말 휴회 시점에 밀어붙인 것이어서, 지니 샤힌 상원 외교위원장은 투명성에 반하는 조치라고 비판했다.",
-      "published_at": "2026-12-19T07:49:45Z",
-      "discovery_source": "telegram",
-      "evidence": [
-        {
-          "headline": "미국 국무부가 이스라엘에 약 70억 달러 규모의 무기 판매를 의회에 공식 통보했다. 2,000파운드급 폭탄 4만 발과 벙커 관통 탄두 2만 개, 약 10억 달러어치 요격 미사일 등이 포함됐으며, 국무부는 의회와 충분히 협의했다고 밝혔다. 민주당 의원들이 보류해 온 판매를 연말 휴회 시점에 밀어붙인 것이어서, 지니 샤힌 상원 외교위원장은 투명성에 반하는 조치라고 비판했다.",
-          "source": "Telegram @goddessTTF",
-          "snippet": "미국 국무부가 이스라엘에 약 70억 달러 규모의 무기 판매를 의회에 공식 통보했다. 2,000파운드급 폭탄 4만 발과 벙커 관통 탄두 2만 개, 약 10억 달러어치 요격 미사일 등이 포함됐으며, 국무부는 의회와 충분히 협의했다고 밝혔다. 민주당 의원들이 보류해 온 판매를 연말 휴회 시점에 밀어붙인 것이어서, 지니 샤힌 상원 외교위원장은 투명성에 반하는 조치라고 비판했다.",
-          "url": "https://t.me/goddessTTF/88277"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Telegram @goddessTTF",
-          "url": "https://t.me/goddessTTF/88277"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-19-bbf41ed12123",
-      "original_title": "Iran's economy is under siege, but resisting collapse",
-      "published_at": "2026-12-19T05:36:01Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Iran's economy is under siege, but resisting collapse",
-          "source": "Reuters",
-          "snippet": "Iran's economy is under siege, but resisting collapse &nbsp;&nbsp; Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-19-2699148c470f",
-      "original_title": "Bitcoin likely to remain subdued next year after a painful 2026, World News",
-      "published_at": "2026-12-19T05:35:25Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Bitcoin likely to remain subdued next year after a painful 2026, World News",
-          "source": "AsiaOne.com",
-          "snippet": "Bitcoin likely to remain subdued next year after a painful 2026, World News &nbsp;&nbsp; AsiaOne.com",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeTlqNmFVQWpncWwxU0QwLWhZVDlZcE9OV2NkMjhIWGx3R1dpODJ3N1Fxcm10Q1h2Q1pZdUFVOTVrS2xvcE5RMDRLNFJ6VWE1QnNlR3REZ0d3QnlTRl9NWkg4RndxYU1fS2NJSll0aDVINlpqRUJDN01vaW5rT3NsZUVmVzFzSmZnbFpidDVqR0VnZw?oc=5"
-        },
-        {
-          "headline": "Bitcoin likely to remain subdued next year after a painful 2026",
-          "source": "Reuters",
-          "snippet": "Bitcoin likely to remain subdued next year after a painful 2026 &nbsp;&nbsp; Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "AsiaOne.com",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeTlqNmFVQWpncWwxU0QwLWhZVDlZcE9OV2NkMjhIWGx3R1dpODJ3N1Fxcm10Q1h2Q1pZdUFVOTVrS2xvcE5RMDRLNFJ6VWE1QnNlR3REZ0d3QnlTRl9NWkg4RndxYU1fS2NJSll0aDVINlpqRUJDN01vaW5rT3NsZUVmVzFzSmZnbFpidDVqR0VnZw?oc=5"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-19-e6febd53b018",
-      "original_title": "Rate Hike Momentum Propels Central Banks Into 2027",
-      "published_at": "2026-12-19T05:05:21Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Rate Hike Momentum Propels Central Banks Into 2027",
-          "source": "Bloomberg",
-          "snippet": "Rate Hike Momentum Propels Central Banks Into 2027 &nbsp;&nbsp; Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbXA3YlFLeTRWdTZkSEtXekQtd241SF9QMU5ScUVQMDVJTkRidXhOcWljS0pCVmNNTHQzVnV0VXRhOTRSR0V6amNsV2o1bHNBRHRGTmFwSGxRa29pallIdXg1MzQ5TVlxX0VTb0J6QW5nazVPdW0wMFhVN3ptbm9CTEFYeldLZDZtZVlRc3plOHVxNkNQcER5LXpZNWhlWnJzYXkzclBOTQ?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbXA3YlFLeTRWdTZkSEtXekQtd241SF9QMU5ScUVQMDVJTkRidXhOcWljS0pCVmNNTHQzVnV0VXRhOTRSR0V6amNsV2o1bHNBRHRGTmFwSGxRa29pallIdXg1MzQ5TVlxX0VTb0J6QW5nazVPdW0wMFhVN3ptbm9CTEFYeldLZDZtZVlRc3plOHVxNkNQcER5LXpZNWhlWnJzYXkzclBOTQ?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-19-649ae8256a90",
-      "original_title": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
-      "published_at": "2026-12-19T04:09:00Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
-          "source": "The Economic Times",
-          "snippet": "Gold set for second weekly fall as hawkish Fed keeps investors wary &nbsp;&nbsp; The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaDlFUGp1dGZVS0ZCV3FJQlY0UlRCd3gxWjVZS0pvZVdHa1d0aTdnZExVZjVXQVk3V0VJMUV2OF9hT2luLWEyY3hIcll4cWYwSXY3NEthRUlxcURiamV0YXhoSS1DVkNKZnVCRFZGWVFjUUhjMFBURXBVNlc5UnZveE45bGlqM25NTTJaVlZhZWZrTnVVbG5IVTdzd0NjZXUzb1RBM3piYWQ0eFFrSGVDWjJfTW41SXVmVXdyVlM5LTdwVGJzaDNvamJ3dlhjSU1KQUR6YlpUbENiellEcnVfVVZBZk3SAeQBQVVfeXFMUGg5RVBqdXRmVUtGQldxSUJWNFJUQnd4MVo1WUtKb2VXR2tXdGk3Z2RMVWY1V0FZN1dFSTFFdjhfYU9pbi1hMmN4SHJZeHFmMEl2NzRLYUVJcXFEYmpldGF4aEktQ1ZDSmZ1QkRWRllRY1FIYzBQVEVwVTZXOVJ2b3hOOWxpajNuTU0yWlZWYWVma051VWxuSFU3c3dDY2V1M29UQTN6YmFkNHhRa0hlQ1oyX01uNUl1ZlV3clZTOS03cFRic2gzb2pid3ZYY0lNSkFEemJaVGxDYnpZRHJ1X1VWQWZN?oc=5"
-        },
-        {
-          "headline": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
-          "source": "Reuters",
-          "snippet": "Gold set for second weekly fall as hawkish Fed keeps investors wary &nbsp;&nbsp; Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5"
-        },
-        {
-          "headline": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
-          "source": "The Standard (HK)",
-          "snippet": "Gold set for second weekly fall as hawkish Fed keeps investors wary &nbsp;&nbsp; The Standard (HK)",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUklLNU9nUTdVUWw0OXVuaE5pcTB2Y1hVell2U3lYckpCMnhCenNobkh4TzdhN3RBeF9YT2R4b2pNXzVodFFzT08xa3dfczlRVG5ZYUtsdG1IMGhmb0FUbXBrQ0ZjNDFnbmo4ZS1aTHFsZm5qY3I4d1NveUlsVFN6b2hHQUl0RkxLdkx1ZkZMa090cmVGSkttRUNxSktnYkY3ZjVOUTNpN3BERFllQ1FtQXI2bnVoVVMtOXVGRzZn?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaDlFUGp1dGZVS0ZCV3FJQlY0UlRCd3gxWjVZS0pvZVdHa1d0aTdnZExVZjVXQVk3V0VJMUV2OF9hT2luLWEyY3hIcll4cWYwSXY3NEthRUlxcURiamV0YXhoSS1DVkNKZnVCRFZGWVFjUUhjMFBURXBVNlc5UnZveE45bGlqM25NTTJaVlZhZWZrTnVVbG5IVTdzd0NjZXUzb1RBM3piYWQ0eFFrSGVDWjJfTW41SXVmVXdyVlM5LTdwVGJzaDNvamJ3dlhjSU1KQUR6YlpUbENiellEcnVfVVZBZk3SAeQBQVVfeXFMUGg5RVBqdXRmVUtGQldxSUJWNFJUQnd4MVo1WUtKb2VXR2tXdGk3Z2RMVWY1V0FZN1dFSTFFdjhfYU9pbi1hMmN4SHJZeHFmMEl2NzRLYUVJcXFEYmpldGF4aEktQ1ZDSmZ1QkRWRllRY1FIYzBQVEVwVTZXOVJ2b3hOOWxpajNuTU0yWlZWYWVma051VWxuSFU3c3dDY2V1M29UQTN6YmFkNHhRa0hlQ1oyX01uNUl1ZlV3clZTOS03cFRic2gzb2pid3ZYY0lNSkFEemJaVGxDYnpZRHJ1X1VWQWZN?oc=5"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5"
-        },
-        {
-          "name": "The Standard (HK)",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUklLNU9nUTdVUWw0OXVuaE5pcTB2Y1hVell2U3lYckpCMnhCenNobkh4TzdhN3RBeF9YT2R4b2pNXzVodFFzT08xa3dfczlRVG5ZYUtsdG1IMGhmb0FUbXBrQ0ZjNDFnbmo4ZS1aTHFsZm5qY3I4d1NveUlsVFN6b2hHQUl0RkxLdkx1ZkZMa090cmVGSkttRUNxSktnYkY3ZjVOUTNpN3BERFllQ1FtQXI2bnVoVVMtOXVGRzZn?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-19-983798c054f1",
-      "original_title": "The US Government Just Finalized a Rule Allowing Crypto in Retirement Plans. Here's What Crypto Investors Need to Know.",
-      "published_at": "2026-12-19T03:50:22Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "The US Government Just Finalized a Rule Allowing Crypto in Retirement Plans. Here's What Crypto Investors Need to Know.",
-          "source": "The Globe and Mail",
-          "snippet": "The US Government Just Finalized a Rule Allowing Crypto in Retirement Plans. Here's What Crypto Investors Need to Know. &nbsp;&nbsp; The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPRHNsUGZ0Uk5Bd3FMOFAzb0FMcTF0YllYTVRueHN4TWVQSmtjbHZ2aVZEb1pLTUZDbzA2YmxWM0JUTUY3Wm1hbXVRNm5XajZfWGN6U2dwZlVhZFlsUENGSzVfZmFrMUR2WVprRkJLS3MyVzVMbGJEamRUd2lZUEp3YVdnT1h3UWRNRHJSZ3V3SkNZTTVJWU1FRmhFd1FEYmZqb2dheE5FYVNrSTlmUUo2UFRSREN0MWlnbFlxU2ZZakhCS2YtSnh4QV9maHFKVmNsSlRXRHRTZV96YXJNc1BtcnktOEg2dVhCcHNfZ0tiTWxsMHZ0aGV6SDU3US1lTjR2aDVPV21KUDRJZzl2V1BQM3gwSEJRbU5EXzRpRWNpZ3FHUmFVd3IzOHBpZ3M?oc=5"
-        },
-        {
-          "headline": "The US Government Just Finalized a Rule Allowing Crypto in Retirement Plans. Here's What Crypto Investors Need to Know.",
-          "source": "Nasdaq",
-          "snippet": "The US Government Just Finalized a Rule Allowing Crypto in Retirement Plans. Here's What Crypto Investors Need to Know. &nbsp;&nbsp; Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVE5fTWlaOEQ3YklVaGVvNU14NVFCdnN1d05ld0pUbXlUa1JKZnA4cEtBWm9hbGxyMjJ5ak00SzEwWWIzd2NoN0xOMTZJREdZZ1pGR1c3ZHR0LVROR2RONVd4SWgxd0NvTXJUYzN0UWo2aEZNel84MTFTS0hjbUExUEJSb2Y1MGc1V2s1T1FfNnotVUFjN1hUQ1dwMC1LRWlSRktYeVd3WGxhczBqWXZPQ09RQ052QTg?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPRHNsUGZ0Uk5Bd3FMOFAzb0FMcTF0YllYTVRueHN4TWVQSmtjbHZ2aVZEb1pLTUZDbzA2YmxWM0JUTUY3Wm1hbXVRNm5XajZfWGN6U2dwZlVhZFlsUENGSzVfZmFrMUR2WVprRkJLS3MyVzVMbGJEamRUd2lZUEp3YVdnT1h3UWRNRHJSZ3V3SkNZTTVJWU1FRmhFd1FEYmZqb2dheE5FYVNrSTlmUUo2UFRSREN0MWlnbFlxU2ZZakhCS2YtSnh4QV9maHFKVmNsSlRXRHRTZV96YXJNc1BtcnktOEg2dVhCcHNfZ0tiTWxsMHZ0aGV6SDU3US1lTjR2aDVPV21KUDRJZzl2V1BQM3gwSEJRbU5EXzRpRWNpZ3FHUmFVd3IzOHBpZ3M?oc=5"
-        },
-        {
-          "name": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVE5fTWlaOEQ3YklVaGVvNU14NVFCdnN1d05ld0pUbXlUa1JKZnA4cEtBWm9hbGxyMjJ5ak00SzEwWWIzd2NoN0xOMTZJREdZZ1pGR1c3ZHR0LVROR2RONVd4SWgxd0NvTXJUYzN0UWo2aEZNel84MTFTS0hjbUExUEJSb2Y1MGc1V2s1T1FfNnotVUFjN1hUQ1dwMC1LRWlSRktYeVd3WGxhczBqWXZPQ09RQ052QTg?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-19-822918340859",
-      "original_title": "Bitcoin ETFs Face First-Ever $7B Annual Outflows: What Is Going On?",
-      "published_at": "2026-12-19T02:53:45Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Bitcoin ETFs Face First-Ever $7B Annual Outflows: What Is Going On?",
-          "source": "Cryptonews.net",
-          "snippet": "Bitcoin ETFs Face First-Ever $7B Annual Outflows: What Is Going On? &nbsp;&nbsp; Cryptonews.net",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OcWpqVEVYUGNwQzRsMTNvWGRqeHV3NEF6VjBSdnJwckpCU2VRbi13OWswTFBRb1VKMFBHaGNhLTREc3J5S0ltTWNiS3JxVzR1a1QxdFE5SUc?oc=5"
-        },
-        {
-          "headline": "Bitcoin ETFs Face First-Ever $7B Annual Outflows: What Is Going On?",
-          "source": "TradingView",
-          "snippet": "Bitcoin ETFs Face First-Ever $7B Annual Outflows: What Is Going On? &nbsp;&nbsp; TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObGtyQkJ1NVNyaUx6clJHU0ViS0YwU3QyYU1qZksyTEVaMXlBMHQxdHFKQXEzWlBwTGtJZzJXTnR3UHBQNjJXZGxsZXRlYXYydklZWWJrTkw3UXUzNFdwZkJybGdmaF9JZmFoMExrcm5LcXRtQXRBa2FkcVRBRFdmMWtTVkk3NVpmYV8zV0pIczQ3aF9IVXJPQVhVa3JoelNiZVdQOUZpUGpyOVNpcTNqcU1qVVQ3bmN3MHFyNDh2ZFI?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Cryptonews.net",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OcWpqVEVYUGNwQzRsMTNvWGRqeHV3NEF6VjBSdnJwckpCU2VRbi13OWswTFBRb1VKMFBHaGNhLTREc3J5S0ltTWNiS3JxVzR1a1QxdFE5SUc?oc=5"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObGtyQkJ1NVNyaUx6clJHU0ViS0YwU3QyYU1qZksyTEVaMXlBMHQxdHFKQXEzWlBwTGtJZzJXTnR3UHBQNjJXZGxsZXRlYXYydklZWWJrTkw3UXUzNFdwZkJybGdmaF9JZmFoMExrcm5LcXRtQXRBa2FkcVRBRFdmMWtTVkk3NVpmYV8zV0pIczQ3aF9IVXJPQVhVa3JoelNiZVdQOUZpUGpyOVNpcTNqcU1qVVQ3bmN3MHFyNDh2ZFI?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-19-167b3f7ff86c",
-      "original_title": "월스트리트저널은 미국이 앞으로 몇 주 동안 해병대 부대를 쿠바 관타나모만에 보내 군사 훈련을 할 것이라고 보도했다. 협상 중인 쿠바 지도부에 무력 개입 가능성으로 압박을 가하려는 조치라고 전했으며, 어느 부대가 갈지는 공식적으로 밝혀지지 않았다.",
-      "published_at": "2026-12-19T02:36:47Z",
-      "discovery_source": "telegram",
-      "evidence": [
-        {
-          "headline": "월스트리트저널은 미국이 앞으로 몇 주 동안 해병대 부대를 쿠바 관타나모만에 보내 군사 훈련을 할 것이라고 보도했다. 협상 중인 쿠바 지도부에 무력 개입 가능성으로 압박을 가하려는 조치라고 전했으며, 어느 부대가 갈지는 공식적으로 밝혀지지 않았다.",
-          "source": "Telegram @goddessTTF",
-          "snippet": "월스트리트저널은 미국이 앞으로 몇 주 동안 해병대 부대를 쿠바 관타나모만에 보내 군사 훈련을 할 것이라고 보도했다. 협상 중인 쿠바 지도부에 무력 개입 가능성으로 압박을 가하려는 조치라고 전했으며, 어느 부대가 갈지는 공식적으로 밝혀지지 않았다.",
-          "url": "https://t.me/goddessTTF/88275"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Telegram @goddessTTF",
-          "url": "https://t.me/goddessTTF/88275"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-19-37f2442bb7cf",
-      "original_title": "Wall St Week: Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally",
-      "published_at": "2026-12-19T02:21:46Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Wall St Week: Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally",
-          "source": "Reuters",
-          "snippet": "Wall St Week: Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally &nbsp;&nbsp; Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5"
-        },
-        {
-          "headline": "Inflation data headlines holiday-shortened week as investors hope for Santa rally",
-          "source": "Yahoo Finance",
-          "snippet": "Inflation data headlines holiday-shortened week as investors hope for Santa rally &nbsp;&nbsp; Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdGR6Z2hfZDJaamw2YTdzM3VEQlhQbC1ORHpHbmZBUGhGQVc2RHlQZ0JHT25jYnN2Rk5GTTE2WU9IN1NQYXh3VzdELWg1ODhwX0pSM1N3RmphZm5ZcUFsbUlwaE1lZGhldVpUTTFXOVo4N1VSN3BEUVlxNmJfQ2wzbmR4aG8xUVd6R1N6WUFpTVpDZXJqWHJFdE9rTjQzNUZ4T2Z5ZF9wMzZCbHM?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdGR6Z2hfZDJaamw2YTdzM3VEQlhQbC1ORHpHbmZBUGhGQVc2RHlQZ0JHT25jYnN2Rk5GTTE2WU9IN1NQYXh3VzdELWg1ODhwX0pSM1N3RmphZm5ZcUFsbUlwaE1lZGhldVpUTTFXOVo4N1VSN3BEUVlxNmJfQ2wzbmR4aG8xUVd6R1N6WUFpTVpDZXJqWHJFdE9rTjQzNUZ4T2Z5ZF9wMzZCbHM?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-19-8f6601f3f077",
-      "original_title": "FinancialJuice: Anthropic delays next major pretraining run by six weeks for security and alignment",
-      "published_at": "2026-12-19T01:46:13Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: Anthropic delays next major pretraining run by six weeks for security and alignment",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9901529/Anthropic-delays-next-major-pretraining-run-by-six-weeks-for-security-and-alignment.aspx?xy=rss"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9901529/Anthropic-delays-next-major-pretraining-run-by-six-weeks-for-security-and-alignment.aspx?xy=rss"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-19-fc21384c545b",
-      "original_title": "Bitcoin drops over 60% from peak, leaving investors with $400 billion in paper losses",
-      "published_at": "2026-12-19T01:42:35Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Bitcoin drops over 60% from peak, leaving investors with $400 billion in paper losses",
-          "source": "Business Today",
-          "snippet": "Bitcoin drops over 60% from peak, leaving investors with $400 billion in paper losses &nbsp;&nbsp; Business Today",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYUFqb0VUZUxkWklHSnVyNV9CNGY4cmlCTktsbkxsemhBYzRnSFpOai11QVdCY0ZlbmIzWmFjdEdHb2Q2SDE2Z1RHY1RlTjkyNmVzYmV1bnNnX0xqaWZtTUVvTzdPa194eW11R1VkYjh3ZkpGRHRHb0h5MEdMV1R2UjFJR2lJUmRKSWhPX0FualNUZ2RPbmd5dWFHcGpYRlZnWXZNd3pfM2JVRDdsN2FzU0JDTU1IZDZ6TjhLSkpJQ1FOTURfRzRQVUtzTdIBywFBVV95cUxPYUFqb0VUZUxkWklHSnVyNV9CNGY4cmlCTktsbkxsemhBYzRnSFpOai11QVdCY0ZlbmIzWmFjdEdHb2Q2SDE2Z1RHY1RlTjkyNmVzYmV1bnNnX0xqaWZtTUVvTzdPa194eW11R1VkYjh3ZkpGRHRHb0h5MEdMV1R2UjFJR2lJUmRKSWhPX0FualNUZ2RPbmd5dWFHcGpYRlZnWXZNd3pfM2JVRDdsN2FzU0JDTU1IZDZ6TjhLSkpJQ1FOTURfRzRQVUtzTQ?oc=5"
-        },
-        {
-          "headline": "Bitcoin investors face over $400 billion in paper losses as crypto selloff deepens",
-          "source": "TradingView",
-          "snippet": "Bitcoin investors face over $400 billion in paper losses as crypto selloff deepens &nbsp;&nbsp; TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWnpwajE1ZUc5eU5fbDI5WjNSZEdSajV3aWpZTXI2VnZ6R0xxV2gyc29hZnB1a2FGVXBMMjBWeXBPVktDcExTbUkyS2Z4SUJUMERBQmd0Z2xyTzNIYUtBZFlnZ1B1V3AxS3dXTFJ4aVo1RkZRUjZfczlNNWh1djZnRTUxQTlxUnBVQXBkaDh6MUtHelJVaVdzZGNRZzBYSEFGT1h2Z3dyNlZZSkh0VG9MTDhLX3RNczBPOXR1RjBrUTFUTVc5VWwtMlpQZkZjcWxyQnpmUWFSVHFKNy10?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Business Today",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYUFqb0VUZUxkWklHSnVyNV9CNGY4cmlCTktsbkxsemhBYzRnSFpOai11QVdCY0ZlbmIzWmFjdEdHb2Q2SDE2Z1RHY1RlTjkyNmVzYmV1bnNnX0xqaWZtTUVvTzdPa194eW11R1VkYjh3ZkpGRHRHb0h5MEdMV1R2UjFJR2lJUmRKSWhPX0FualNUZ2RPbmd5dWFHcGpYRlZnWXZNd3pfM2JVRDdsN2FzU0JDTU1IZDZ6TjhLSkpJQ1FOTURfRzRQVUtzTdIBywFBVV95cUxPYUFqb0VUZUxkWklHSnVyNV9CNGY4cmlCTktsbkxsemhBYzRnSFpOai11QVdCY0ZlbmIzWmFjdEdHb2Q2SDE2Z1RHY1RlTjkyNmVzYmV1bnNnX0xqaWZtTUVvTzdPa194eW11R1VkYjh3ZkpGRHRHb0h5MEdMV1R2UjFJR2lJUmRKSWhPX0FualNUZ2RPbmd5dWFHcGpYRlZnWXZNd3pfM2JVRDdsN2FzU0JDTU1IZDZ6TjhLSkpJQ1FOTURfRzRQVUtzTQ?oc=5"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWnpwajE1ZUc5eU5fbDI5WjNSZEdSajV3aWpZTXI2VnZ6R0xxV2gyc29hZnB1a2FGVXBMMjBWeXBPVktDcExTbUkyS2Z4SUJUMERBQmd0Z2xyTzNIYUtBZFlnZ1B1V3AxS3dXTFJ4aVo1RkZRUjZfczlNNWh1djZnRTUxQTlxUnBVQXBkaDh6MUtHelJVaVdzZGNRZzBYSEFGT1h2Z3dyNlZZSkh0VG9MTDhLX3RNczBPOXR1RjBrUTFUTVc5VWwtMlpQZkZjcWxyQnpmUWFSVHFKNy10?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-19-0ae9c1d0a57d",
-      "original_title": "IRS Eases Withholding on Crypto Staking Rewards for Foreign Investors",
-      "published_at": "2026-12-19T01:30:00Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "IRS Eases Withholding on Crypto Staking Rewards for Foreign Investors",
-          "source": "Bitcoin News",
-          "snippet": "IRS Eases Withholding on Crypto Staking Rewards for Foreign Investors &nbsp;&nbsp; Bitcoin News",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX1lFMkgxVGQ0RndIOEZCRE9teGJlYnhQckpLbWpneEtlbXlPN0xFVTN0UFJIcGMtcTBnLVJYZE95RE5tVVdjUU5vWFBlYzJ6WmlTdDNKbDZSTTBXSGtfN0dwY3VXYWxsUGs4TVBUSXM4ZVJvNVpRUUlkY3ZtY2hIOV82SWhFWGdocEo1MUpJVGFhZzktMEVPZFZsSjlpM2oyb18yVHFkcUgyQk1hc3dRVFNfek8tOU0?oc=5"
-        },
-        {
-          "headline": "IRS Gives Foreign Crypto Investors Tax Relief on Staking Rewards",
-          "source": "Bloomberg Law News",
-          "snippet": "IRS Gives Foreign Crypto Investors Tax Relief on Staking Rewards &nbsp;&nbsp; Bloomberg Law News",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWEp4X3lEc1JSM1pHLXlOYmlXRTVMNEU2VDRvb0RnVkhReVI0NmN0RXdfRFZtd2l6YkNYcVdyWktvQWoyX1YzMFdURlIxUko3VVBIVUkwaFN6S2FyR0ZZcGRaZlBzNnotdlRnRnB0cUR2MGNadEtXSk01ZlMwbWU2dHB1cXc3UFU0c0hsMTRDamZxWWIwU1J4dThUWFExODl4dlZyczZGUDkxYi00UEdLMg?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Bitcoin News",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX1lFMkgxVGQ0RndIOEZCRE9teGJlYnhQckpLbWpneEtlbXlPN0xFVTN0UFJIcGMtcTBnLVJYZE95RE5tVVdjUU5vWFBlYzJ6WmlTdDNKbDZSTTBXSGtfN0dwY3VXYWxsUGs4TVBUSXM4ZVJvNVpRUUlkY3ZtY2hIOV82SWhFWGdocEo1MUpJVGFhZzktMEVPZFZsSjlpM2oyb18yVHFkcUgyQk1hc3dRVFNfek8tOU0?oc=5"
-        },
-        {
-          "name": "Bloomberg Law News",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWEp4X3lEc1JSM1pHLXlOYmlXRTVMNEU2VDRvb0RnVkhReVI0NmN0RXdfRFZtd2l6YkNYcVdyWktvQWoyX1YzMFdURlIxUko3VVBIVUkwaFN6S2FyR0ZZcGRaZlBzNnotdlRnRnB0cUR2MGNadEtXSk01ZlMwbWU2dHB1cXc3UFU0c0hsMTRDamZxWWIwU1J4dThUWFExODl4dlZyczZGUDkxYi00UEdLMg?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-19-561f9c8d6772",
-      "original_title": "Oil set for weekly gain on Middle East tanker attacks",
-      "published_at": "2026-12-19T00:47:00Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Oil set for weekly gain on Middle East tanker attacks",
-          "source": "The Business Times",
-          "snippet": "Oil set for weekly gain on Middle East tanker attacks &nbsp;&nbsp; The Business Times",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN3h1S2gtMlMtOVFqaTdReVFHcEFVRThvcjZjajh6S0w2MlFFMHNnb0ZqX1Z4THgwd0Q0YlV2dXBQNkJpeVZQSGtoeFhSTjZ3WV9RNFBBZzZRUTlNUjdHYkt5MHphZEhtbnVSV19Ob3Zwc2ZSbnhSalpYLTBJQzhqYkVUOVJYa3hlalY4TEFqZGJKVHdGaHZuOXZKWC1lWnlSTnZLTGIxaHI0dE5rOUozNDNCMjY1dEU?oc=5"
-        },
-        {
-          "headline": "Oil set for weekly gain on Middle East tanker attacks",
-          "source": "Reuters",
-          "snippet": "Oil set for weekly gain on Middle East tanker attacks &nbsp;&nbsp; Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "The Business Times",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN3h1S2gtMlMtOVFqaTdReVFHcEFVRThvcjZjajh6S0w2MlFFMHNnb0ZqX1Z4THgwd0Q0YlV2dXBQNkJpeVZQSGtoeFhSTjZ3WV9RNFBBZzZRUTlNUjdHYkt5MHphZEhtbnVSV19Ob3Zwc2ZSbnhSalpYLTBJQzhqYkVUOVJYa3hlalY4TEFqZGJKVHdGaHZuOXZKWC1lWnlSTnZLTGIxaHI0dE5rOUozNDNCMjY1dEU?oc=5"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-19-e06f2b3745bd",
-      "original_title": "美 의회, 코인 규제 강경파 3인 위원장 내정…클래리티법은 끝났나?",
-      "published_at": "2026-12-19T00:06:04Z",
-      "discovery_source": "youtube",
-      "evidence": [
-        {
-          "headline": "美 의회, 코인 규제 강경파 3인 위원장 내정…클래리티법은 끝났나?",
-          "source": "YouTube @새벽에온주호",
-          "snippet": "코인업계가 860억 원을 들여 막으려 했던 브라운이 돌아왔습니다. 워런과 워터스까지 미국 의회 핵심 위원장 자리에 올랐습니다. 클래리티법은 정말 끝난 걸까요? 이번 인사가 코인 시장에 미칠 영향을 짚어봅니다. #비트코인 #클래리티법 #코인규제 #트럼프 🔔 구독과 좋아요는 영상 제작에 큰 힘이 됩니다. ⚠️ [면책 조항 / Disclaimer] 본 채널의 모든 콘텐츠는 정보 제공 및 교육을 목적으로 제작되었으며, 투자를 유도하거나 특정 자산의 매수/매도를 권유하지 않습니다. 모든 투자의 판단과 책임은 투자자 본인에게 있음을 명시합니다.",
-          "url": "https://www.youtube.com/watch?v=jx9ob04FmJ4"
-        }
-      ],
-      "sources": [
-        {
-          "name": "YouTube @새벽에온주호",
-          "url": "https://www.youtube.com/watch?v=jx9ob04FmJ4"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-18-314ebe72bc89",
-      "original_title": "Wall St Week Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally",
-      "published_at": "2026-12-18T23:27:43Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Wall St Week Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally",
-          "source": "Reuters",
-          "snippet": "Wall St Week Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally &nbsp;&nbsp; Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5"
-        },
-        {
-          "headline": "Inflation data headlines holiday-shortened week as investors hope for Santa rally",
-          "source": "Tacoma News Tribune",
-          "snippet": "Inflation data headlines holiday-shortened week as investors hope for Santa rally &nbsp;&nbsp; Tacoma News Tribune",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTG84N3FIMnNPTVVCWVp5NzBWdnBBazFUSlVKXzU4aGo2Y2ZuVGtoM2tucnFmV2pEbWdtMC1zc3lQSm02YThhcmhWQ2pNTm5GY2RKeVJuekZaNlRjVjZQZnFwTTJTWW1yYmdudWFTX2xCLUdtUDQtLWVMS2xxMzA5UGVjd1dtdw?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5"
-        },
-        {
-          "name": "Tacoma News Tribune",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTG84N3FIMnNPTVVCWVp5NzBWdnBBazFUSlVKXzU4aGo2Y2ZuVGtoM2tucnFmV2pEbWdtMC1zc3lQSm02YThhcmhWQ2pNTm5GY2RKeVJuekZaNlRjVjZQZnFwTTJTWW1yYmdudWFTX2xCLUdtUDQtLWVMS2xxMzA5UGVjd1dtdw?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-18-fc3033cb4600",
-      "original_title": "FinancialJuice: U.S. SEC: rescinds regulation nms rules 611 and 610(e)",
-      "published_at": "2026-12-18T23:03:20Z",
-      "discovery_source": "financialjuice",
-      "evidence": [
-        {
-          "headline": "FinancialJuice: U.S. SEC: rescinds regulation nms rules 611 and 610(e)",
-          "source": "FinancialJuice",
-          "snippet": "",
-          "url": "https://www.financialjuice.com/News/9901434/US-SEC-rescinds-regulation-nms-rules-611-and-610e.aspx?xy=rss"
-        },
-        {
-          "headline": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
-          "source": "SEC",
-          "snippet": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
-          "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e"
-        }
-      ],
-      "sources": [
-        {
-          "name": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9901434/US-SEC-rescinds-regulation-nms-rules-611-and-610e.aspx?xy=rss"
-        },
-        {
-          "name": "SEC",
-          "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-18-9b26c847bf23",
-      "original_title": "Germany hosts European and regional powers to discuss maritime security",
-      "published_at": "2026-12-18T23:00:52Z",
-      "discovery_source": "news",
-      "evidence": [
-        {
-          "headline": "Germany hosts European and regional powers to discuss maritime security",
-          "source": "WRAL",
-          "snippet": "Germany hosts European and regional powers to discuss maritime security &nbsp;&nbsp; WRAL",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTHc4d08zZkJDakd2Zms0RTBHQjFrdkFjVFBvaVN3ZXRfZnlrZkZOcU1JUVQ2RFdYV1p2WHRFeENNcEdXbXA0QV82NHczLVIwWnc5RE5Cb2Y4R2JJT0ZSclN0cmg1eTBoZkRaU2YwRk9ZV0g0VTFmMnNucC1HZkpaay02VUdmdjhyWHVNcDdBLUh1YUVFR0VpbUZBVVViZ2pWX3V2OEFSZDBlZnc?oc=5"
-        },
-        {
-          "headline": "Germany hosts European and regional powers to discuss maritime security - Traverse City Record-Eagle",
-          "source": "Traverse City Record-Eagle",
-          "snippet": "Germany hosts European and regional powers to discuss maritime security &nbsp;&nbsp; Traverse City Record-Eagle",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNYVcyNkdrMTBJWHNDalpBUHlibG1tRWwxTFljSVpMQmZ6ZTh0TjdkVTZOS3EwLWdzUHd0SFRUc240ck0xZ3A0ZldMNy1fMEUtSjBUTjZQWTVDZnRjLTZrQ040U0RtY0s2bXl2M0xrQy1FcE5PMm5wQml6bm5EUllyNy0zNWYyb0JQbk5wMkwxcW1fV2RvVm9NbHBzOTFfY0l3aUxlRW5zMERLR3BSWUxPUlhsMHd0RWNrVG9sZ09FTHRoZFpsRWxISEIwZ0lrRDVSQVdYTS1JS3gtNW5JVTFramdNREppNHdFMk9QWnlWbi1FWFI1?oc=5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "WRAL",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTHc4d08zZkJDakd2Zms0RTBHQjFrdkFjVFBvaVN3ZXRfZnlrZkZOcU1JUVQ2RFdYV1p2WHRFeENNcEdXbXA0QV82NHczLVIwWnc5RE5Cb2Y4R2JJT0ZSclN0cmg1eTBoZkRaU2YwRk9ZV0g0VTFmMnNucC1HZkpaay02VUdmdjhyWHVNcDdBLUh1YUVFR0VpbUZBVVViZ2pWX3V2OEFSZDBlZnc?oc=5"
-        },
-        {
-          "name": "Traverse City Record-Eagle",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNYVcyNkdrMTBJWHNDalpBUHlibG1tRWwxTFljSVpMQmZ6ZTh0TjdkVTZOS3EwLWdzUHd0SFRUc240ck0xZ3A0ZldMNy1fMEUtSjBUTjZQWTVDZnRjLTZrQ040U0RtY0s2bXl2M0xrQy1FcE5PMm5wQml6bm5EUllyNy0zNWYyb0JQbk5wMkwxcW1fV2RvVm9NbHBzOTFfY0l3aUxlRW5zMERLR3BSWUxPUlhsMHd0RWNrVG9sZ09FTHRoZFpsRWxISEIwZ0lrRDVSQVdYTS1JS3gtNW5JVTFramdNREppNHdFMk9QWnlWbi1FWFI1?oc=5"
-        }
-      ]
-    },
-    {
-      "stable_id": "2026-12-18-6842d3062549",
-      "original_title": "북한과 문제가 생길 것으로 생각하지 않는다“면서도 ”(남북 간에) 적대 관계가 있었고 대화는 거의 없었다“며 ”그들이 대화할 수 있기를 바란다. 대화한다면 좋을 것“이라고 말했다. 이어 이 대통령에게 김정은 위원장과 대화해 본 적이 있는지 물었고, 연합뉴스는 이 대통령이 ”전혀요“라고 답했다고 속보로 전했다. 트럼프 대통령은 ”대화가 없으면 언제나 위험하다“고 덧붙였다. 【무역적자 해소 전면",
-      "published_at": "2026-12-18T22:48:04Z",
-      "discovery_source": "telegram",
-      "evidence": [
-        {
-          "headline": "북한과 문제가 생길 것으로 생각하지 않는다“면서도 ”(남북 간에) 적대 관계가 있었고 대화는 거의 없었다“며 ”그들이 대화할 수 있기를 바란다. 대화한다면 좋을 것“이라고 말했다. 이어 이 대통령에게 김정은 위원장과 대화해 본 적이 있는지 물었고, 연합뉴스는 이 대통령이 ”전혀요“라고 답했다고 속보로 전했다. 트럼프 대통령은 ”대화가 없으면 언제나 위험하다“고 덧붙였다. 【무역적자 해소 전면",
-          "source": "Telegram @goddessTTF",
-          "snippet": "북한과 문제가 생길 것으로 생각하지 않는다“면서도 ”(남북 간에) 적대 관계가 있었고 대화는 거의 없었다“며 ”그들이 대화할 수 있기를 바란다. 대화한다면 좋을 것“이라고 말했다. 이어 이 대통령에게 김정은 위원장과 대화해 본 적이 있는지 물었고, 연합뉴스는 이 대통령이 ”전혀요“라고 답했다고 속보로 전했다. 트럼프 대통령은 ”대화가 없으면 언제나 위험하다“고 덧붙였다. 【무역적자 해소 전면에…백악관 팩트시트, 3,500억 달러 대미 투자 명시】 트럼프 대통령은 모두발언과 질의응답 전반에서 미국의 대한국 무역적자 해소를 핵심 과제로 제시했다. 백악관은 회담에 앞서 같은 날 ’미국 우선주의의 성과: 트럼프 대통령, 한미 합의로 미국 에너지 패권 강화하고 미국 제조업 되살려‘라는 제목의 한미 합의 팩트시트를 발표했다. 백악관은 트럼프 대통령이 한국과 역사적인 새 무역 합의를 이끌어내 미국 근로자와 농민, 제조업자에게 더 유리한 조건을 마련했다고 밝혔다. 팩트시트는 조선, 에너지, 반도체, 제약, 핵심 광물, 초지능 등 미국의 핵심 산업을 재건하고 확장하기 위한 총 3,500억 달러 규모의 대미 투자가 추진되고 있다고 설명했다. 이 가운데 2,000억 달러는 미국 에너지 분야 투자로, 대형 원전 8기 건설에 최대 1,200억 달러, 알래스카 LNG 파이프라인 건설에 500억 달러 이상, 텍사스 천연가스 발전 시설 건설에 220억 달러 이상이 포함됐다. 기업별로는 삼성전자가 텍사스주에 약 960억 달러 규모의 추가 반도체 투자를 발표해 텍사스 내 총 반도체 투자 규모를 최대 1,330억 달러로 늘렸다고 밝혔다. 한화는 필리 조선소 확장에 50억 달러를 투자해 연간 선박 건조량을 기존 2척 미만에서 최대 20척까지 늘릴 계획이고, 현대는 루이지애나주 신규 제철소 건설에 58억 달러를 투입하는 등 미국에 총 200억 달러를 투자한다. HD현대는 미국 건설사 키윗과 함께 3,000개의 일자리를 만드는 미국 내 신규 조선소를 짓고, 대한항공은 GE 에어로스페이스 엔진을 장착한 보잉 항공기 100대 이상을 360억 달러에 구매했다. 안보 분야에서는 한국이 2030년까지 250억 달러 규모의 미국산 군사 장비를 구매하기로 하고, 주한미군에 330억 달러 규모의 포괄적 지원을 제공하기로 했다고 밝혔다. 또한 한미 양국은 초지능, 연구 안보, 6G, 양자 기술, 바이오 공급망 등을 아우르는 ’기술 번영 협정‘에 서명했다고 설명했다. 연합뉴스는 이번 회담에서 핵추진 잠수함 건조, 원자력 연료 농축·재처리 권한, 전작권 전환 등 안보 현안과 대미 투자, 알래스카 LNG 프로젝트 등이 논의될 것으로 전망했다. 【질의응답에서 나온 그 밖의 발언…캐나다·SAVE America Act·초지능·중국·쿠바】 이 대통령이 도착하기 전 마러라고 현관에서 트럼프 대통령은 캐나다와의 무역 문제를 묻는 질문에 ”우리는 여러 해 동안 캐나다에 이용당해 왔다“며 ”캐나다와 900억 달러의 무역적자가 있다“고 말했다. 이어 ”캐나다와 즉시 합의할 수 있지만 올바른 합의여야 한다“며 ”우리는 대등하기를 원한다“고 했다. 공화당에 대한 장악력이 약해진 것 아니냐는 질문에는 ”그들은 SAVE America Act를 통과시키지 않았다“며 ”공화당은 많은 정치인들의 성과에 만족하지 않았다“고 말했다. 그러면서 농업 법안이 초당적으로 통과됐다며 곧 서명할 것이라고 밝혔다. 중국과의 무역 휴전 연장 여부를 묻는 질문에는 ”두고 볼 것“이라면서도 ”중국과의 관계는 지금까지 가장 좋다“고 말했고, 최근 시진핑 주석과 약 4시간 동안 만찬을 했다고 언급했다. 대만 문제에 대해서는 시 주석과의 만찬에서 대만 이야기를 거의 하지 않았",
-          "url": "https://t.me/goddessTTF/88271"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Telegram @goddessTTF",
-          "url": "https://t.me/goddessTTF/88271"
         }
       ]
     }
